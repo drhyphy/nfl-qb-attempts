@@ -35013,11 +35013,28 @@
       "actual_wager": false,
       "stake_units": 1.0,
       "settlement": {
-        "result": "pending",
-        "actual": null,
-        "profit_1u": null
+        "result": "win",
+        "actual": 36,
+        "profit_1u": 0.8695652173913043,
+        "settlement_reason": "final_participating_player_stat",
+        "actual_wager": false,
+        "evidence_observed_at": "2026-11-29T21:44:03.748687+00:00",
+        "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090"
       },
-      "settlement_history": [],
+      "settlement_history": [
+        {
+          "at": "2026-11-29T21:44:03.917123+00:00",
+          "grade": {
+            "result": "win",
+            "actual": 36,
+            "profit_1u": 0.8695652173913043,
+            "settlement_reason": "final_participating_player_stat",
+            "actual_wager": false,
+            "evidence_observed_at": "2026-11-29T21:44:03.748687+00:00",
+            "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873090"
+          }
+        }
+      ],
       "verified_clv": {
         "value": null,
         "books": 0,
@@ -35862,11 +35879,28 @@
       "actual_wager": false,
       "stake_units": 1.0,
       "settlement": {
-        "result": "pending",
-        "actual": null,
-        "profit_1u": null
+        "result": "loss",
+        "actual": 40,
+        "profit_1u": -1.0,
+        "settlement_reason": "final_participating_player_stat",
+        "actual_wager": false,
+        "evidence_observed_at": "2026-11-29T21:44:03.789230+00:00",
+        "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873089"
       },
-      "settlement_history": [],
+      "settlement_history": [
+        {
+          "at": "2026-11-29T21:44:03.917123+00:00",
+          "grade": {
+            "result": "loss",
+            "actual": 40,
+            "profit_1u": -1.0,
+            "settlement_reason": "final_participating_player_stat",
+            "actual_wager": false,
+            "evidence_observed_at": "2026-11-29T21:44:03.789230+00:00",
+            "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873089"
+          }
+        }
+      ],
       "verified_clv": {
         "value": null,
         "books": 0,
@@ -36169,6 +36203,537 @@
       "model": "champion",
       "model_version": "attempts-v2.0",
       "entry_at": "2026-11-28T08:52:32.217058+00:00",
+      "cohort": "verified_paper_entry_v1",
+      "actual_wager": false,
+      "stake_units": 1.0,
+      "settlement": {
+        "result": "pending",
+        "actual": null,
+        "profit_1u": null
+      },
+      "settlement_history": [],
+      "verified_clv": {
+        "value": null,
+        "books": 0,
+        "definition": "verified_paired_probability_times_entry_decimal_minus_one_conditional_on_no_push"
+      }
+    },
+    {
+      "game_id": "2026_12_CAR_TB",
+      "player_id": "00-0034855",
+      "player": "Baker Mayfield",
+      "team": "TB",
+      "opponent": "CAR",
+      "line": 29.5,
+      "book": "fanatics",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22092&location=NY&live=false&page=1",
+      "observed_at": "2026-11-29T21:42:44.333738+00:00",
+      "source_updated_at": "2026-11-29T21:21:02+00:00",
+      "kickoff": "2026-12-01T01:15:00+00:00",
+      "side": "Under",
+      "odds": -110,
+      "mean": 27.37493058180405,
+      "interval80": [
+        15.988402922925498,
+        37.86956993710042
+      ],
+      "p_model": 0.6179822675140686,
+      "p_market": 0.5010179153094463,
+      "p_final": 0.5595000914117574,
+      "p_push": 0.0,
+      "ev": 0.06813653814971865,
+      "robust_ev": 0.02995471996790039,
+      "market_only_ev": -0.04351125259105709,
+      "fair_odds": -127,
+      "bet_to": -118,
+      "independent_model_ev": 0.17978432889049456,
+      "expected_margin": 3.0,
+      "game_total": 43.5,
+      "implied_team_points": 23.25,
+      "game_market": {
+        "game_id": "2026_12_CAR_TB",
+        "event_id": "401873094",
+        "home_team": "TB",
+        "away_team": "CAR",
+        "kickoff": "2026-12-01T01:15:00+00:00",
+        "home_expected_margin": 3.0,
+        "total_line": 43.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 3.0,
+            "total_line": 43.5,
+            "home_spread_odds": -112,
+            "away_spread_odds": -107,
+            "over_odds": -110,
+            "under_odds": -109,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-11-29T21:42:45.526301+00:00",
+        "total_observed_at": "2026-11-29T21:42:45.526301+00:00",
+        "observed_at": "2026-11-29T21:42:45.526301+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261130&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.16773014360240204,
+        "close": 0.6676217330050408,
+        "trailing": 0.16464812339255716
+      },
+      "scenario_means": {
+        "underdog_7": 26.76475417639628,
+        "pickem": 27.481900853172206,
+        "favorite_7": 27.23230355331318
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4153846153846154,
+        "neutral_pass12": 0.5512572533849129,
+        "trail_pass12": 0.7070234113712374
+      },
+      "warnings": [
+        "Market consensus includes unverified comparison-feed prices",
+        "role_not_confirmed_at_entry"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5010179153094463,
+          "ev": -0.04351125259105709
+        },
+        "0.35": {
+          "p_win": 0.5419554385810641,
+          "ev": 0.03464220092748599
+        },
+        "0.5": {
+          "p_win": 0.5595000914117574,
+          "ev": 0.06813653814971865
+        },
+        "0.65": {
+          "p_win": 0.5770447442424508,
+          "ev": 0.10163087537195148
+        },
+        "1.0": {
+          "p_win": 0.6179822675140686,
+          "ev": 0.17978432889049456
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 7,
+      "reference_books": [
+        "bet365",
+        "betmgm",
+        "betrivers",
+        "caesars",
+        "draftkings",
+        "fanduel",
+        "thescorebet"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Baker Mayfield",
+        "espn_id": "3052587",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Tez Johnson",
+            "position": "WR1",
+            "depth": 2,
+            "status": "Questionable",
+            "date": "2026-11-29T00:33:00+00:00"
+          },
+          {
+            "player": "Jalen McMillan",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-11-28T18:09:00+00:00"
+          }
+        ],
+        "observed_at": "2026-11-29T21:42:45.137046+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/27/depthcharts",
+        "source_updated_at": "2026-11-29T21:41:39+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 7
+      },
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-11-29T21:42:45.007291+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-11-29T21:21:02+00:00",
+        "observed_at": "2026-11-29T21:42:44.333738+00:00",
+        "market_id": "0f9005e45df66f908569ef67765a1558",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Baker Mayfield",
+            "team": "TB",
+            "opponent": "CAR",
+            "home_team": "TB",
+            "away_team": "CAR",
+            "kickoff": "2026-12-01T01:15:00+00:00",
+            "game_id": "2026_12_CAR_TB",
+            "event_id": "22092",
+            "provider_event_id": "22092",
+            "provider_player_id": "17237",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22092&location=NY&live=false&page=1",
+            "observed_at": "2026-11-29T21:42:44.333738+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-be572e25cf854cda9dff306544be5311/offers-22092-1.json",
+            "proof_sha256": "178b78b6ac6e8f6788e6864f686c608a6966d53ae997a03bae1ca06cd1e79c23",
+            "market_id": "0f9005e45df66f908569ef67765a1558",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "fanatics",
+            "line": 29.5,
+            "side": "over",
+            "odds": -120,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "14_5c77ccd02cc2085b43cd0f43e6feb6ed",
+            "provider_selection_id": "5c77ccd02cc2085b43cd0f43e6feb6ed",
+            "book_line_id": "14_5c77ccd02cc2085b43cd0f43e6feb6ed",
+            "sportsbook_url": "https://betfanatics.com/sportsbook?af_force_deeplink=true&deep_link_value=consume-betslip&deep_link_sub1=%7B%22legs%22%3A%5B%7B%22eventId%22%3A%225976100%22%2C%22marketId%22%3A%22795909573_333_5976100%22%2C%22selectionId%22%3A%221957300122%22%7D%5D%7D&pid=inteliticstech_int&af_siteid=Raketech&c=bettingpros.com-US-SPO-Fanatics-A186782C&af_click_lookback=7d&source_caller=sdk",
+            "source_updated_at": "2026-11-29T21:21:02+00:00",
+            "source_updated_at_raw": "2026-11-29 21:21:02",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Baker Mayfield",
+            "team": "TB",
+            "opponent": "CAR",
+            "home_team": "TB",
+            "away_team": "CAR",
+            "kickoff": "2026-12-01T01:15:00+00:00",
+            "game_id": "2026_12_CAR_TB",
+            "event_id": "22092",
+            "provider_event_id": "22092",
+            "provider_player_id": "17237",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22092&location=NY&live=false&page=1",
+            "observed_at": "2026-11-29T21:42:44.333738+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-be572e25cf854cda9dff306544be5311/offers-22092-1.json",
+            "proof_sha256": "178b78b6ac6e8f6788e6864f686c608a6966d53ae997a03bae1ca06cd1e79c23",
+            "market_id": "0f9005e45df66f908569ef67765a1558",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "fanatics",
+            "line": 29.5,
+            "side": "under",
+            "odds": -110,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "14_55dfea617f9800e981d1c4a5b030d387",
+            "provider_selection_id": "55dfea617f9800e981d1c4a5b030d387",
+            "book_line_id": "14_55dfea617f9800e981d1c4a5b030d387",
+            "sportsbook_url": "https://betfanatics.com/sportsbook?af_force_deeplink=true&deep_link_value=consume-betslip&deep_link_sub1=%7B%22legs%22%3A%5B%7B%22eventId%22%3A%225976100%22%2C%22marketId%22%3A%22795909573_333_5976100%22%2C%22selectionId%22%3A%221957300128%22%7D%5D%7D&pid=inteliticstech_int&af_siteid=Raketech&c=bettingpros.com-US-SPO-Fanatics-A186782C&af_click_lookback=7d&source_caller=sdk",
+            "source_updated_at": "2026-11-29T21:21:02+00:00",
+            "source_updated_at_raw": "2026-11-29 21:21:02",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22092&location=NY&live=false&page=1",
+          "observed_at": "2026-11-29T21:42:44.333738+00:00",
+          "source_updated_at": "2026-11-29T21:21:02+00:00",
+          "provider_event_id": "22092",
+          "event_id": "22092"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/27/depthcharts",
+        "observed_at": "2026-11-29T21:42:45.137046+00:00",
+        "warnings": []
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "qualified",
+      "source": "bettingpros",
+      "bet_url": "https://betfanatics.com/sportsbook?af_force_deeplink=true&deep_link_value=consume-betslip&deep_link_sub1=%7B%22legs%22%3A%5B%7B%22eventId%22%3A%225976100%22%2C%22marketId%22%3A%22795909573_333_5976100%22%2C%22selectionId%22%3A%221957300128%22%7D%5D%7D&pid=inteliticstech_int&af_siteid=Raketech&c=bettingpros.com-US-SPO-Fanatics-A186782C&af_click_lookback=7d&source_caller=sdk",
+      "paper_entry_status": "new_entry",
+      "entry_id": "9df1b6108c02833cfec470e1",
+      "model": "champion",
+      "model_version": "attempts-v2.0",
+      "entry_at": "2026-11-29T21:42:45.810432+00:00",
+      "cohort": "verified_paper_entry_v1",
+      "actual_wager": false,
+      "stake_units": 1.0,
+      "settlement": {
+        "result": "pending",
+        "actual": null,
+        "profit_1u": null
+      },
+      "settlement_history": [],
+      "verified_clv": {
+        "value": null,
+        "books": 0,
+        "definition": "verified_paired_probability_times_entry_decimal_minus_one_conditional_on_no_push"
+      }
+    },
+    {
+      "game_id": "2026_12_CAR_TB",
+      "player_id": "00-0034855",
+      "player": "Baker Mayfield",
+      "team": "TB",
+      "opponent": "CAR",
+      "line": 29.5,
+      "book": "fanatics",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22092&location=NY&live=false&page=1",
+      "observed_at": "2026-11-29T21:42:44.333738+00:00",
+      "source_updated_at": "2026-11-29T21:21:02+00:00",
+      "season": 2026,
+      "week": 12,
+      "kickoff": "2026-12-01T01:15:00+00:00",
+      "side": "Under",
+      "odds": -110,
+      "mean": 27.177888735223696,
+      "mu_model": 27.177888735223696,
+      "mu_market": 29.96699062212565,
+      "mu_final": 28.990804961709966,
+      "mean_market": 29.96699062212565,
+      "mean_final": 28.990804961709966,
+      "scale": 1.0,
+      "p_model": 0.6265402286875713,
+      "p_market": 0.5005089237723558,
+      "p_final": 0.5459905079221591,
+      "p_push": 0.0,
+      "model_p_push": 0.0,
+      "market_p_push": 0.0,
+      "ev": 0.04234551512412188,
+      "robust_ev": null,
+      "independent_model_ev": 0.1961222547671816,
+      "market_only_ev": -0.0444829637073208,
+      "fair_odds": -120,
+      "bet_to": -115,
+      "bet_to_target": 0.02,
+      "interval80": [
+        16.217415351306308,
+        37.46336886400787
+      ],
+      "expected_margin": 3.0,
+      "game_total": 43.5,
+      "implied_team_points": 23.25,
+      "game_market": {
+        "game_id": "2026_12_CAR_TB",
+        "event_id": "401873094",
+        "home_team": "TB",
+        "away_team": "CAR",
+        "kickoff": "2026-12-01T01:15:00+00:00",
+        "home_expected_margin": 3.0,
+        "total_line": 43.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 3.0,
+            "total_line": 43.5,
+            "home_spread_odds": -112,
+            "away_spread_odds": -107,
+            "over_odds": -110,
+            "under_odds": -109,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-11-29T21:42:45.526301+00:00",
+        "total_observed_at": "2026-11-29T21:42:45.526301+00:00",
+        "observed_at": "2026-11-29T21:42:45.526301+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261130&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "model_weight": 0.35,
+      "n_books": 8,
+      "other_books": 7,
+      "reference_books": [
+        "bet365",
+        "betmgm",
+        "betrivers",
+        "caesars",
+        "draftkings",
+        "fanatics",
+        "fanduel",
+        "thescorebet"
+      ],
+      "native_status": "qualified",
+      "native_reasons": [],
+      "shared_safety_reasons": [],
+      "status": "qualified",
+      "reasons": [],
+      "warnings": [
+        "Market consensus includes unverified comparison-feed prices",
+        "role_not_confirmed_at_entry"
+      ],
+      "starting_status": {
+        "starter": "Baker Mayfield",
+        "espn_id": "3052587",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Tez Johnson",
+            "position": "WR1",
+            "depth": 2,
+            "status": "Questionable",
+            "date": "2026-11-29T00:33:00+00:00"
+          },
+          {
+            "player": "Jalen McMillan",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-11-28T18:09:00+00:00"
+          }
+        ],
+        "observed_at": "2026-11-29T21:42:45.137046+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/27/depthcharts",
+        "source_updated_at": "2026-11-29T21:41:39+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 40
+      },
+      "model_version": "claude-qbatt-v1.0-adapter1",
+      "policy_version": "market-center-v1",
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-11-29T21:42:45.007291+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-11-29T21:21:02+00:00",
+        "observed_at": "2026-11-29T21:42:44.333738+00:00",
+        "market_id": "0f9005e45df66f908569ef67765a1558",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Baker Mayfield",
+            "team": "TB",
+            "opponent": "CAR",
+            "home_team": "TB",
+            "away_team": "CAR",
+            "kickoff": "2026-12-01T01:15:00+00:00",
+            "game_id": "2026_12_CAR_TB",
+            "event_id": "22092",
+            "provider_event_id": "22092",
+            "provider_player_id": "17237",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22092&location=NY&live=false&page=1",
+            "observed_at": "2026-11-29T21:42:44.333738+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-be572e25cf854cda9dff306544be5311/offers-22092-1.json",
+            "proof_sha256": "178b78b6ac6e8f6788e6864f686c608a6966d53ae997a03bae1ca06cd1e79c23",
+            "market_id": "0f9005e45df66f908569ef67765a1558",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "fanatics",
+            "line": 29.5,
+            "side": "over",
+            "odds": -120,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "14_5c77ccd02cc2085b43cd0f43e6feb6ed",
+            "provider_selection_id": "5c77ccd02cc2085b43cd0f43e6feb6ed",
+            "book_line_id": "14_5c77ccd02cc2085b43cd0f43e6feb6ed",
+            "sportsbook_url": "https://betfanatics.com/sportsbook?af_force_deeplink=true&deep_link_value=consume-betslip&deep_link_sub1=%7B%22legs%22%3A%5B%7B%22eventId%22%3A%225976100%22%2C%22marketId%22%3A%22795909573_333_5976100%22%2C%22selectionId%22%3A%221957300122%22%7D%5D%7D&pid=inteliticstech_int&af_siteid=Raketech&c=bettingpros.com-US-SPO-Fanatics-A186782C&af_click_lookback=7d&source_caller=sdk",
+            "source_updated_at": "2026-11-29T21:21:02+00:00",
+            "source_updated_at_raw": "2026-11-29 21:21:02",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Baker Mayfield",
+            "team": "TB",
+            "opponent": "CAR",
+            "home_team": "TB",
+            "away_team": "CAR",
+            "kickoff": "2026-12-01T01:15:00+00:00",
+            "game_id": "2026_12_CAR_TB",
+            "event_id": "22092",
+            "provider_event_id": "22092",
+            "provider_player_id": "17237",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22092&location=NY&live=false&page=1",
+            "observed_at": "2026-11-29T21:42:44.333738+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-be572e25cf854cda9dff306544be5311/offers-22092-1.json",
+            "proof_sha256": "178b78b6ac6e8f6788e6864f686c608a6966d53ae997a03bae1ca06cd1e79c23",
+            "market_id": "0f9005e45df66f908569ef67765a1558",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "fanatics",
+            "line": 29.5,
+            "side": "under",
+            "odds": -110,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "14_55dfea617f9800e981d1c4a5b030d387",
+            "provider_selection_id": "55dfea617f9800e981d1c4a5b030d387",
+            "book_line_id": "14_55dfea617f9800e981d1c4a5b030d387",
+            "sportsbook_url": "https://betfanatics.com/sportsbook?af_force_deeplink=true&deep_link_value=consume-betslip&deep_link_sub1=%7B%22legs%22%3A%5B%7B%22eventId%22%3A%225976100%22%2C%22marketId%22%3A%22795909573_333_5976100%22%2C%22selectionId%22%3A%221957300128%22%7D%5D%7D&pid=inteliticstech_int&af_siteid=Raketech&c=bettingpros.com-US-SPO-Fanatics-A186782C&af_click_lookback=7d&source_caller=sdk",
+            "source_updated_at": "2026-11-29T21:21:02+00:00",
+            "source_updated_at_raw": "2026-11-29 21:21:02",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22092&location=NY&live=false&page=1",
+          "observed_at": "2026-11-29T21:42:44.333738+00:00",
+          "source_updated_at": "2026-11-29T21:21:02+00:00",
+          "provider_event_id": "22092",
+          "event_id": "22092"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/27/depthcharts",
+        "observed_at": "2026-11-29T21:42:45.137046+00:00",
+        "warnings": []
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "qualified",
+      "source": "bettingpros",
+      "bet_url": "https://betfanatics.com/sportsbook?af_force_deeplink=true&deep_link_value=consume-betslip&deep_link_sub1=%7B%22legs%22%3A%5B%7B%22eventId%22%3A%225976100%22%2C%22marketId%22%3A%22795909573_333_5976100%22%2C%22selectionId%22%3A%221957300128%22%7D%5D%7D&pid=inteliticstech_int&af_siteid=Raketech&c=bettingpros.com-US-SPO-Fanatics-A186782C&af_click_lookback=7d&source_caller=sdk",
+      "paper_entry_status": "new_entry",
+      "entry_id": "386034939c07e7920b4b86a3",
+      "model": "claude",
+      "entry_at": "2026-11-29T21:42:45.810432+00:00",
       "cohort": "verified_paper_entry_v1",
       "actual_wager": false,
       "stake_units": 1.0,
@@ -162968,6 +163533,132 @@
       "status": "observed",
       "reason": "research_observation",
       "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_12_TEN_JAX",
+      "player_id": "00-0040676",
+      "at": "2026-11-29T21:44:03.917123+00:00",
+      "status": "win",
+      "reason": "final_participating_player_stat",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_12_NYJ_MIA",
+      "player_id": "00-0040014",
+      "at": "2026-11-29T21:44:03.917123+00:00",
+      "status": "loss",
+      "reason": "final_participating_player_stat",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_12_LV_CLE",
+      "player_id": "00-0033537",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_12_CAR_TB",
+      "player_id": "00-0034855",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_12_LV_CLE",
+      "player_id": "00-0041562",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_12_CAR_TB",
+      "player_id": "00-0039150",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_12_CAR_TB",
+      "player_id": "00-0034855",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "eligible",
+      "reason": "verified_price_early_entry_allowed",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_12_CAR_TB",
+      "player_id": "00-0034855",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "paper_entry",
+      "reason": "first_verified_published_quote",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_12_LV_CLE",
+      "player_id": "00-0041562",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_12_CAR_TB",
+      "player_id": "00-0034855",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_12_LV_CLE",
+      "player_id": "00-0033537",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_12_CAR_TB",
+      "player_id": "00-0039150",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_12_CAR_TB",
+      "player_id": "00-0034855",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "eligible",
+      "reason": "verified_price_early_entry_allowed",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_12_CAR_TB",
+      "player_id": "00-0034855",
+      "at": "2026-11-29T21:42:45.810432+00:00",
+      "status": "paper_entry",
+      "reason": "first_verified_published_quote",
+      "version": "verified_paper_entry_v1"
     }
   ],
   "processed_boards": [
@@ -163598,32 +164289,34 @@
     "champion:2026-11-29T11:42:22.906373+00:00",
     "claude:2026-11-29T11:42:22.906373+00:00",
     "champion:2026-11-29T13:14:55.586133+00:00",
-    "claude:2026-11-29T13:14:55.586133+00:00"
+    "claude:2026-11-29T13:14:55.586133+00:00",
+    "champion:2026-11-29T21:42:45.810432+00:00",
+    "claude:2026-11-29T21:42:45.810432+00:00"
   ],
   "note": "Flat one-unit paper signals at first verified published prices; no wagers executed.",
-  "updated_at": "2026-11-29T13:16:10.379228+00:00",
+  "updated_at": "2026-11-29T21:44:03.917123+00:00",
   "performance": {
     "champion": {
-      "bets": 58,
-      "settled": 53,
-      "wins": 28,
+      "bets": 59,
+      "settled": 54,
+      "wins": 29,
       "losses": 25,
       "pushes": 0,
       "voids": 0,
       "unresolved": 5,
-      "units": 0.5715822829144069,
-      "roi": 0.010784571375743526
+      "units": 1.4411475003057113,
+      "roi": 0.026687916672327987
     },
     "claude": {
-      "bets": 57,
-      "settled": 52,
+      "bets": 58,
+      "settled": 53,
       "wins": 32,
-      "losses": 20,
+      "losses": 21,
       "pushes": 0,
       "voids": 0,
       "unresolved": 5,
-      "units": 8.455704230081277,
-      "roi": 0.16260969673233225
+      "units": 7.4557042300812775,
+      "roi": 0.14067366471851467
     }
   }
 }
