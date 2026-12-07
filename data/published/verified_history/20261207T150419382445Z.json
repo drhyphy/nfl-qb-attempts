@@ -1,0 +1,988 @@
+{
+  "generated_at": "2026-12-07T15:04:19.382445+00:00",
+  "run_id": "20261207T150419382445Z",
+  "entry_policy": {
+    "version": "verified_early_entry_v1",
+    "final_role_confirmation_required": false,
+    "max_open_per_model": 5,
+    "cohort": "Paper signals only; no wagers executed",
+    "note": "Early entry allowed at verified prices. Unknown/questionable roles warn; explicit current unavailability withdraws. Original research policies and forecasts remain unchanged."
+  },
+  "verified_recommendations": [
+    {
+      "game_id": "2026_14_MIN_NE",
+      "player_id": "00-0038476",
+      "player": "Tommy DeVito",
+      "team": "NE",
+      "opponent": "MIN",
+      "line": 29.5,
+      "book": "fanduel",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+      "observed_at": "2026-12-07T15:04:17.513492+00:00",
+      "source_updated_at": "2026-12-07T14:59:50+00:00",
+      "kickoff": "2026-12-11T01:15:00+00:00",
+      "side": "Under",
+      "odds": -104,
+      "mean": 21.681778963276177,
+      "interval80": [
+        10.295251304397624,
+        32.17641831857255
+      ],
+      "p_model": 0.8286689748635959,
+      "p_market": 0.5145711906744379,
+      "p_final": 0.671620082769017,
+      "p_push": 0.0,
+      "ev": 0.3174086238930718,
+      "robust_ev": 0.2781778546623025,
+      "market_only_ev": 0.009351181707551282,
+      "fair_odds": -205,
+      "bet_to": -187,
+      "independent_model_ev": 0.625466066078592,
+      "expected_margin": -5.5,
+      "game_total": 39.5,
+      "implied_team_points": 17.0,
+      "game_market": {
+        "game_id": "2026_14_MIN_NE",
+        "event_id": "401873109",
+        "home_team": "NE",
+        "away_team": "MIN",
+        "kickoff": "2026-12-11T01:15:00+00:00",
+        "home_expected_margin": -5.5,
+        "total_line": 39.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -5.5,
+            "total_line": 39.5,
+            "home_spread_odds": -114,
+            "away_spread_odds": -105,
+            "over_odds": -111,
+            "under_odds": -108,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-07T15:04:19.023389+00:00",
+        "total_observed_at": "2026-12-07T15:04:19.023389+00:00",
+        "observed_at": "2026-12-07T15:04:19.023389+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261210&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.0762222495350915,
+        "close": 0.6314680916776794,
+        "trailing": 0.29230965878722914
+      },
+      "scenario_means": {
+        "underdog_7": 21.488842382742256,
+        "pickem": 22.389213091900558,
+        "favorite_7": 22.306604378239804
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.5066079295154186,
+        "neutral_pass12": 0.5791433891992551,
+        "trail_pass12": 0.7097222222222221
+      },
+      "warnings": [
+        "Large model\u2013market disagreement"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5145711906744379,
+          "ev": 0.009351181707551282
+        },
+        "0.35": {
+          "p_win": 0.6245054151406433,
+          "ev": 0.22499139123741574
+        },
+        "0.5": {
+          "p_win": 0.6716200827690169,
+          "ev": 0.31740862389307156
+        },
+        "0.65": {
+          "p_win": 0.7187347503973907,
+          "ev": 0.40982585654872783
+        },
+        "1.0": {
+          "p_win": 0.8286689748635959,
+          "ev": 0.625466066078592
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 3,
+      "reference_books": [
+        "betrivers",
+        "caesars",
+        "draftkings"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Tommy DeVito",
+        "espn_id": "4240391",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "A.J. Brown",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-12-03T15:32:00+00:00"
+          },
+          {
+            "player": "Dametrious Crownover",
+            "position": "LT",
+            "depth": 3,
+            "status": "Out",
+            "date": "2026-12-06T20:00:00+00:00"
+          },
+          {
+            "player": "Mike Onwenu",
+            "position": "RG",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-09-23T00:27:00+00:00"
+          },
+          {
+            "player": "Marcus Bryant",
+            "position": "RT",
+            "depth": 3,
+            "status": "Out",
+            "date": "2026-12-06T20:00:00+00:00"
+          },
+          {
+            "player": "TreVeyon Henderson",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-02T18:44:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-07T15:04:18.697965+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/depthcharts",
+        "source_updated_at": "2026-12-07T15:02:58+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 12,
+        "season_games": 1
+      },
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-12-07T15:04:18.529774+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-12-07T14:59:50+00:00",
+        "observed_at": "2026-12-07T15:04:17.513492+00:00",
+        "market_id": "7673ef2d5d53cbf95d5d37835a46664a",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Tommy DeVito",
+            "team": "NE",
+            "opponent": "MIN",
+            "home_team": "NE",
+            "away_team": "MIN",
+            "kickoff": "2026-12-11T01:15:00+00:00",
+            "game_id": "2026_14_MIN_NE",
+            "event_id": "22158",
+            "provider_event_id": "22158",
+            "provider_player_id": "25746",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+            "observed_at": "2026-12-07T15:04:17.513492+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-fc3605987b1c4793ba7c1cafde1222de/offers-22158-1.json",
+            "proof_sha256": "ff144841dc12388bb51c72983b9b30f569e29caf234618dedf87421cfe42ddcd",
+            "market_id": "7673ef2d5d53cbf95d5d37835a46664a",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "fanduel",
+            "line": 29.5,
+            "side": "over",
+            "odds": -128,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "10_6958801b29d85cf883a1a6a08dd2c459",
+            "provider_selection_id": "6958801b29d85cf883a1a6a08dd2c459",
+            "book_line_id": "10_6958801b29d85cf883a1a6a08dd2c459",
+            "sportsbook_url": "https://account.sportsbook.fanduel.com/sportsbook/addToBetslip?marketId=42.631856867&selectionId=41072017",
+            "source_updated_at": "2026-12-07T14:59:50+00:00",
+            "source_updated_at_raw": "2026-12-07 14:59:50",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Tommy DeVito",
+            "team": "NE",
+            "opponent": "MIN",
+            "home_team": "NE",
+            "away_team": "MIN",
+            "kickoff": "2026-12-11T01:15:00+00:00",
+            "game_id": "2026_14_MIN_NE",
+            "event_id": "22158",
+            "provider_event_id": "22158",
+            "provider_player_id": "25746",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+            "observed_at": "2026-12-07T15:04:17.513492+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-fc3605987b1c4793ba7c1cafde1222de/offers-22158-1.json",
+            "proof_sha256": "ff144841dc12388bb51c72983b9b30f569e29caf234618dedf87421cfe42ddcd",
+            "market_id": "7673ef2d5d53cbf95d5d37835a46664a",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "fanduel",
+            "line": 29.5,
+            "side": "under",
+            "odds": -104,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "10_3ce59d2eb879117ad9ba031e7bd239a6",
+            "provider_selection_id": "3ce59d2eb879117ad9ba031e7bd239a6",
+            "book_line_id": "10_3ce59d2eb879117ad9ba031e7bd239a6",
+            "sportsbook_url": "https://account.sportsbook.fanduel.com/sportsbook/addToBetslip?marketId=42.631856867&selectionId=41072016",
+            "source_updated_at": "2026-12-07T14:59:50+00:00",
+            "source_updated_at_raw": "2026-12-07 14:59:50",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+          "observed_at": "2026-12-07T15:04:17.513492+00:00",
+          "source_updated_at": "2026-12-07T14:59:50+00:00",
+          "provider_event_id": "22158",
+          "event_id": "22158"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/depthcharts",
+        "observed_at": "2026-12-07T15:04:18.697965+00:00",
+        "warnings": []
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "qualified",
+      "source": "bettingpros",
+      "bet_url": "https://account.sportsbook.fanduel.com/sportsbook/addToBetslip?marketId=42.631856867&selectionId=41072016",
+      "paper_entry_status": "new_entry"
+    }
+  ],
+  "verified_performance": {
+    "champion": {
+      "bets": 62,
+      "settled": 57,
+      "wins": 30,
+      "losses": 27,
+      "pushes": 0,
+      "voids": 0,
+      "unresolved": 5,
+      "units": 0.3670734262316371,
+      "roi": 0.006439884670730475
+    },
+    "claude": {
+      "bets": 62,
+      "settled": 57,
+      "wins": 34,
+      "losses": 23,
+      "pushes": 0,
+      "voids": 0,
+      "unresolved": 5,
+      "units": 7.291957599353515,
+      "roi": 0.12792908069041256
+    }
+  },
+  "shadow": {
+    "version": "shadow-protocol-2026-09-14",
+    "generated_at": "2026-12-07T15:04:19.382445+00:00",
+    "status": "ok",
+    "shadow_only": true,
+    "promotion_allowed": false,
+    "predictions": [
+      {
+        "game_id": "2026_13_DAL_SEA",
+        "player_id": "00-0033077",
+        "player": "Dak Prescott",
+        "book": "betmgm",
+        "line": 36.5,
+        "kickoff": "2026-12-08T01:15:00+00:00",
+        "market_only_p_over": 0.5101522842639594,
+        "independent_p_over": 0.37017895828321346,
+        "calibrated_p_over": 0.4898385374468138,
+        "conditional_p_over": 0.37962170965265085,
+        "conditional_p_push": 0.0,
+        "production_p_push": 0.0,
+        "model_weight": 0.1451258421903889,
+        "mean": 34.089832042842794,
+        "quote_verification": {
+          "status": "unverified",
+          "checked_at": "2026-12-07T15:04:18.529774+00:00",
+          "reason": "matching_paired_market_not_found",
+          "evidence_level": null,
+          "source": null,
+          "jurisdiction": null,
+          "source_updated_at": null,
+          "observed_at": null,
+          "market_id": null,
+          "observed_candidates": [],
+          "sides": {},
+          "original_provenance": {
+            "source": "scoresandodds",
+            "source_url": "https://www.scoresandodds.com/nfl/props/pass-attempts",
+            "observed_at": "2026-12-07T15:04:16.743799+00:00",
+            "source_updated_at": null,
+            "provider_event_id": "nfl/35987480",
+            "event_id": "nfl/35987480"
+          }
+        },
+        "observed_at": "2026-12-07T15:04:16.743799+00:00",
+        "source_updated_at": null
+      },
+      {
+        "game_id": "2026_13_DAL_SEA",
+        "player_id": "00-0034869",
+        "player": "Sam Darnold",
+        "book": "betmgm",
+        "line": 29.5,
+        "kickoff": "2026-12-08T01:15:00+00:00",
+        "market_only_p_over": 0.5134353038445638,
+        "independent_p_over": 0.45485499592974665,
+        "calibrated_p_over": 0.5049337873226537,
+        "conditional_p_over": 0.45595040353731764,
+        "conditional_p_push": 0.0,
+        "production_p_push": 0.0,
+        "model_weight": 0.1451258421903889,
+        "mean": 29.034432094640323,
+        "quote_verification": {
+          "status": "unverified",
+          "checked_at": "2026-12-07T15:04:18.529774+00:00",
+          "reason": "matching_paired_market_not_found",
+          "evidence_level": null,
+          "source": null,
+          "jurisdiction": null,
+          "source_updated_at": null,
+          "observed_at": null,
+          "market_id": null,
+          "observed_candidates": [],
+          "sides": {},
+          "original_provenance": {
+            "source": "scoresandodds",
+            "source_url": "https://www.scoresandodds.com/nfl/props/pass-attempts",
+            "observed_at": "2026-12-07T15:04:16.647724+00:00",
+            "source_updated_at": null,
+            "provider_event_id": "nfl/35987480",
+            "event_id": "nfl/35987480"
+          }
+        },
+        "observed_at": "2026-12-07T15:04:16.647724+00:00",
+        "source_updated_at": null
+      },
+      {
+        "game_id": "2026_14_MIN_NE",
+        "player_id": "00-0029604",
+        "player": "Kirk Cousins",
+        "book": "betrivers",
+        "line": 33.5,
+        "kickoff": "2026-12-11T01:15:00+00:00",
+        "market_only_p_over": 0.4839948783610755,
+        "independent_p_over": 0.4028691810962537,
+        "calibrated_p_over": 0.47222144322223575,
+        "conditional_p_over": 0.404819027824299,
+        "conditional_p_push": 0.0,
+        "production_p_push": 0.0,
+        "model_weight": 0.1451258421903889,
+        "mean": 31.864221340240555,
+        "quote_verification": {
+          "status": "verified",
+          "checked_at": "2026-12-07T15:04:18.529774+00:00",
+          "reason": "exact_open_paired_quote",
+          "evidence_level": "timestamped_comparison",
+          "source": "bettingpros",
+          "jurisdiction": "US-NY",
+          "source_updated_at": "2026-12-07T14:58:22+00:00",
+          "observed_at": "2026-12-07T15:04:17.513492+00:00",
+          "market_id": "2f0199621385364f3796852c3dfe21a2",
+          "observed_candidates": [],
+          "sides": {
+            "over": {
+              "player": "Kirk Cousins",
+              "team": "MIN",
+              "opponent": "NE",
+              "home_team": "NE",
+              "away_team": "MIN",
+              "kickoff": "2026-12-11T01:15:00+00:00",
+              "game_id": "2026_14_MIN_NE",
+              "event_id": "22158",
+              "provider_event_id": "22158",
+              "provider_player_id": "11177",
+              "source": "bettingpros",
+              "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+              "observed_at": "2026-12-07T15:04:17.513492+00:00",
+              "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-fc3605987b1c4793ba7c1cafde1222de/offers-22158-1.json",
+              "proof_sha256": "ff144841dc12388bb51c72983b9b30f569e29caf234618dedf87421cfe42ddcd",
+              "market_id": "2f0199621385364f3796852c3dfe21a2",
+              "id_namespace": "bettingpros_provider",
+              "evidence_level": "timestamped_comparison",
+              "jurisdiction": "US-NY",
+              "book": "betrivers",
+              "line": 33.5,
+              "side": "over",
+              "odds": -108,
+              "available": true,
+              "market_status": "active",
+              "runner_status": "active",
+              "selection_id": "18_a5f805694ae8653b53af9de13ca22e05",
+              "provider_selection_id": "a5f805694ae8653b53af9de13ca22e05",
+              "book_line_id": "18_a5f805694ae8653b53af9de13ca22e05",
+              "sportsbook_url": "https://ny.betrivers.com/?InvalidReason=Ad+inactive.&OriginUrl=%2FC.ashx&btag=a_937b_1038c_&affid=332&siteid=937&adid=1038&c=&AutoR=1&page=sportsbook#home?coupon=combination|4447717089|0|append",
+              "source_updated_at": "2026-12-07T14:58:22+00:00",
+              "source_updated_at_raw": "2026-12-07 14:58:22",
+              "timestamp_timezone": "UTC"
+            },
+            "under": {
+              "player": "Kirk Cousins",
+              "team": "MIN",
+              "opponent": "NE",
+              "home_team": "NE",
+              "away_team": "MIN",
+              "kickoff": "2026-12-11T01:15:00+00:00",
+              "game_id": "2026_14_MIN_NE",
+              "event_id": "22158",
+              "provider_event_id": "22158",
+              "provider_player_id": "11177",
+              "source": "bettingpros",
+              "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+              "observed_at": "2026-12-07T15:04:17.513492+00:00",
+              "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-fc3605987b1c4793ba7c1cafde1222de/offers-22158-1.json",
+              "proof_sha256": "ff144841dc12388bb51c72983b9b30f569e29caf234618dedf87421cfe42ddcd",
+              "market_id": "2f0199621385364f3796852c3dfe21a2",
+              "id_namespace": "bettingpros_provider",
+              "evidence_level": "timestamped_comparison",
+              "jurisdiction": "US-NY",
+              "book": "betrivers",
+              "line": 33.5,
+              "side": "under",
+              "odds": -124,
+              "available": true,
+              "market_status": "active",
+              "runner_status": "active",
+              "selection_id": "18_fbf87dd4fb9a50e95930c4719032a3ff",
+              "provider_selection_id": "fbf87dd4fb9a50e95930c4719032a3ff",
+              "book_line_id": "18_fbf87dd4fb9a50e95930c4719032a3ff",
+              "sportsbook_url": "https://ny.betrivers.com/?InvalidReason=Ad+inactive.&OriginUrl=%2FC.ashx&btag=a_937b_1038c_&affid=332&siteid=937&adid=1038&c=&AutoR=1&page=sportsbook#home?coupon=combination|4447717090|0|append",
+              "source_updated_at": "2026-12-07T14:58:22+00:00",
+              "source_updated_at_raw": "2026-12-07 14:58:22",
+              "timestamp_timezone": "UTC"
+            }
+          },
+          "original_provenance": {
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+            "observed_at": "2026-12-07T15:04:17.513492+00:00",
+            "source_updated_at": "2026-12-07T14:58:22+00:00",
+            "provider_event_id": "22158",
+            "event_id": "22158"
+          }
+        },
+        "observed_at": "2026-12-07T15:04:17.513492+00:00",
+        "source_updated_at": "2026-12-07T14:58:22+00:00"
+      },
+      {
+        "game_id": "2026_14_MIN_NE",
+        "player_id": "00-0038476",
+        "player": "Tommy DeVito",
+        "book": "betrivers",
+        "line": 29.5,
+        "kickoff": "2026-12-11T01:15:00+00:00",
+        "market_only_p_over": 0.48542880932556204,
+        "independent_p_over": 0.17133102513640408,
+        "calibrated_p_over": 0.43984510386497544,
+        "conditional_p_over": 0.17673761201196003,
+        "conditional_p_push": 0.0,
+        "production_p_push": 0.0,
+        "model_weight": 0.1451258421903889,
+        "mean": 21.681778963276177,
+        "quote_verification": {
+          "status": "verified",
+          "checked_at": "2026-12-07T15:04:18.529774+00:00",
+          "reason": "exact_open_paired_quote",
+          "evidence_level": "timestamped_comparison",
+          "source": "bettingpros",
+          "jurisdiction": "US-NY",
+          "source_updated_at": "2026-12-07T14:58:22+00:00",
+          "observed_at": "2026-12-07T15:04:17.513492+00:00",
+          "market_id": "7673ef2d5d53cbf95d5d37835a46664a",
+          "observed_candidates": [],
+          "sides": {
+            "over": {
+              "player": "Tommy DeVito",
+              "team": "NE",
+              "opponent": "MIN",
+              "home_team": "NE",
+              "away_team": "MIN",
+              "kickoff": "2026-12-11T01:15:00+00:00",
+              "game_id": "2026_14_MIN_NE",
+              "event_id": "22158",
+              "provider_event_id": "22158",
+              "provider_player_id": "25746",
+              "source": "bettingpros",
+              "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+              "observed_at": "2026-12-07T15:04:17.513492+00:00",
+              "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-fc3605987b1c4793ba7c1cafde1222de/offers-22158-1.json",
+              "proof_sha256": "ff144841dc12388bb51c72983b9b30f569e29caf234618dedf87421cfe42ddcd",
+              "market_id": "7673ef2d5d53cbf95d5d37835a46664a",
+              "id_namespace": "bettingpros_provider",
+              "evidence_level": "timestamped_comparison",
+              "jurisdiction": "US-NY",
+              "book": "betrivers",
+              "line": 29.5,
+              "side": "over",
+              "odds": -121,
+              "available": true,
+              "market_status": "active",
+              "runner_status": "active",
+              "selection_id": "18_6958801b29d85cf883a1a6a08dd2c459",
+              "provider_selection_id": "6958801b29d85cf883a1a6a08dd2c459",
+              "book_line_id": "18_6958801b29d85cf883a1a6a08dd2c459",
+              "sportsbook_url": "https://ny.betrivers.com/?InvalidReason=Ad+inactive.&OriginUrl=%2FC.ashx&btag=a_937b_1038c_&affid=332&siteid=937&adid=1038&c=&AutoR=1&page=sportsbook#home?coupon=combination|4447645273|0|append",
+              "source_updated_at": "2026-12-07T14:58:22+00:00",
+              "source_updated_at_raw": "2026-12-07 14:58:22",
+              "timestamp_timezone": "UTC"
+            },
+            "under": {
+              "player": "Tommy DeVito",
+              "team": "NE",
+              "opponent": "MIN",
+              "home_team": "NE",
+              "away_team": "MIN",
+              "kickoff": "2026-12-11T01:15:00+00:00",
+              "game_id": "2026_14_MIN_NE",
+              "event_id": "22158",
+              "provider_event_id": "22158",
+              "provider_player_id": "25746",
+              "source": "bettingpros",
+              "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+              "observed_at": "2026-12-07T15:04:17.513492+00:00",
+              "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-fc3605987b1c4793ba7c1cafde1222de/offers-22158-1.json",
+              "proof_sha256": "ff144841dc12388bb51c72983b9b30f569e29caf234618dedf87421cfe42ddcd",
+              "market_id": "7673ef2d5d53cbf95d5d37835a46664a",
+              "id_namespace": "bettingpros_provider",
+              "evidence_level": "timestamped_comparison",
+              "jurisdiction": "US-NY",
+              "book": "betrivers",
+              "line": 29.5,
+              "side": "under",
+              "odds": -110,
+              "available": true,
+              "market_status": "active",
+              "runner_status": "active",
+              "selection_id": "18_3ce59d2eb879117ad9ba031e7bd239a6",
+              "provider_selection_id": "3ce59d2eb879117ad9ba031e7bd239a6",
+              "book_line_id": "18_3ce59d2eb879117ad9ba031e7bd239a6",
+              "sportsbook_url": "https://ny.betrivers.com/?InvalidReason=Ad+inactive.&OriginUrl=%2FC.ashx&btag=a_937b_1038c_&affid=332&siteid=937&adid=1038&c=&AutoR=1&page=sportsbook#home?coupon=combination|4447645279|0|append",
+              "source_updated_at": "2026-12-07T14:58:22+00:00",
+              "source_updated_at_raw": "2026-12-07 14:58:22",
+              "timestamp_timezone": "UTC"
+            }
+          },
+          "original_provenance": {
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+            "observed_at": "2026-12-07T15:04:17.513492+00:00",
+            "source_updated_at": "2026-12-07T14:58:22+00:00",
+            "provider_event_id": "22158",
+            "event_id": "22158"
+          }
+        },
+        "observed_at": "2026-12-07T15:04:17.513492+00:00",
+        "source_updated_at": "2026-12-07T14:58:22+00:00"
+      }
+    ],
+    "metrics": {
+      "fit_2022_2023": {
+        "market_only": {
+          "n": 485,
+          "brier": 0.2501658547828248,
+          "log_loss": 0.6934812310044569
+        },
+        "independent_model": {
+          "n": 485,
+          "brier": 0.2547173092689647,
+          "log_loss": 0.7030769690719386
+        },
+        "calibrated_blend": {
+          "n": 485,
+          "brier": 0.2500307921100574,
+          "log_loss": 0.6932177298383735
+        },
+        "conditional_distribution": {
+          "n": 485,
+          "brier": 0.2545453903673218,
+          "log_loss": 0.702699135779097
+        }
+      },
+      "validation_2024": {
+        "market_only": {
+          "n": 425,
+          "brier": 0.2491945254987633,
+          "log_loss": 0.6915349601900602
+        },
+        "independent_model": {
+          "n": 425,
+          "brier": 0.2558756223871351,
+          "log_loss": 0.7055782033030993
+        },
+        "calibrated_blend": {
+          "n": 425,
+          "brier": 0.2494428229483191,
+          "log_loss": 0.692037041748151
+        },
+        "conditional_distribution": {
+          "n": 425,
+          "brier": 0.2562233104932801,
+          "log_loss": 0.7063020896710854
+        }
+      },
+      "exposed_benchmark_2025": {
+        "market_only": {
+          "n": 1,
+          "brier": 0.260223901391598,
+          "log_loss": 0.7135977910312362
+        },
+        "independent_model": {
+          "n": 1,
+          "brier": 0.28450880673019097,
+          "log_loss": 0.7622693523271509
+        },
+        "calibrated_blend": {
+          "n": 1,
+          "brier": 0.26368107600337237,
+          "log_loss": 0.7205160276500313
+        },
+        "conditional_distribution": {
+          "n": 1,
+          "brier": 0.28982360855814177,
+          "log_loss": 0.7729540570398563
+        }
+      }
+    },
+    "diagnostics": {
+      "invalid_candidates": 0,
+      "training": {
+        "raw_offer_rows": 29632,
+        "timestamp_and_book_eligible_sides": 8101,
+        "paired_offers": 3916,
+        "exact_event_joined_offers": 3312,
+        "selected_qb_games": 911,
+        "excluded_unmatched_pairs": 604,
+        "join_policy": "exact_utc_scheduled_time_opponent_pair_normalized_player",
+        "quote_policy": "real_book_paired_sides_updated_strictly_before_kickoff_within_24h_other_book_same_line",
+        "raw_sides_by_season": {
+          "2022": 1736,
+          "2023": 7290,
+          "2024": 8748,
+          "2025": 11858
+        },
+        "eligible_sides_by_season": {
+          "2022": 986,
+          "2023": 3004,
+          "2024": 4088,
+          "2025": 23
+        },
+        "sources": {
+          "offers": {
+            "file": "offers.parquet",
+            "sha256": "9484249efb989c829552c06395cf9309772c912150b6d2e52345399fe9ee8d36"
+          },
+          "features": {
+            "file": "features.parquet",
+            "sha256": "10f7eb5e9b70e94887bce3e1309c8c8edb2ce1bd151de1ac6a43bb8330d0e938"
+          },
+          "oof": {
+            "file": "oof_predictions.csv",
+            "sha256": "6d7c019852c29bf318c5b7506bf578085cbd79d82311c830e16d35e9af3d8381"
+          }
+        },
+        "fit_rows": 485,
+        "validation_rows": 425,
+        "limitations": [
+          "Retrospectively downloaded closing-reference quotes; no verified executable morning archive",
+          "2024 and 2025 have previously been inspected; neither is an untouched holdout",
+          "Game spread/total features use historical closing references",
+          "Conditional tails include observed exits but do not estimate a separate exit hazard",
+          "One fixed kernel experiment; not a full within-game play-volume simulator"
+        ]
+      }
+    }
+  },
+  "claude": [
+    {
+      "game_id": "2026_14_MIN_NE",
+      "player_id": "00-0038476",
+      "player": "Tommy DeVito",
+      "team": "NE",
+      "opponent": "MIN",
+      "line": 29.5,
+      "book": "fanduel",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+      "observed_at": "2026-12-07T15:04:17.513492+00:00",
+      "source_updated_at": "2026-12-07T14:59:50+00:00",
+      "season": 2026,
+      "week": 14,
+      "kickoff": "2026-12-11T01:15:00+00:00",
+      "side": "Under",
+      "odds": -104,
+      "mean": 25.17789935089493,
+      "mu_model": 25.17789935089493,
+      "mu_market": 29.939731227356827,
+      "mu_final": 28.273090070595163,
+      "mean_market": 29.939731227356827,
+      "mean_final": 28.273090070595163,
+      "scale": 1.0,
+      "p_model": 0.7099221407838779,
+      "p_market": 0.5017973073464291,
+      "p_final": 0.5784723538302957,
+      "p_push": 0.0,
+      "model_p_push": 0.0,
+      "market_p_push": 0.0,
+      "ev": 0.1346957709748109,
+      "robust_ev": null,
+      "independent_model_ev": 0.3925395838452991,
+      "market_only_ev": -0.015705281743542854,
+      "fair_odds": -137,
+      "bet_to": -131,
+      "bet_to_target": 0.02,
+      "interval80": [
+        14.217425966977538,
+        35.463379479679105
+      ],
+      "expected_margin": -5.5,
+      "game_total": 39.5,
+      "implied_team_points": 17.0,
+      "game_market": {
+        "game_id": "2026_14_MIN_NE",
+        "event_id": "401873109",
+        "home_team": "NE",
+        "away_team": "MIN",
+        "kickoff": "2026-12-11T01:15:00+00:00",
+        "home_expected_margin": -5.5,
+        "total_line": 39.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -5.5,
+            "total_line": 39.5,
+            "home_spread_odds": -114,
+            "away_spread_odds": -105,
+            "over_odds": -111,
+            "under_odds": -108,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-07T15:04:19.023389+00:00",
+        "total_observed_at": "2026-12-07T15:04:19.023389+00:00",
+        "observed_at": "2026-12-07T15:04:19.023389+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261210&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "model_weight": 0.35,
+      "n_books": 4,
+      "other_books": 3,
+      "reference_books": [
+        "betrivers",
+        "caesars",
+        "draftkings",
+        "fanduel"
+      ],
+      "native_status": "qualified",
+      "native_reasons": [],
+      "shared_safety_reasons": [],
+      "status": "qualified",
+      "reasons": [],
+      "warnings": [],
+      "starting_status": {
+        "starter": "Tommy DeVito",
+        "espn_id": "4240391",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "A.J. Brown",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-12-03T15:32:00+00:00"
+          },
+          {
+            "player": "Dametrious Crownover",
+            "position": "LT",
+            "depth": 3,
+            "status": "Out",
+            "date": "2026-12-06T20:00:00+00:00"
+          },
+          {
+            "player": "Mike Onwenu",
+            "position": "RG",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-09-23T00:27:00+00:00"
+          },
+          {
+            "player": "Marcus Bryant",
+            "position": "RT",
+            "depth": 3,
+            "status": "Out",
+            "date": "2026-12-06T20:00:00+00:00"
+          },
+          {
+            "player": "TreVeyon Henderson",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-02T18:44:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-07T15:04:18.697965+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/depthcharts",
+        "source_updated_at": "2026-12-07T15:02:58+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 9
+      },
+      "model_version": "claude-qbatt-v1.0-adapter1",
+      "policy_version": "market-center-v1",
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-12-07T15:04:18.529774+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-12-07T14:59:50+00:00",
+        "observed_at": "2026-12-07T15:04:17.513492+00:00",
+        "market_id": "7673ef2d5d53cbf95d5d37835a46664a",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Tommy DeVito",
+            "team": "NE",
+            "opponent": "MIN",
+            "home_team": "NE",
+            "away_team": "MIN",
+            "kickoff": "2026-12-11T01:15:00+00:00",
+            "game_id": "2026_14_MIN_NE",
+            "event_id": "22158",
+            "provider_event_id": "22158",
+            "provider_player_id": "25746",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+            "observed_at": "2026-12-07T15:04:17.513492+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-fc3605987b1c4793ba7c1cafde1222de/offers-22158-1.json",
+            "proof_sha256": "ff144841dc12388bb51c72983b9b30f569e29caf234618dedf87421cfe42ddcd",
+            "market_id": "7673ef2d5d53cbf95d5d37835a46664a",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "fanduel",
+            "line": 29.5,
+            "side": "over",
+            "odds": -128,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "10_6958801b29d85cf883a1a6a08dd2c459",
+            "provider_selection_id": "6958801b29d85cf883a1a6a08dd2c459",
+            "book_line_id": "10_6958801b29d85cf883a1a6a08dd2c459",
+            "sportsbook_url": "https://account.sportsbook.fanduel.com/sportsbook/addToBetslip?marketId=42.631856867&selectionId=41072017",
+            "source_updated_at": "2026-12-07T14:59:50+00:00",
+            "source_updated_at_raw": "2026-12-07 14:59:50",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Tommy DeVito",
+            "team": "NE",
+            "opponent": "MIN",
+            "home_team": "NE",
+            "away_team": "MIN",
+            "kickoff": "2026-12-11T01:15:00+00:00",
+            "game_id": "2026_14_MIN_NE",
+            "event_id": "22158",
+            "provider_event_id": "22158",
+            "provider_player_id": "25746",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+            "observed_at": "2026-12-07T15:04:17.513492+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-fc3605987b1c4793ba7c1cafde1222de/offers-22158-1.json",
+            "proof_sha256": "ff144841dc12388bb51c72983b9b30f569e29caf234618dedf87421cfe42ddcd",
+            "market_id": "7673ef2d5d53cbf95d5d37835a46664a",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "fanduel",
+            "line": 29.5,
+            "side": "under",
+            "odds": -104,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "10_3ce59d2eb879117ad9ba031e7bd239a6",
+            "provider_selection_id": "3ce59d2eb879117ad9ba031e7bd239a6",
+            "book_line_id": "10_3ce59d2eb879117ad9ba031e7bd239a6",
+            "sportsbook_url": "https://account.sportsbook.fanduel.com/sportsbook/addToBetslip?marketId=42.631856867&selectionId=41072016",
+            "source_updated_at": "2026-12-07T14:59:50+00:00",
+            "source_updated_at_raw": "2026-12-07 14:59:50",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22158&location=NY&live=false&page=1",
+          "observed_at": "2026-12-07T15:04:17.513492+00:00",
+          "source_updated_at": "2026-12-07T14:59:50+00:00",
+          "provider_event_id": "22158",
+          "event_id": "22158"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/depthcharts",
+        "observed_at": "2026-12-07T15:04:18.697965+00:00",
+        "warnings": []
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "qualified",
+      "source": "bettingpros",
+      "bet_url": "https://account.sportsbook.fanduel.com/sportsbook/addToBetslip?marketId=42.631856867&selectionId=41072016",
+      "paper_entry_status": "new_entry"
+    }
+  ]
+}
