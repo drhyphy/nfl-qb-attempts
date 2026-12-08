@@ -1,12 +1,12 @@
 {
-  "bets": 168,
-  "settled": 163,
-  "wins": 75,
+  "bets": 169,
+  "settled": 165,
+  "wins": 77,
   "losses": 88,
   "pushes": 0,
-  "unresolved": 5,
-  "units": -18.72806522074083,
-  "roi": -0.11489610564871676,
+  "unresolved": 4,
+  "units": -16.849758342433955,
+  "roi": -0.10211974752990276,
   "clv_bets": 43,
   "mean_clv": -0.0294795624074119,
   "results": [
@@ -29709,10 +29709,10 @@
       "generated_at": "2026-12-01T08:32:58.992669+00:00",
       "snapshot": "20261201T083258992669Z.json",
       "model_version": "attempts-v2.0",
-      "actual": null,
-      "result": "unresolved",
-      "profit_1u": null,
-      "settlement_reason": "official_final_score_unavailable",
+      "actual": 14.0,
+      "result": "win",
+      "profit_1u": 0.9523809523809523,
+      "settlement_reason": "official_player_stat",
       "clv": null,
       "closing_probability": null,
       "closing_books": 0,
@@ -31360,10 +31360,10 @@
       "generated_at": "2026-12-03T11:44:23.363213+00:00",
       "snapshot": "20261203T114423363213Z.json",
       "model_version": "attempts-v2.0",
-      "actual": null,
-      "result": "unresolved",
-      "profit_1u": null,
-      "settlement_reason": "official_final_score_unavailable",
+      "actual": 24.0,
+      "result": "win",
+      "profit_1u": 0.925925925925926,
+      "settlement_reason": "official_player_stat",
       "clv": null,
       "closing_probability": null,
       "closing_books": 0,
@@ -31924,6 +31924,169 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_14_KC_CIN",
+      "player_id": "00-0036442",
+      "player": "Joe Burrow",
+      "team": "CIN",
+      "opponent": "KC",
+      "line": 37.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22168&location=NY&live=false&page=1",
+      "observed_at": "2026-12-08T06:08:00.874433+00:00",
+      "source_updated_at": "2026-12-08T06:04:51+00:00",
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "side": "under",
+      "odds": -105.0,
+      "mean": 34.243305711173896,
+      "interval80": [
+        22.856778052295343,
+        44.737945066470274
+      ],
+      "p_model": 0.6638292125549489,
+      "p_market": 0.5101214574898785,
+      "p_final": 0.5869753350224136,
+      "p_push": 0.0,
+      "ev": 0.14599946361518845,
+      "robust_ev": 0.10695184456756934,
+      "market_only_ev": -0.004048582995951566,
+      "fair_odds": -142,
+      "bet_to": -132,
+      "independent_model_ev": 0.2960475102263287,
+      "expected_margin": -3.0,
+      "game_total": 47.5,
+      "implied_team_points": 22.25,
+      "game_market": {
+        "game_id": "2026_14_KC_CIN",
+        "event_id": "401873119",
+        "home_team": "CIN",
+        "away_team": "KC",
+        "kickoff": "2026-12-13T18:00:00+00:00",
+        "home_expected_margin": -3.0,
+        "total_line": 47.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -3.0,
+            "total_line": 47.5,
+            "home_spread_odds": -114,
+            "away_spread_odds": -105,
+            "over_odds": -113,
+            "under_odds": -107,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-08T06:08:02.361550+00:00",
+        "total_observed_at": "2026-12-08T06:08:02.361550+00:00",
+        "observed_at": "2026-12-08T06:08:02.361550+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.10169830608113992,
+        "close": 0.6286421707170746,
+        "trailing": 0.26965952320178543
+      },
+      "scenario_means": {
+        "underdog_7": 33.56103245226429,
+        "pickem": 34.755010655356095,
+        "favorite_7": 34.96600943562884
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.5265017667844523,
+        "neutral_pass12": 0.6736474694589878,
+        "trail_pass12": 0.7362318840579709
+      },
+      "warnings": [
+        "Large model\u2013market disagreement",
+        "Only one reference book"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5101214574898785,
+          "ev": -0.004048582995951566
+        },
+        "0.35": {
+          "p_win": 0.563919171762653,
+          "ev": 0.1009850496318464
+        },
+        "0.5": {
+          "p_win": 0.5869753350224136,
+          "ev": 0.14599946361518845
+        },
+        "0.65": {
+          "p_win": 0.6100314982821742,
+          "ev": 0.1910138775985305
+        },
+        "1.0": {
+          "p_win": 0.6638292125549489,
+          "ev": 0.2960475102263287
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 1,
+      "reference_books": [
+        "fanduel"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Joe Burrow",
+        "espn_id": "3915511",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Tee Higgins",
+            "position": "WR2",
+            "depth": 1,
+            "status": "Out",
+            "date": "2026-12-07T20:15:00+00:00"
+          },
+          {
+            "player": "Erick All Jr.",
+            "position": "TE",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-10-28T19:05:00+00:00"
+          },
+          {
+            "player": "Tanner Hudson",
+            "position": "TE",
+            "depth": 6,
+            "status": "Injured Reserve",
+            "date": "2026-10-19T23:18:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-08T06:08:01.972208+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/4/depthcharts",
+        "source_updated_at": "2026-12-08T06:05:16+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 12
+      },
+      "generated_at": "2026-12-08T06:08:02.578078+00:00",
+      "snapshot": "20261208T060802578078Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -31932,14 +32095,14 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 168,
-      "settled": 163,
-      "wins": 75,
+      "bets": 169,
+      "settled": 165,
+      "wins": 77,
       "losses": 88,
       "pushes": 0,
-      "unresolved": 5,
-      "units": -18.72806522074083,
-      "roi": -0.11489610564871676,
+      "unresolved": 4,
+      "units": -16.849758342433955,
+      "roi": -0.10211974752990276,
       "clv_bets": 43,
       "mean_clv": -0.0294795624074119
     }
