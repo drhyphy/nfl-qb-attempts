@@ -1,10 +1,10 @@
 {
-  "bets": 172,
+  "bets": 173,
   "settled": 165,
   "wins": 77,
   "losses": 88,
   "pushes": 0,
-  "unresolved": 7,
+  "unresolved": 8,
   "units": -16.849758342433955,
   "roi": -0.10211974752990276,
   "clv_bets": 43,
@@ -32611,6 +32611,198 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_14_ATL_CLE",
+      "player_id": "00-0027973",
+      "player": "Andy Dalton",
+      "team": "ATL",
+      "opponent": "CLE",
+      "line": 29.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22161&location=NY&live=false&page=1",
+      "observed_at": "2026-12-10T05:02:43.759280+00:00",
+      "source_updated_at": "2026-12-10T04:53:19+00:00",
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "side": "under",
+      "odds": -114.0,
+      "mean": 20.089121693115587,
+      "interval80": [
+        8.702594034237036,
+        30.58376104841197
+      ],
+      "p_model": 0.8718507731055194,
+      "p_market": 0.5,
+      "p_final": 0.6301477705869318,
+      "p_push": 0.0,
+      "ev": 0.18290897285617025,
+      "robust_ev": 0.14536511320704737,
+      "market_only_ev": -0.06140350877192985,
+      "fair_odds": -170,
+      "bet_to": -157,
+      "independent_model_ev": 0.6366321530226416,
+      "expected_margin": -3.0,
+      "game_total": 35.5,
+      "implied_team_points": 16.25,
+      "game_market": {
+        "game_id": "2026_14_ATL_CLE",
+        "event_id": "401873110",
+        "home_team": "CLE",
+        "away_team": "ATL",
+        "kickoff": "2026-12-13T18:00:00+00:00",
+        "home_expected_margin": 3.0,
+        "total_line": 35.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 3.0,
+            "total_line": 35.5,
+            "home_spread_odds": -121,
+            "away_spread_odds": 101,
+            "over_odds": -113,
+            "under_odds": -106,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-10T05:02:46.543763+00:00",
+        "total_observed_at": "2026-12-10T05:02:46.543763+00:00",
+        "observed_at": "2026-12-10T05:02:46.543763+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.0909076310965559,
+        "close": 0.6678467322520821,
+        "trailing": 0.24124563665136198
+      },
+      "scenario_means": {
+        "underdog_7": 19.487865190363923,
+        "pickem": 20.54006407017934,
+        "favorite_7": 20.60968627097874
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4463276836158192,
+        "neutral_pass12": 0.546,
+        "trail_pass12": 0.6710997442455242
+      },
+      "warnings": [
+        "Large model\u2013market disagreement"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5,
+          "ev": -0.06140350877192985
+        },
+        "0.35": {
+          "p_win": 0.6301477705869318,
+          "ev": 0.18290897285617025
+        },
+        "0.5": {
+          "p_win": 0.6859253865527597,
+          "ev": 0.28761432212535587
+        },
+        "0.65": {
+          "p_win": 0.7417030025185876,
+          "ev": 0.3923196713945415
+        },
+        "1.0": {
+          "p_win": 0.8718507731055194,
+          "ev": 0.6366321530226416
+        }
+      },
+      "model_weight": 0.35,
+      "other_books": 3,
+      "reference_books": [
+        "bet365",
+        "caesars",
+        "fanatics"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Andy Dalton",
+        "espn_id": "14012",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Jahan Dotson",
+            "position": "WR2",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-09T21:02:00+00:00"
+          },
+          {
+            "player": "Zachariah Branch",
+            "position": "WR3",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-09T21:08:00+00:00"
+          },
+          {
+            "player": "Beaux Collins",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Questionable",
+            "date": "2026-12-10T00:22:00+00:00"
+          },
+          {
+            "player": "Michael Jerrell",
+            "position": "LT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-10-24T23:44:00+00:00"
+          },
+          {
+            "player": "Michael Jerrell",
+            "position": "RT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-10-24T23:44:00+00:00"
+          },
+          {
+            "player": "Kyle Pitts Sr.",
+            "position": "TE",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-09T20:49:00+00:00"
+          },
+          {
+            "player": "Brian Robinson Jr.",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-09T18:27:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-10T05:02:45.628214+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/1/depthcharts",
+        "source_updated_at": "2026-12-10T04:57:44+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 1,
+        "qb_games": 32,
+        "season_games": 0
+      },
+      "generated_at": "2026-12-10T05:02:46.747676+00:00",
+      "snapshot": "20261210T050246747676Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -32619,12 +32811,12 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 172,
+      "bets": 173,
       "settled": 165,
       "wins": 77,
       "losses": 88,
       "pushes": 0,
-      "unresolved": 7,
+      "unresolved": 8,
       "units": -16.849758342433955,
       "roi": -0.10211974752990276,
       "clv_bets": 43,
