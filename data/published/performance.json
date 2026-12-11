@@ -1,12 +1,12 @@
 {
-  "bets": 173,
-  "settled": 165,
+  "bets": 174,
+  "settled": 166,
   "wins": 77,
-  "losses": 88,
+  "losses": 89,
   "pushes": 0,
   "unresolved": 8,
-  "units": -16.849758342433955,
-  "roi": -0.10211974752990276,
+  "units": -17.849758342433955,
+  "roi": -0.10752866471345755,
   "clv_bets": 43,
   "mean_clv": -0.0294795624074119,
   "results": [
@@ -31916,10 +31916,10 @@
       "generated_at": "2026-12-07T15:04:19.382445+00:00",
       "snapshot": "20261207T150419382445Z.json",
       "model_version": "attempts-v2.0",
-      "actual": null,
-      "result": "unresolved",
-      "profit_1u": null,
-      "settlement_reason": "official_final_score_unavailable",
+      "actual": 33.0,
+      "result": "loss",
+      "profit_1u": -1.0,
+      "settlement_reason": "official_player_stat",
       "clv": null,
       "closing_probability": null,
       "closing_books": 0,
@@ -32803,6 +32803,192 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_14_HOU_WAS",
+      "player_id": "00-0039910",
+      "player": "Jayden Daniels",
+      "team": "WAS",
+      "opponent": "HOU",
+      "line": 33.5,
+      "book": "fanatics",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22160&location=NY&live=false&page=1",
+      "observed_at": "2026-12-11T07:07:20.997843+00:00",
+      "source_updated_at": "2026-12-11T06:43:52+00:00",
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "side": "under",
+      "odds": -110.0,
+      "mean": 27.868856573545585,
+      "interval80": [
+        16.482328914667036,
+        38.36349592884197
+      ],
+      "p_model": 0.7550918770750707,
+      "p_market": 0.5105991025339542,
+      "p_final": 0.6328454898045125,
+      "p_push": 0.0,
+      "ev": 0.20815957144497843,
+      "robust_ev": 0.16997775326316011,
+      "market_only_ev": -0.02521989516245099,
+      "fair_odds": -172,
+      "bet_to": -159,
+      "independent_model_ev": 0.4415390380524078,
+      "expected_margin": -3.0,
+      "game_total": 44.5,
+      "implied_team_points": 20.75,
+      "game_market": {
+        "game_id": "2026_14_HOU_WAS",
+        "event_id": "401873113",
+        "home_team": "WAS",
+        "away_team": "HOU",
+        "kickoff": "2026-12-13T18:00:00+00:00",
+        "home_expected_margin": -3.0,
+        "total_line": 44.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -3.0,
+            "total_line": 44.5,
+            "home_spread_odds": -109,
+            "away_spread_odds": -110,
+            "over_odds": -113,
+            "under_odds": -106,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-11T07:07:24.006648+00:00",
+        "total_observed_at": "2026-12-11T07:07:24.006648+00:00",
+        "observed_at": "2026-12-11T07:07:24.006648+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261213&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.09999428975487148,
+        "close": 0.6388793300500218,
+        "trailing": 0.26112638019510664
+      },
+      "scenario_means": {
+        "underdog_7": 27.262601878601686,
+        "pickem": 28.32354759475351,
+        "favorite_7": 28.401916631889318
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.47619047619047616,
+        "neutral_pass12": 0.6170212765957447,
+        "trail_pass12": 0.6879746835443037
+      },
+      "warnings": [
+        "Large model\u2013market disagreement"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5105991025339542,
+          "ev": -0.02521989516245099
+        },
+        "0.35": {
+          "p_win": 0.596171573623345,
+          "ev": 0.13814573146274967
+        },
+        "0.5": {
+          "p_win": 0.6328454898045125,
+          "ev": 0.20815957144497843
+        },
+        "0.65": {
+          "p_win": 0.6695194059856799,
+          "ev": 0.2781734114272071
+        },
+        "1.0": {
+          "p_win": 0.7550918770750707,
+          "ev": 0.4415390380524078
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 4,
+      "reference_books": [
+        "betmgm",
+        "caesars",
+        "draftkings",
+        "fanduel"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Jayden Daniels",
+        "espn_id": "4426348",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Terry McLaurin",
+            "position": "WR1",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-10-30T17:12:00+00:00"
+          },
+          {
+            "player": "Antonio Williams",
+            "position": "WR2",
+            "depth": 1,
+            "status": "Out",
+            "date": "2026-12-09T18:08:00+00:00"
+          },
+          {
+            "player": "Jaylin Lane",
+            "position": "WR2",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-10-22T00:47:00+00:00"
+          },
+          {
+            "player": "Luke McCaffrey",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Questionable",
+            "date": "2026-12-11T01:17:00+00:00"
+          },
+          {
+            "player": "Laremy Tunsil",
+            "position": "LT",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-09T19:44:00+00:00"
+          },
+          {
+            "player": "Jeremy McNichols",
+            "position": "RB",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-11-04T17:09:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-11T07:07:23.723716+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/28/depthcharts",
+        "source_updated_at": "2026-12-11T07:04:49+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 31,
+        "season_games": 11
+      },
+      "generated_at": "2026-12-11T07:07:24.516856+00:00",
+      "snapshot": "20261211T070724516856Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -32811,14 +32997,14 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 173,
-      "settled": 165,
+      "bets": 174,
+      "settled": 166,
       "wins": 77,
-      "losses": 88,
+      "losses": 89,
       "pushes": 0,
       "unresolved": 8,
-      "units": -16.849758342433955,
-      "roi": -0.10211974752990276,
+      "units": -17.849758342433955,
+      "roi": -0.10752866471345755,
       "clv_bets": 43,
       "mean_clv": -0.0294795624074119
     }
