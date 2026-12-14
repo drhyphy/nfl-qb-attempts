@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-12-14T17:02:30.711723+00:00",
+  "run_id": "20261214T170230711723Z",
+  "model_version": "attempts-v2.0",
+  "recommendations": [
+    {
+      "game_id": "2026_14_PIT_JAX",
+      "player_id": "00-0034771",
+      "player": "Mason Rudolph",
+      "team": "PIT",
+      "opponent": "JAX",
+      "line": 29.5,
+      "book": "draftkings",
+      "source_url": "https://www.scoresandodds.com/nfl/props/pass-attempts",
+      "observed_at": "2026-12-14T17:02:27.635940+00:00",
+      "source_updated_at": "2026-12-14T07:13:34+00:00",
+      "kickoff": "2026-12-15T01:15:00+00:00",
+      "side": "Under",
+      "odds": -106,
+      "mean": 22.77563295674911,
+      "interval80": [
+        11.389105297870557,
+        33.270272312045485
+      ],
+      "p_model": 0.7937571454340372,
+      "p_market": 0.4944303136003376,
+      "p_final": 0.6440937295171874,
+      "p_push": 0.0,
+      "ev": 0.25172932340132637,
+      "robust_ev": 0.21286139887302447,
+      "market_only_ev": -0.03912599432387215,
+      "fair_odds": -181,
+      "bet_to": -166,
+      "independent_model_ev": 0.5425846411265252,
+      "expected_margin": -6.0,
+      "game_total": 37.5,
+      "implied_team_points": 15.75,
+      "game_market": {
+        "game_id": "2026_14_PIT_JAX",
+        "event_id": "401873123",
+        "home_team": "JAX",
+        "away_team": "PIT",
+        "kickoff": "2026-12-15T01:15:00+00:00",
+        "home_expected_margin": 6.0,
+        "total_line": 37.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 6.0,
+            "total_line": 37.5,
+            "home_spread_odds": -112,
+            "away_spread_odds": -107,
+            "over_odds": -114,
+            "under_odds": -106,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-14T17:02:30.269714+00:00",
+        "total_observed_at": "2026-12-14T17:02:30.269714+00:00",
+        "observed_at": "2026-12-14T17:02:30.269714+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261214&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.06891309204191313,
+        "close": 0.6295726123171874,
+        "trailing": 0.30151429564089927
+      },
+      "scenario_means": {
+        "underdog_7": 22.639378586359665,
+        "pickem": 23.593159179085784,
+        "favorite_7": 23.54617266765247
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.44751381215469616,
+        "neutral_pass12": 0.6046511627906976,
+        "trail_pass12": 0.7367781155015197
+      },
+      "warnings": [
+        "Large model\u2013market disagreement"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.4944303136003376,
+          "ev": -0.03912599432387215
+        },
+        "0.35": {
+          "p_win": 0.5991947047421324,
+          "ev": 0.16447272808376678
+        },
+        "0.5": {
+          "p_win": 0.6440937295171874,
+          "ev": 0.25172932340132637
+        },
+        "0.65": {
+          "p_win": 0.6889927542922423,
+          "ev": 0.33898591871888595
+        },
+        "1.0": {
+          "p_win": 0.7937571454340372,
+          "ev": 0.5425846411265252
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 4,
+      "reference_books": [
+        "bet365",
+        "betmgm",
+        "caesars",
+        "fanatics"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Mason Rudolph",
+        "espn_id": "3116407",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Ben Skowronek",
+            "position": "WR1",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-11-26T22:43:00+00:00"
+          },
+          {
+            "player": "Mason McCormick",
+            "position": "LG",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-12T00:50:00+00:00"
+          },
+          {
+            "player": "Rico Dowdle",
+            "position": "RB",
+            "depth": 2,
+            "status": "Questionable",
+            "date": "2026-12-12T19:44:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-14T17:02:30.033547+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/23/depthcharts",
+        "source_updated_at": "2026-12-14T17:02:01+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 27,
+        "season_games": 2
+      }
+    }
+  ]
+}
