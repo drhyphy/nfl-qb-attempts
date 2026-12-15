@@ -39768,11 +39768,28 @@
       "actual_wager": false,
       "stake_units": 1.0,
       "settlement": {
-        "result": "pending",
-        "actual": null,
-        "profit_1u": null
+        "result": "loss",
+        "actual": 30,
+        "profit_1u": -1.0,
+        "settlement_reason": "final_participating_player_stat",
+        "actual_wager": false,
+        "evidence_observed_at": "2026-12-15T11:24:33.368113+00:00",
+        "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873123"
       },
-      "settlement_history": [],
+      "settlement_history": [
+        {
+          "at": "2026-12-15T11:24:33.374180+00:00",
+          "grade": {
+            "result": "loss",
+            "actual": 30,
+            "profit_1u": -1.0,
+            "settlement_reason": "final_participating_player_stat",
+            "actual_wager": false,
+            "evidence_observed_at": "2026-12-15T11:24:33.368113+00:00",
+            "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873123"
+          }
+        }
+      ],
       "verified_clv": {
         "value": null,
         "books": 0,
@@ -40071,6 +40088,1100 @@
           }
         }
       ],
+      "verified_clv": {
+        "value": null,
+        "books": 0,
+        "definition": "verified_paired_probability_times_entry_decimal_minus_one_conditional_on_no_push"
+      }
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "player": "Joe Milton III",
+      "team": "PHI",
+      "opponent": "SEA",
+      "line": 30.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21960&location=NY&live=false&page=1",
+      "observed_at": "2026-12-15T11:23:06.788711+00:00",
+      "source_updated_at": "2026-12-15T11:15:59+00:00",
+      "kickoff": "2026-12-19T22:00:00+00:00",
+      "side": "Under",
+      "odds": -111,
+      "mean": 26.58276657309239,
+      "interval80": [
+        15.196238914213836,
+        37.077405928388764
+      ],
+      "p_model": 0.6897066819366691,
+      "p_market": 0.5121526399136862,
+      "p_final": 0.5742965546217302,
+      "p_push": 0.0,
+      "ev": 0.09168083806473049,
+      "robust_ev": 0.05366282004671241,
+      "market_only_ev": -0.026448585389299173,
+      "fair_odds": -135,
+      "bet_to": -126,
+      "independent_model_ev": 0.3110640530507853,
+      "expected_margin": -11.5,
+      "game_total": 39.5,
+      "implied_team_points": 14.0,
+      "game_market": {
+        "game_id": "2026_15_SEA_PHI",
+        "event_id": "401873125",
+        "home_team": "PHI",
+        "away_team": "SEA",
+        "kickoff": "2026-12-19T22:00:00+00:00",
+        "home_expected_margin": -11.5,
+        "total_line": 39.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -11.5,
+            "total_line": 39.5,
+            "home_spread_odds": -111,
+            "away_spread_odds": -108,
+            "over_odds": -106,
+            "under_odds": -113,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "total_observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261219&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.04078130827749952,
+        "close": 0.5461977724008955,
+        "trailing": 0.4130209193216049
+      },
+      "scenario_means": {
+        "underdog_7": 27.248676522886452,
+        "pickem": 28.284536444788326,
+        "favorite_7": 28.319629262530768
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4685714285714286,
+        "neutral_pass12": 0.592128801431127,
+        "trail_pass12": 0.7795774647887324
+      },
+      "warnings": [
+        "Large model\u2013market disagreement",
+        "role_not_confirmed_at_entry"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5121526399136862,
+          "ev": -0.026448585389299173
+        },
+        "0.35": {
+          "p_win": 0.5742965546217302,
+          "ev": 0.09168083806473049
+        },
+        "0.5": {
+          "p_win": 0.6009296609251776,
+          "ev": 0.14230773383074302
+        },
+        "0.65": {
+          "p_win": 0.627562767228625,
+          "ev": 0.19293462959675567
+        },
+        "1.0": {
+          "p_win": 0.6897066819366691,
+          "ev": 0.3110640530507853
+        }
+      },
+      "model_weight": 0.35,
+      "other_books": 2,
+      "reference_books": [
+        "caesars",
+        "fanduel"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Joe Milton III",
+        "espn_id": "4360698",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Dontayvion Wicks",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-11-21T21:09:00+00:00"
+          },
+          {
+            "player": "Lane Johnson",
+            "position": "RT",
+            "depth": 3,
+            "status": "Out",
+            "date": "2026-10-26T22:53:00+00:00"
+          },
+          {
+            "player": "Dallas Goedert",
+            "position": "TE",
+            "depth": 1,
+            "status": "Out",
+            "date": "2026-12-14T16:46:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-15T11:23:07.492869+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/21/depthcharts",
+        "source_updated_at": "2026-12-15T11:22:46+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 6,
+        "season_games": 5
+      },
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-12-15T11:23:07.308747+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-12-15T11:15:59+00:00",
+        "observed_at": "2026-12-15T11:23:06.788711+00:00",
+        "market_id": "f1ea4402e86a983d5b78080c82a9ffca",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Joe Milton III",
+            "team": "PHI",
+            "opponent": "SEA",
+            "home_team": "PHI",
+            "away_team": "SEA",
+            "kickoff": "2026-12-19T22:00:00+00:00",
+            "game_id": "2026_15_SEA_PHI",
+            "event_id": "21960",
+            "provider_event_id": "21960",
+            "provider_player_id": "25967",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21960&location=NY&live=false&page=1",
+            "observed_at": "2026-12-15T11:23:06.788711+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-f9ba39aa88b645b4875dd0e604c392bc/offers-21960-1.json",
+            "proof_sha256": "19bf1d3e9316a18df7ec0d3b86461f5796f22f139edb7bffa52beef8400810a0",
+            "market_id": "f1ea4402e86a983d5b78080c82a9ffca",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "draftkings",
+            "line": 30.5,
+            "side": "over",
+            "odds": -115,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "12_f7a81f7662c6abcaee925dc05bc9f08f",
+            "provider_selection_id": "f7a81f7662c6abcaee925dc05bc9f08f",
+            "book_line_id": "12_f7a81f7662c6abcaee925dc05bc9f08f",
+            "sportsbook_url": "https://sportsbook.draftkings.com/event/34118079?outcomes=0QA397703656%232405001264_13L88808Q1-1779018863Q20",
+            "source_updated_at": "2026-12-15T11:15:59+00:00",
+            "source_updated_at_raw": "2026-12-15 11:15:59",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Joe Milton III",
+            "team": "PHI",
+            "opponent": "SEA",
+            "home_team": "PHI",
+            "away_team": "SEA",
+            "kickoff": "2026-12-19T22:00:00+00:00",
+            "game_id": "2026_15_SEA_PHI",
+            "event_id": "21960",
+            "provider_event_id": "21960",
+            "provider_player_id": "25967",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21960&location=NY&live=false&page=1",
+            "observed_at": "2026-12-15T11:23:06.788711+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-f9ba39aa88b645b4875dd0e604c392bc/offers-21960-1.json",
+            "proof_sha256": "19bf1d3e9316a18df7ec0d3b86461f5796f22f139edb7bffa52beef8400810a0",
+            "market_id": "f1ea4402e86a983d5b78080c82a9ffca",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "draftkings",
+            "line": 30.5,
+            "side": "under",
+            "odds": -111,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "12_18c27bbe71b1d3b95aad9b74c44d9103",
+            "provider_selection_id": "18c27bbe71b1d3b95aad9b74c44d9103",
+            "book_line_id": "12_18c27bbe71b1d3b95aad9b74c44d9103",
+            "sportsbook_url": "https://sportsbook.draftkings.com/event/34118079?outcomes=0QA397703656%232405001355_13L88808Q1-1879748411Q20",
+            "source_updated_at": "2026-12-15T11:15:59+00:00",
+            "source_updated_at_raw": "2026-12-15 11:15:59",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21960&location=NY&live=false&page=1",
+          "observed_at": "2026-12-15T11:23:06.788711+00:00",
+          "source_updated_at": "2026-12-15T11:15:59+00:00",
+          "provider_event_id": "21960",
+          "event_id": "21960"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/21/depthcharts",
+        "observed_at": "2026-12-15T11:23:07.492869+00:00",
+        "warnings": []
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "qualified",
+      "source": "bettingpros",
+      "bet_url": "https://sportsbook.draftkings.com/event/34118079?outcomes=0QA397703656%232405001355_13L88808Q1-1879748411Q20",
+      "paper_entry_status": "new_entry",
+      "entry_id": "0d5dc207ea54c14d781d6ae1",
+      "model": "champion",
+      "model_version": "attempts-v2.0",
+      "entry_at": "2026-12-15T11:23:07.942208+00:00",
+      "cohort": "verified_paper_entry_v1",
+      "actual_wager": false,
+      "stake_units": 1.0,
+      "settlement": {
+        "result": "pending",
+        "actual": null,
+        "profit_1u": null
+      },
+      "settlement_history": [],
+      "verified_clv": {
+        "value": null,
+        "books": 0,
+        "definition": "verified_paired_probability_times_entry_decimal_minus_one_conditional_on_no_push"
+      }
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0034857",
+      "player": "Josh Allen",
+      "team": "BUF",
+      "opponent": "CHI",
+      "line": 30.5,
+      "book": "fanduel",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21961&location=NY&live=false&page=1",
+      "observed_at": "2026-12-15T11:23:06.801728+00:00",
+      "source_updated_at": "2026-12-15T11:21:35+00:00",
+      "kickoff": "2026-12-20T01:20:00+00:00",
+      "side": "Over",
+      "odds": -110,
+      "mean": 33.132652764272365,
+      "interval80": [
+        21.746125105393812,
+        43.627292119568736
+      ],
+      "p_model": 0.6008019954262359,
+      "p_market": 0.5217646923744692,
+      "p_final": 0.5612833439003526,
+      "p_push": 0.0,
+      "ev": 0.07154092926430955,
+      "robust_ev": 0.03335911108249129,
+      "market_only_ev": -0.0039037691032860478,
+      "fair_odds": -128,
+      "bet_to": -119,
+      "independent_model_ev": 0.14698562763190492,
+      "expected_margin": 2.5,
+      "game_total": 56.5,
+      "implied_team_points": 29.5,
+      "game_market": {
+        "game_id": "2026_15_CHI_BUF",
+        "event_id": "401873126",
+        "home_team": "BUF",
+        "away_team": "CHI",
+        "kickoff": "2026-12-20T01:20:00+00:00",
+        "home_expected_margin": 2.5,
+        "total_line": 56.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 2.5,
+            "total_line": 56.5,
+            "home_spread_odds": -118,
+            "away_spread_odds": -101,
+            "over_odds": -112,
+            "under_odds": -107,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "total_observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261219&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.17572825939276523,
+        "close": 0.6266925643422497,
+        "trailing": 0.197579176264985
+      },
+      "scenario_means": {
+        "underdog_7": 32.19409494983848,
+        "pickem": 33.149023629989614,
+        "favorite_7": 33.10318520598132
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.5348837209302325,
+        "neutral_pass12": 0.5369532428355958,
+        "trail_pass12": 0.708695652173913
+      },
+      "warnings": [
+        "Market consensus includes unverified comparison-feed prices",
+        "role_not_confirmed_at_entry"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5217646923744692,
+          "ev": -0.0039037691032860478
+        },
+        "0.35": {
+          "p_win": 0.5494277484425876,
+          "ev": 0.04890751975403079
+        },
+        "0.5": {
+          "p_win": 0.5612833439003526,
+          "ev": 0.07154092926430955
+        },
+        "0.65": {
+          "p_win": 0.5731389393581175,
+          "ev": 0.09417433877458803
+        },
+        "1.0": {
+          "p_win": 0.6008019954262359,
+          "ev": 0.14698562763190492
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 4,
+      "reference_books": [
+        "bet365",
+        "betrivers",
+        "caesars",
+        "draftkings"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Josh Allen",
+        "espn_id": "3918298",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Joshua Palmer",
+            "position": "WR1",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-09T18:56:00+00:00"
+          },
+          {
+            "player": "Ar'maj Reed-Adams",
+            "position": "RG",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-11-18T01:37:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-15T11:23:07.453346+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/2/depthcharts",
+        "source_updated_at": "2026-12-15T11:22:45+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 13
+      },
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-12-15T11:23:07.308747+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-12-15T11:21:35+00:00",
+        "observed_at": "2026-12-15T11:23:06.801728+00:00",
+        "market_id": "789a642b83732cf90d972302172a7342",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Josh Allen",
+            "team": "BUF",
+            "opponent": "CHI",
+            "home_team": "BUF",
+            "away_team": "CHI",
+            "kickoff": "2026-12-20T01:20:00+00:00",
+            "game_id": "2026_15_CHI_BUF",
+            "event_id": "21961",
+            "provider_event_id": "21961",
+            "provider_player_id": "17298",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21961&location=NY&live=false&page=1",
+            "observed_at": "2026-12-15T11:23:06.801728+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-f9ba39aa88b645b4875dd0e604c392bc/offers-21961-1.json",
+            "proof_sha256": "61f9d7051bec95e0a954c7c3e89df2b1cfdf57bfd6492215f8a16731dd9f8f5d",
+            "market_id": "789a642b83732cf90d972302172a7342",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "fanduel",
+            "line": 30.5,
+            "side": "over",
+            "odds": -110,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "10_4466a5082c2877e3cda33a9388106769",
+            "provider_selection_id": "4466a5082c2877e3cda33a9388106769",
+            "book_line_id": "10_4466a5082c2877e3cda33a9388106769",
+            "sportsbook_url": "https://account.sportsbook.fanduel.com/sportsbook/addToBetslip?marketId=42.633962537&selectionId=16503660",
+            "source_updated_at": "2026-12-15T11:21:35+00:00",
+            "source_updated_at_raw": "2026-12-15 11:21:35",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Josh Allen",
+            "team": "BUF",
+            "opponent": "CHI",
+            "home_team": "BUF",
+            "away_team": "CHI",
+            "kickoff": "2026-12-20T01:20:00+00:00",
+            "game_id": "2026_15_CHI_BUF",
+            "event_id": "21961",
+            "provider_event_id": "21961",
+            "provider_player_id": "17298",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21961&location=NY&live=false&page=1",
+            "observed_at": "2026-12-15T11:23:06.801728+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-f9ba39aa88b645b4875dd0e604c392bc/offers-21961-1.json",
+            "proof_sha256": "61f9d7051bec95e0a954c7c3e89df2b1cfdf57bfd6492215f8a16731dd9f8f5d",
+            "market_id": "789a642b83732cf90d972302172a7342",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "fanduel",
+            "line": 30.5,
+            "side": "under",
+            "odds": -120,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "10_fc13f4cc6b611f544bb08baf13216e1f",
+            "provider_selection_id": "fc13f4cc6b611f544bb08baf13216e1f",
+            "book_line_id": "10_fc13f4cc6b611f544bb08baf13216e1f",
+            "sportsbook_url": "https://account.sportsbook.fanduel.com/sportsbook/addToBetslip?marketId=42.633962537&selectionId=16503661",
+            "source_updated_at": "2026-12-15T11:21:35+00:00",
+            "source_updated_at_raw": "2026-12-15 11:21:35",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21961&location=NY&live=false&page=1",
+          "observed_at": "2026-12-15T11:23:06.801728+00:00",
+          "source_updated_at": "2026-12-15T11:21:35+00:00",
+          "provider_event_id": "21961",
+          "event_id": "21961"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/2/depthcharts",
+        "observed_at": "2026-12-15T11:23:07.453346+00:00",
+        "warnings": []
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "qualified",
+      "source": "bettingpros",
+      "bet_url": "https://account.sportsbook.fanduel.com/sportsbook/addToBetslip?marketId=42.633962537&selectionId=16503660",
+      "paper_entry_status": "new_entry",
+      "entry_id": "7123e6627044c64bcedf6e15",
+      "model": "champion",
+      "model_version": "attempts-v2.0",
+      "entry_at": "2026-12-15T11:23:07.942208+00:00",
+      "cohort": "verified_paper_entry_v1",
+      "actual_wager": false,
+      "stake_units": 1.0,
+      "settlement": {
+        "result": "pending",
+        "actual": null,
+        "profit_1u": null
+      },
+      "settlement_history": [],
+      "verified_clv": {
+        "value": null,
+        "books": 0,
+        "definition": "verified_paired_probability_times_entry_decimal_minus_one_conditional_on_no_push"
+      }
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0039918",
+      "player": "Caleb Williams",
+      "team": "CHI",
+      "opponent": "BUF",
+      "line": 34.5,
+      "book": "caesars",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21961&location=NY&live=false&page=1",
+      "observed_at": "2026-12-15T11:23:06.801728+00:00",
+      "source_updated_at": "2026-12-15T11:11:58+00:00",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-20T01:20:00+00:00",
+      "side": "Over",
+      "odds": -107,
+      "mean": 37.853788737072946,
+      "mu_model": 37.853788737072946,
+      "mu_market": 34.845714863227194,
+      "mu_final": 35.89854071907321,
+      "mean_market": 34.845714863227194,
+      "mean_final": 35.89854071907321,
+      "scale": 1.0,
+      "p_model": 0.6384744170723038,
+      "p_market": 0.49376606029547665,
+      "p_final": 0.5438858398764236,
+      "p_push": 0.0,
+      "model_p_push": 0.0,
+      "market_p_push": 0.0,
+      "ev": 0.05219036312541758,
+      "robust_ev": null,
+      "independent_model_ev": 0.23517947975669984,
+      "market_only_ev": -0.04477033195174146,
+      "fair_odds": -119,
+      "bet_to": -114,
+      "bet_to_target": 0.02,
+      "interval80": [
+        26.893315353155558,
+        48.13926886585712
+      ],
+      "expected_margin": -2.5,
+      "game_total": 56.5,
+      "implied_team_points": 27.0,
+      "game_market": {
+        "game_id": "2026_15_CHI_BUF",
+        "event_id": "401873126",
+        "home_team": "BUF",
+        "away_team": "CHI",
+        "kickoff": "2026-12-20T01:20:00+00:00",
+        "home_expected_margin": 2.5,
+        "total_line": 56.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 2.5,
+            "total_line": 56.5,
+            "home_spread_odds": -118,
+            "away_spread_odds": -101,
+            "over_odds": -112,
+            "under_odds": -107,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "total_observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261219&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "model_weight": 0.35,
+      "n_books": 5,
+      "other_books": 4,
+      "reference_books": [
+        "bet365",
+        "betrivers",
+        "caesars",
+        "draftkings",
+        "fanduel"
+      ],
+      "native_status": "qualified",
+      "native_reasons": [],
+      "shared_safety_reasons": [],
+      "status": "qualified",
+      "reasons": [],
+      "warnings": [
+        "Market consensus includes unverified comparison-feed prices",
+        "role_not_confirmed_at_entry"
+      ],
+      "starting_status": {
+        "starter": "Caleb Williams",
+        "espn_id": "4431611",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Braxton Jones",
+            "position": "LT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-11-05T03:40:00+00:00"
+          },
+          {
+            "player": "Colston Loveland",
+            "position": "TE",
+            "depth": 1,
+            "status": "Out",
+            "date": "2026-12-14T16:29:00+00:00"
+          },
+          {
+            "player": "Hayden Large",
+            "position": "TE",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-12T20:18:00+00:00"
+          },
+          {
+            "player": "Cole Kmet",
+            "position": "TE",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-10-23T21:36:00+00:00"
+          },
+          {
+            "player": "Stephen Carlson",
+            "position": "TE",
+            "depth": 6,
+            "status": "Out",
+            "date": "2026-12-14T20:03:00+00:00"
+          },
+          {
+            "player": "D'Andre Swift",
+            "position": "RB",
+            "depth": 1,
+            "status": "Out",
+            "date": "2026-12-13T16:44:00+00:00"
+          },
+          {
+            "player": "Zavier Scott",
+            "position": "RB",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-11-05T21:19:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-15T11:23:07.463128+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/3/depthcharts",
+        "source_updated_at": "2026-12-15T11:22:48+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 40
+      },
+      "model_version": "claude-qbatt-v1.0-adapter1",
+      "policy_version": "market-center-v1",
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-12-15T11:23:07.308747+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-12-15T11:11:58+00:00",
+        "observed_at": "2026-12-15T11:23:06.801728+00:00",
+        "market_id": "ccce1334c8f954e72f3640d709b89f46",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Caleb Williams",
+            "team": "CHI",
+            "opponent": "BUF",
+            "home_team": "BUF",
+            "away_team": "CHI",
+            "kickoff": "2026-12-20T01:20:00+00:00",
+            "game_id": "2026_15_CHI_BUF",
+            "event_id": "21961",
+            "provider_event_id": "21961",
+            "provider_player_id": "23084",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21961&location=NY&live=false&page=1",
+            "observed_at": "2026-12-15T11:23:06.801728+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-f9ba39aa88b645b4875dd0e604c392bc/offers-21961-1.json",
+            "proof_sha256": "61f9d7051bec95e0a954c7c3e89df2b1cfdf57bfd6492215f8a16731dd9f8f5d",
+            "market_id": "ccce1334c8f954e72f3640d709b89f46",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "caesars",
+            "line": 34.5,
+            "side": "over",
+            "odds": -107,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "13_cf631dc134972d4014fb2d0dd758cbe4",
+            "provider_selection_id": "cf631dc134972d4014fb2d0dd758cbe4",
+            "book_line_id": "13_cf631dc134972d4014fb2d0dd758cbe4",
+            "sportsbook_url": "https://sportsbook.caesars.com/us/ny/bet/betslip?selectionIds=efac5b03-b1fe-3131-a2d4-846294bb177c",
+            "source_updated_at": "2026-12-15T11:11:58+00:00",
+            "source_updated_at_raw": "2026-12-15 11:11:58",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Caleb Williams",
+            "team": "CHI",
+            "opponent": "BUF",
+            "home_team": "BUF",
+            "away_team": "CHI",
+            "kickoff": "2026-12-20T01:20:00+00:00",
+            "game_id": "2026_15_CHI_BUF",
+            "event_id": "21961",
+            "provider_event_id": "21961",
+            "provider_player_id": "23084",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21961&location=NY&live=false&page=1",
+            "observed_at": "2026-12-15T11:23:06.801728+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-f9ba39aa88b645b4875dd0e604c392bc/offers-21961-1.json",
+            "proof_sha256": "61f9d7051bec95e0a954c7c3e89df2b1cfdf57bfd6492215f8a16731dd9f8f5d",
+            "market_id": "ccce1334c8f954e72f3640d709b89f46",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "caesars",
+            "line": 34.5,
+            "side": "under",
+            "odds": -124,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "13_0a25f95ddd29a8bba729ea976ca64c83",
+            "provider_selection_id": "0a25f95ddd29a8bba729ea976ca64c83",
+            "book_line_id": "13_0a25f95ddd29a8bba729ea976ca64c83",
+            "sportsbook_url": "https://sportsbook.caesars.com/us/ny/bet/betslip?selectionIds=19d7fe00-b65a-33b7-aece-01edccc46ebc",
+            "source_updated_at": "2026-12-15T11:11:58+00:00",
+            "source_updated_at_raw": "2026-12-15 11:11:58",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21961&location=NY&live=false&page=1",
+          "observed_at": "2026-12-15T11:23:06.801728+00:00",
+          "source_updated_at": "2026-12-15T11:11:58+00:00",
+          "provider_event_id": "21961",
+          "event_id": "21961"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/3/depthcharts",
+        "observed_at": "2026-12-15T11:23:07.463128+00:00",
+        "warnings": []
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "qualified",
+      "source": "bettingpros",
+      "bet_url": "https://sportsbook.caesars.com/us/ny/bet/betslip?selectionIds=efac5b03-b1fe-3131-a2d4-846294bb177c",
+      "paper_entry_status": "new_entry",
+      "entry_id": "f5e1cbf2135c7c8eb921d0ac",
+      "model": "claude",
+      "entry_at": "2026-12-15T11:23:07.942208+00:00",
+      "cohort": "verified_paper_entry_v1",
+      "actual_wager": false,
+      "stake_units": 1.0,
+      "settlement": {
+        "result": "pending",
+        "actual": null,
+        "profit_1u": null
+      },
+      "settlement_history": [],
+      "verified_clv": {
+        "value": null,
+        "books": 0,
+        "definition": "verified_paired_probability_times_entry_decimal_minus_one_conditional_on_no_push"
+      }
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "player": "Joe Milton III",
+      "team": "PHI",
+      "opponent": "SEA",
+      "line": 30.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21960&location=NY&live=false&page=1",
+      "observed_at": "2026-12-15T11:23:06.788711+00:00",
+      "source_updated_at": "2026-12-15T11:15:59+00:00",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-19T22:00:00+00:00",
+      "side": "Under",
+      "odds": -111,
+      "mean": 28.16953485846564,
+      "mu_model": 28.16953485846564,
+      "mu_market": 30.7631606343396,
+      "mu_final": 29.855391612783713,
+      "mean_market": 30.7631606343396,
+      "mean_final": 29.855391612783713,
+      "scale": 1.0,
+      "p_model": 0.6268997512978477,
+      "p_market": 0.5101206112563226,
+      "p_final": 0.5521804766468975,
+      "p_push": 0.0,
+      "model_p_push": 0.0,
+      "market_p_push": 0.0,
+      "ev": 0.04964036551797635,
+      "robust_ev": null,
+      "independent_model_ev": 0.19167430201662938,
+      "market_only_ev": -0.03031127049473814,
+      "fair_odds": -123,
+      "bet_to": -118,
+      "bet_to_target": 0.02,
+      "interval80": [
+        17.20906147454825,
+        38.45501498724981
+      ],
+      "expected_margin": -11.5,
+      "game_total": 39.5,
+      "implied_team_points": 14.0,
+      "game_market": {
+        "game_id": "2026_15_SEA_PHI",
+        "event_id": "401873125",
+        "home_team": "PHI",
+        "away_team": "SEA",
+        "kickoff": "2026-12-19T22:00:00+00:00",
+        "home_expected_margin": -11.5,
+        "total_line": 39.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -11.5,
+            "total_line": 39.5,
+            "home_spread_odds": -111,
+            "away_spread_odds": -108,
+            "over_odds": -106,
+            "under_odds": -113,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "total_observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "observed_at": "2026-12-15T11:23:07.768925+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261219&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "model_weight": 0.35,
+      "n_books": 3,
+      "other_books": 2,
+      "reference_books": [
+        "caesars",
+        "draftkings",
+        "fanduel"
+      ],
+      "native_status": "qualified",
+      "native_reasons": [],
+      "shared_safety_reasons": [],
+      "status": "qualified",
+      "reasons": [],
+      "warnings": [
+        "role_not_confirmed_at_entry"
+      ],
+      "starting_status": {
+        "starter": "Joe Milton III",
+        "espn_id": "4360698",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Dontayvion Wicks",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-11-21T21:09:00+00:00"
+          },
+          {
+            "player": "Lane Johnson",
+            "position": "RT",
+            "depth": 3,
+            "status": "Out",
+            "date": "2026-10-26T22:53:00+00:00"
+          },
+          {
+            "player": "Dallas Goedert",
+            "position": "TE",
+            "depth": 1,
+            "status": "Out",
+            "date": "2026-12-14T16:46:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-15T11:23:07.492869+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/21/depthcharts",
+        "source_updated_at": "2026-12-15T11:22:46+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 6
+      },
+      "model_version": "claude-qbatt-v1.0-adapter1",
+      "policy_version": "market-center-v1",
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-12-15T11:23:07.308747+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-12-15T11:15:59+00:00",
+        "observed_at": "2026-12-15T11:23:06.788711+00:00",
+        "market_id": "f1ea4402e86a983d5b78080c82a9ffca",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Joe Milton III",
+            "team": "PHI",
+            "opponent": "SEA",
+            "home_team": "PHI",
+            "away_team": "SEA",
+            "kickoff": "2026-12-19T22:00:00+00:00",
+            "game_id": "2026_15_SEA_PHI",
+            "event_id": "21960",
+            "provider_event_id": "21960",
+            "provider_player_id": "25967",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21960&location=NY&live=false&page=1",
+            "observed_at": "2026-12-15T11:23:06.788711+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-f9ba39aa88b645b4875dd0e604c392bc/offers-21960-1.json",
+            "proof_sha256": "19bf1d3e9316a18df7ec0d3b86461f5796f22f139edb7bffa52beef8400810a0",
+            "market_id": "f1ea4402e86a983d5b78080c82a9ffca",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "draftkings",
+            "line": 30.5,
+            "side": "over",
+            "odds": -115,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "12_f7a81f7662c6abcaee925dc05bc9f08f",
+            "provider_selection_id": "f7a81f7662c6abcaee925dc05bc9f08f",
+            "book_line_id": "12_f7a81f7662c6abcaee925dc05bc9f08f",
+            "sportsbook_url": "https://sportsbook.draftkings.com/event/34118079?outcomes=0QA397703656%232405001264_13L88808Q1-1779018863Q20",
+            "source_updated_at": "2026-12-15T11:15:59+00:00",
+            "source_updated_at_raw": "2026-12-15 11:15:59",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Joe Milton III",
+            "team": "PHI",
+            "opponent": "SEA",
+            "home_team": "PHI",
+            "away_team": "SEA",
+            "kickoff": "2026-12-19T22:00:00+00:00",
+            "game_id": "2026_15_SEA_PHI",
+            "event_id": "21960",
+            "provider_event_id": "21960",
+            "provider_player_id": "25967",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21960&location=NY&live=false&page=1",
+            "observed_at": "2026-12-15T11:23:06.788711+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-f9ba39aa88b645b4875dd0e604c392bc/offers-21960-1.json",
+            "proof_sha256": "19bf1d3e9316a18df7ec0d3b86461f5796f22f139edb7bffa52beef8400810a0",
+            "market_id": "f1ea4402e86a983d5b78080c82a9ffca",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "draftkings",
+            "line": 30.5,
+            "side": "under",
+            "odds": -111,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "12_18c27bbe71b1d3b95aad9b74c44d9103",
+            "provider_selection_id": "18c27bbe71b1d3b95aad9b74c44d9103",
+            "book_line_id": "12_18c27bbe71b1d3b95aad9b74c44d9103",
+            "sportsbook_url": "https://sportsbook.draftkings.com/event/34118079?outcomes=0QA397703656%232405001355_13L88808Q1-1879748411Q20",
+            "source_updated_at": "2026-12-15T11:15:59+00:00",
+            "source_updated_at_raw": "2026-12-15 11:15:59",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21960&location=NY&live=false&page=1",
+          "observed_at": "2026-12-15T11:23:06.788711+00:00",
+          "source_updated_at": "2026-12-15T11:15:59+00:00",
+          "provider_event_id": "21960",
+          "event_id": "21960"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/21/depthcharts",
+        "observed_at": "2026-12-15T11:23:07.492869+00:00",
+        "warnings": []
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "qualified",
+      "source": "bettingpros",
+      "bet_url": "https://sportsbook.draftkings.com/event/34118079?outcomes=0QA397703656%232405001355_13L88808Q1-1879748411Q20",
+      "paper_entry_status": "new_entry",
+      "entry_id": "01e134903553b4276ed16a29",
+      "model": "claude",
+      "entry_at": "2026-12-15T11:23:07.942208+00:00",
+      "cohort": "verified_paper_entry_v1",
+      "actual_wager": false,
+      "stake_units": 1.0,
+      "settlement": {
+        "result": "pending",
+        "actual": null,
+        "profit_1u": null
+      },
+      "settlement_history": [],
       "verified_clv": {
         "value": null,
         "books": 0,
@@ -181675,6 +182786,258 @@
       "status": "observed",
       "reason": "research_observation",
       "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_14_PIT_JAX",
+      "player_id": "00-0034771",
+      "at": "2026-12-15T11:24:33.374180+00:00",
+      "status": "loss",
+      "reason": "final_participating_player_stat",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0034857",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0034869",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_DET_MIN",
+      "player_id": "00-0033106",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_DET_MIN",
+      "player_id": "00-0029604",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0039918",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0033873",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "eligible",
+      "reason": "verified_price_early_entry_allowed",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "paper_entry",
+      "reason": "first_verified_published_quote",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0034857",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "eligible",
+      "reason": "verified_price_early_entry_allowed",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0034857",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "paper_entry",
+      "reason": "first_verified_published_quote",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0039918",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_MIA_GB",
+      "player_id": "00-0038128",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0038476",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0034869",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_DET_MIN",
+      "player_id": "00-0029604",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_DET_MIN",
+      "player_id": "00-0033106",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_SF_LAC",
+      "player_id": "00-0036355",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0034857",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_SF_LAC",
+      "player_id": "00-0037834",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0033873",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_MIA_GB",
+      "player_id": "00-0036264",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0039918",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "eligible",
+      "reason": "verified_price_early_entry_allowed",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0039918",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "paper_entry",
+      "reason": "first_verified_published_quote",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "eligible",
+      "reason": "verified_price_early_entry_allowed",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "at": "2026-12-15T11:23:07.942208+00:00",
+      "status": "paper_entry",
+      "reason": "first_verified_published_quote",
+      "version": "verified_paper_entry_v1"
     }
   ],
   "processed_boards": [
@@ -182387,30 +183750,32 @@
     "champion:2026-12-14T16:29:34.116208+00:00",
     "claude:2026-12-14T16:29:34.116208+00:00",
     "champion:2026-12-14T17:02:30.711723+00:00",
-    "claude:2026-12-14T17:02:30.711723+00:00"
+    "claude:2026-12-14T17:02:30.711723+00:00",
+    "champion:2026-12-15T11:23:07.942208+00:00",
+    "claude:2026-12-15T11:23:07.942208+00:00"
   ],
   "note": "Flat one-unit paper signals at first verified published prices; no wagers executed.",
-  "updated_at": "2026-12-14T17:03:48.247147+00:00",
+  "updated_at": "2026-12-15T11:24:33.374180+00:00",
   "performance": {
     "champion": {
-      "bets": 64,
-      "settled": 60,
+      "bets": 66,
+      "settled": 61,
       "wins": 32,
-      "losses": 28,
+      "losses": 29,
       "pushes": 0,
       "voids": 0,
-      "unresolved": 4,
-      "units": 1.271835330993542,
-      "roi": 0.021197255516559033
+      "unresolved": 5,
+      "units": 0.27183533099354196,
+      "roi": 0.004456316901533475
     },
     "claude": {
-      "bets": 64,
+      "bets": 66,
       "settled": 61,
       "wins": 37,
       "losses": 24,
       "pushes": 0,
       "voids": 0,
-      "unresolved": 3,
+      "unresolved": 5,
       "units": 9.080018162643436,
       "roi": 0.1488527567646465
     }
