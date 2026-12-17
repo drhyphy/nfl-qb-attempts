@@ -1,10 +1,10 @@
 {
-  "bets": 183,
+  "bets": 184,
   "settled": 173,
   "wins": 81,
   "losses": 92,
   "pushes": 0,
-  "unresolved": 10,
+  "unresolved": 11,
   "units": -17.13579934545609,
   "roi": -0.09905086326853231,
   "clv_bets": 43,
@@ -34586,6 +34586,211 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_15_SF_LAC",
+      "player_id": "00-0036355",
+      "player": "Justin Herbert",
+      "team": "LAC",
+      "opponent": "SF",
+      "line": 32.5,
+      "book": "fanatics",
+      "source_url": "https://www.scoresandodds.com/nfl/props/pass-attempts",
+      "observed_at": "2026-12-17T19:00:03.656589+00:00",
+      "source_updated_at": null,
+      "kickoff": "2026-12-18T01:15:00+00:00",
+      "side": "under",
+      "odds": -105.0,
+      "mean": 29.877629833974076,
+      "interval80": [
+        18.491102175095527,
+        40.372269189270455
+      ],
+      "p_model": 0.6384902673894468,
+      "p_market": 0.5014962835762902,
+      "p_final": 0.5699932754828685,
+      "p_push": 0.0,
+      "ev": 0.11284401403798128,
+      "robust_ev": 0.07379639499036228,
+      "market_only_ev": -0.020888208255814444,
+      "fair_odds": -133,
+      "bet_to": -123,
+      "independent_model_ev": 0.24657623633177705,
+      "expected_margin": -10.0,
+      "game_total": 50.5,
+      "implied_team_points": 20.25,
+      "game_market": {
+        "game_id": "2026_15_SF_LAC",
+        "event_id": "401873124",
+        "home_team": "LAC",
+        "away_team": "SF",
+        "kickoff": "2026-12-18T01:15:00+00:00",
+        "home_expected_margin": -10.0,
+        "total_line": 50.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -10.0,
+            "total_line": 50.5,
+            "home_spread_odds": -112,
+            "away_spread_odds": -107,
+            "over_odds": -114,
+            "under_odds": -106,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-17T19:00:09.165088+00:00",
+        "total_observed_at": "2026-12-17T19:00:09.165088+00:00",
+        "observed_at": "2026-12-17T19:00:09.165088+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261217&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.05037309550325483,
+        "close": 0.5281479257663384,
+        "trailing": 0.42147897873040685
+      },
+      "scenario_means": {
+        "underdog_7": 30.23629026589215,
+        "pickem": 31.073164607034325,
+        "favorite_7": 30.908955993389437
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.5562130177514792,
+        "neutral_pass12": 0.525,
+        "trail_pass12": 0.6909560723514211
+      },
+      "warnings": [],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5014962835762902,
+          "ev": -0.020888208255814444
+        },
+        "0.35": {
+          "p_win": 0.549444177910895,
+          "ev": 0.07272434734984246
+        },
+        "0.5": {
+          "p_win": 0.5699932754828685,
+          "ev": 0.11284401403798128
+        },
+        "0.65": {
+          "p_win": 0.590542373054842,
+          "ev": 0.1529636807261201
+        },
+        "1.0": {
+          "p_win": 0.6384902673894468,
+          "ev": 0.24657623633177705
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 4,
+      "reference_books": [
+        "bet365",
+        "betmgm",
+        "caesars",
+        "draftkings"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Justin Herbert",
+        "espn_id": "4038941",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Tre' Harris",
+            "position": "WR3",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-16T21:40:00+00:00"
+          },
+          {
+            "player": "Brenen Thompson",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-12-06T00:28:00+00:00"
+          },
+          {
+            "player": "Rashawn Slater",
+            "position": "LT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-16T01:48:00+00:00"
+          },
+          {
+            "player": "Branson Taylor",
+            "position": "LG",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-11-16T23:41:00+00:00"
+          },
+          {
+            "player": "Trevor Penning",
+            "position": "LG",
+            "depth": 6,
+            "status": "Injured Reserve",
+            "date": "2026-10-11T03:33:00+00:00"
+          },
+          {
+            "player": "Trevor Penning",
+            "position": "RG",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-10-11T03:33:00+00:00"
+          },
+          {
+            "player": "Travis Burke",
+            "position": "RT",
+            "depth": 2,
+            "status": "Questionable",
+            "date": "2026-12-14T22:01:00+00:00"
+          },
+          {
+            "player": "Kimani Vidal",
+            "position": "RB",
+            "depth": 3,
+            "status": "Out",
+            "date": "2026-12-16T21:41:00+00:00"
+          },
+          {
+            "player": "Alec Ingold",
+            "position": "FB",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-10-15T20:06:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-17T19:00:08.477810+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/24/depthcharts",
+        "source_updated_at": "2026-12-17T18:59:16+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 12
+      },
+      "generated_at": "2026-12-17T19:00:09.974863+00:00",
+      "snapshot": "20261217T190009974863Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -34594,12 +34799,12 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 183,
+      "bets": 184,
       "settled": 173,
       "wins": 81,
       "losses": 92,
       "pushes": 0,
-      "unresolved": 10,
+      "unresolved": 11,
       "units": -17.13579934545609,
       "roi": -0.09905086326853231,
       "clv_bets": 43,
