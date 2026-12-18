@@ -1,0 +1,889 @@
+{
+  "generated_at": "2026-12-18T10:32:32.346410+00:00",
+  "run_id": "20261218T103232346410Z",
+  "model_version": "attempts-v2.0",
+  "recommendations": [
+    {
+      "game_id": "2026_15_ATL_WAS",
+      "player_id": "00-0027973",
+      "player": "Andy Dalton",
+      "team": "ATL",
+      "opponent": "WAS",
+      "line": 33.5,
+      "book": "thescorebet",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21967&location=NY&live=false&page=1",
+      "observed_at": "2026-12-18T10:32:29.000824+00:00",
+      "source_updated_at": "2026-12-18T10:19:49+00:00",
+      "kickoff": "2026-12-20T18:00:00+00:00",
+      "side": "Under",
+      "odds": -105,
+      "mean": 22.70368373325875,
+      "interval80": [
+        11.317156074380199,
+        33.19832308855513
+      ],
+      "p_model": 0.9033196911825702,
+      "p_market": 0.5,
+      "p_final": 0.701659845591285,
+      "p_push": 0.0,
+      "ev": 0.369907317582985,
+      "robust_ev": 0.3308596985353659,
+      "market_only_ev": -0.023809523809523836,
+      "fair_odds": -235,
+      "bet_to": -213,
+      "independent_model_ev": 0.7636241589754941,
+      "expected_margin": -5.5,
+      "game_total": 41.5,
+      "implied_team_points": 18.0,
+      "game_market": {
+        "game_id": "2026_15_ATL_WAS",
+        "event_id": "401873127",
+        "home_team": "WAS",
+        "away_team": "ATL",
+        "kickoff": "2026-12-20T18:00:00+00:00",
+        "home_expected_margin": 5.5,
+        "total_line": 41.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 5.5,
+            "total_line": 41.5,
+            "home_spread_odds": -108,
+            "away_spread_odds": -111,
+            "over_odds": -107,
+            "under_odds": -112,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "total_observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.07406106624022532,
+        "close": 0.6210743918140768,
+        "trailing": 0.304864541945698
+      },
+      "scenario_means": {
+        "underdog_7": 22.450923164998812,
+        "pickem": 23.630472483545198,
+        "favorite_7": 23.808938847304525
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4463276836158192,
+        "neutral_pass12": 0.5550660792951542,
+        "trail_pass12": 0.6962790697674418
+      },
+      "warnings": [
+        "Large model\u2013market disagreement"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5,
+          "ev": -0.023809523809523836
+        },
+        "0.35": {
+          "p_win": 0.6411618919138995,
+          "ev": 0.25179226516523234
+        },
+        "0.5": {
+          "p_win": 0.701659845591285,
+          "ev": 0.369907317582985
+        },
+        "0.65": {
+          "p_win": 0.7621577992686706,
+          "ev": 0.48802237000073767
+        },
+        "1.0": {
+          "p_win": 0.9033196911825702,
+          "ev": 0.7636241589754941
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 7,
+      "reference_books": [
+        "bet365",
+        "betmgm",
+        "betrivers",
+        "caesars",
+        "draftkings",
+        "fanatics",
+        "fanduel"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Andy Dalton",
+        "espn_id": "14012",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Zachariah Branch",
+            "position": "WR3",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-17T20:27:00+00:00"
+          },
+          {
+            "player": "Beaux Collins",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Questionable",
+            "date": "2026-12-15T12:03:00+00:00"
+          },
+          {
+            "player": "Michael Jerrell",
+            "position": "LT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-10-24T23:44:00+00:00"
+          },
+          {
+            "player": "Michael Jerrell",
+            "position": "RT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-10-24T23:44:00+00:00"
+          },
+          {
+            "player": "Kyle Pitts Sr.",
+            "position": "TE",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-17T20:08:00+00:00"
+          },
+          {
+            "player": "Brian Robinson Jr.",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-17T20:24:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-18T10:32:31.141464+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/1/depthcharts",
+        "source_updated_at": "2026-12-18T10:31:17+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 1
+      }
+    },
+    {
+      "game_id": "2026_15_BAL_PIT",
+      "player_id": "00-0034771",
+      "player": "Mason Rudolph",
+      "team": "PIT",
+      "opponent": "BAL",
+      "line": 30.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21965&location=NY&live=false&page=1",
+      "observed_at": "2026-12-18T10:32:28.841802+00:00",
+      "source_updated_at": "2026-12-18T10:28:15+00:00",
+      "kickoff": "2026-12-20T18:00:00+00:00",
+      "side": "Under",
+      "odds": -118,
+      "mean": 24.369874974645263,
+      "interval80": [
+        12.983347315766713,
+        34.86451432994164
+      ],
+      "p_model": 0.7731089689745907,
+      "p_market": 0.5162278644818702,
+      "p_final": 0.6446684167282304,
+      "p_push": 0.0,
+      "ev": 0.19099758344706963,
+      "robust_ev": 0.15404843090469678,
+      "market_only_ev": -0.04629089443179918,
+      "fair_odds": -181,
+      "bet_to": -167,
+      "independent_model_ev": 0.4282860613259387,
+      "expected_margin": 2.5,
+      "game_total": 39.5,
+      "implied_team_points": 21.0,
+      "game_market": {
+        "game_id": "2026_15_BAL_PIT",
+        "event_id": "401873128",
+        "home_team": "PIT",
+        "away_team": "BAL",
+        "kickoff": "2026-12-20T18:00:00+00:00",
+        "home_expected_margin": 2.5,
+        "total_line": 39.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 2.5,
+            "total_line": 39.5,
+            "home_spread_odds": -115,
+            "away_spread_odds": -104,
+            "over_odds": -114,
+            "under_odds": -105,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "total_observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.1575102563034123,
+        "close": 0.6795624689831258,
+        "trailing": 0.1629272747134619
+      },
+      "scenario_means": {
+        "underdog_7": 23.351182523535584,
+        "pickem": 24.365240896665625,
+        "favorite_7": 24.378216315008608
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.44751381215469616,
+        "neutral_pass12": 0.5945945945945946,
+        "trail_pass12": 0.7248618784530386
+      },
+      "warnings": [
+        "Large model\u2013market disagreement"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5162278644818702,
+          "ev": -0.04629089443179918
+        },
+        "0.35": {
+          "p_win": 0.6061362510543225,
+          "ev": 0.11981104008340926
+        },
+        "0.5": {
+          "p_win": 0.6446684167282304,
+          "ev": 0.19099758344706963
+        },
+        "0.65": {
+          "p_win": 0.6832005824021385,
+          "ev": 0.26218412681073056
+        },
+        "1.0": {
+          "p_win": 0.7731089689745907,
+          "ev": 0.4282860613259387
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 6,
+      "reference_books": [
+        "bet365",
+        "betmgm",
+        "betrivers",
+        "caesars",
+        "fanatics",
+        "thescorebet"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Mason Rudolph",
+        "espn_id": "3116407",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Ben Skowronek",
+            "position": "WR1",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-11-26T22:43:00+00:00"
+          },
+          {
+            "player": "Mason McCormick",
+            "position": "LG",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-17T01:45:00+00:00"
+          },
+          {
+            "player": "Zach Frazier",
+            "position": "C",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-17T16:24:00+00:00"
+          },
+          {
+            "player": "Travis Homer",
+            "position": "RB",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-12-16T20:10:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-18T10:32:31.570725+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/23/depthcharts",
+        "source_updated_at": "2026-12-18T10:28:07+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 28,
+        "season_games": 3
+      }
+    },
+    {
+      "game_id": "2026_15_CLE_NYG",
+      "player_id": "00-0040668",
+      "player": "Shedeur Sanders",
+      "team": "CLE",
+      "opponent": "NYG",
+      "line": 32.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21968&location=NY&live=false&page=1",
+      "observed_at": "2026-12-18T10:32:29.026833+00:00",
+      "source_updated_at": "2026-12-18T10:28:08+00:00",
+      "kickoff": "2026-12-20T18:00:00+00:00",
+      "side": "Under",
+      "odds": -121,
+      "mean": 26.740456940077284,
+      "interval80": [
+        15.353929281198733,
+        37.235096295373665
+      ],
+      "p_model": 0.7597830444837989,
+      "p_market": 0.5322580645161291,
+      "p_final": 0.6118918075048135,
+      "p_push": 0.0,
+      "ev": 0.11758751618647767,
+      "robust_ev": 0.08105859056664289,
+      "market_only_ev": -0.027859237536656756,
+      "fair_odds": -158,
+      "bet_to": -146,
+      "independent_model_ev": 0.38770291595801276,
+      "expected_margin": -3.0,
+      "game_total": 41.5,
+      "implied_team_points": 19.25,
+      "game_market": {
+        "game_id": "2026_15_CLE_NYG",
+        "event_id": "401873130",
+        "home_team": "NYG",
+        "away_team": "CLE",
+        "kickoff": "2026-12-20T18:00:00+00:00",
+        "home_expected_margin": 3.0,
+        "total_line": 41.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 3.0,
+            "total_line": 41.5,
+            "home_spread_odds": -104,
+            "away_spread_odds": -115,
+            "over_odds": -106,
+            "under_odds": -113,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "total_observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.09442755011418105,
+        "close": 0.6469427028122094,
+        "trailing": 0.2586297470736094
+      },
+      "scenario_means": {
+        "underdog_7": 26.16847402104229,
+        "pickem": 27.16944412935353,
+        "favorite_7": 27.169331282877714
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4697674418604651,
+        "neutral_pass12": 0.6320907617504052,
+        "trail_pass12": 0.7203463203463203
+      },
+      "warnings": [
+        "Large model\u2013market disagreement",
+        "Only one reference book"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5322580645161291,
+          "ev": -0.027859237536656756
+        },
+        "0.35": {
+          "p_win": 0.6118918075048135,
+          "ev": 0.11758751618647767
+        },
+        "0.5": {
+          "p_win": 0.646020554499964,
+          "ev": 0.17992183921067806
+        },
+        "0.65": {
+          "p_win": 0.6801493014951144,
+          "ev": 0.24225616223487845
+        },
+        "1.0": {
+          "p_win": 0.7597830444837989,
+          "ev": 0.38770291595801276
+        }
+      },
+      "model_weight": 0.35,
+      "other_books": 1,
+      "reference_books": [
+        "caesars"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Shedeur Sanders",
+        "espn_id": "4432762",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Denzel Boston",
+            "position": "WR2",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-17T18:12:00+00:00"
+          },
+          {
+            "player": "Elgton Jenkins",
+            "position": "C",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-16T18:01:00+00:00"
+          },
+          {
+            "player": "Teven Jenkins",
+            "position": "RG",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-10-24T18:50:00+00:00"
+          },
+          {
+            "player": "Tytus Howard",
+            "position": "RT",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-16T18:01:00+00:00"
+          },
+          {
+            "player": "Harold Fannin Jr.",
+            "position": "TE",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-17T21:16:00+00:00"
+          },
+          {
+            "player": "Quinshon Judkins",
+            "position": "RB",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-17T18:07:00+00:00"
+          },
+          {
+            "player": "Michael Burton",
+            "position": "FB",
+            "depth": 1,
+            "status": "Injured Reserve",
+            "date": "2026-11-14T18:01:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-18T10:32:31.293209+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/5/depthcharts",
+        "source_updated_at": "2026-12-18T10:31:17+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 10,
+        "season_games": 3
+      }
+    },
+    {
+      "game_id": "2026_15_DAL_LA",
+      "player_id": "00-0026498",
+      "player": "Matthew Stafford",
+      "team": "LA",
+      "opponent": "DAL",
+      "line": 30.5,
+      "book": "caesars",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21972&location=NY&live=false&page=1",
+      "observed_at": "2026-12-18T10:32:29.223089+00:00",
+      "source_updated_at": "2026-12-18T10:28:13+00:00",
+      "kickoff": "2026-12-20T21:25:00+00:00",
+      "side": "Over",
+      "odds": 100,
+      "mean": 33.745464994356794,
+      "interval80": [
+        22.358937335478245,
+        44.24010434965318
+      ],
+      "p_model": 0.6299875471336889,
+      "p_market": 0.4876536759178418,
+      "p_final": 0.5588206115257653,
+      "p_push": 0.0,
+      "ev": 0.11764122305153069,
+      "robust_ev": 0.07764122305153065,
+      "market_only_ev": -0.024692648164316378,
+      "fair_odds": -127,
+      "bet_to": -118,
+      "independent_model_ev": 0.25997509426737775,
+      "expected_margin": 3.5,
+      "game_total": 51.5,
+      "implied_team_points": 27.5,
+      "game_market": {
+        "game_id": "2026_15_DAL_LA",
+        "event_id": "401873136",
+        "home_team": "LA",
+        "away_team": "DAL",
+        "kickoff": "2026-12-20T21:25:00+00:00",
+        "home_expected_margin": 3.5,
+        "total_line": 51.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 3.5,
+            "total_line": 51.5,
+            "home_spread_odds": -113,
+            "away_spread_odds": -106,
+            "over_odds": -112,
+            "under_odds": -107,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "total_observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "observed_at": "2026-12-18T10:32:31.972271+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.1847651978362727,
+        "close": 0.6431089030371786,
+        "trailing": 0.17212589912654858
+      },
+      "scenario_means": {
+        "underdog_7": 33.01949907051232,
+        "pickem": 33.83717067133765,
+        "favorite_7": 33.653759317375936
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4276094276094276,
+        "neutral_pass12": 0.6025848142164781,
+        "trail_pass12": 0.7396039603960395
+      },
+      "warnings": [],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.4876536759178418,
+          "ev": -0.024692648164316378
+        },
+        "0.35": {
+          "p_win": 0.5374705308433883,
+          "ev": 0.0749410616867765
+        },
+        "0.5": {
+          "p_win": 0.5588206115257653,
+          "ev": 0.11764122305153069
+        },
+        "0.65": {
+          "p_win": 0.5801706922081424,
+          "ev": 0.16034138441628487
+        },
+        "1.0": {
+          "p_win": 0.6299875471336889,
+          "ev": 0.25997509426737775
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 4,
+      "reference_books": [
+        "betrivers",
+        "draftkings",
+        "fanatics",
+        "thescorebet"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Matthew Stafford",
+        "espn_id": "12483",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Jordan Whittington",
+            "position": "WR1",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-11-11T00:38:00+00:00"
+          },
+          {
+            "player": "Puka Nacua",
+            "position": "WR2",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-14T22:39:00+00:00"
+          },
+          {
+            "player": "Davante Adams",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-12-16T21:26:00+00:00"
+          },
+          {
+            "player": "Bill Murray",
+            "position": "LG",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-11-29T01:39:00+00:00"
+          },
+          {
+            "player": "Dylan McMahon",
+            "position": "C",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-11-17T00:48:00+00:00"
+          },
+          {
+            "player": "Warren McClendon Jr.",
+            "position": "RT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-17T01:58:00+00:00"
+          },
+          {
+            "player": "Davis Allen",
+            "position": "TE",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-11-28T20:47:00+00:00"
+          },
+          {
+            "player": "Terrance Ferguson",
+            "position": "TE",
+            "depth": 6,
+            "status": "Injured Reserve",
+            "date": "2026-11-23T19:35:00+00:00"
+          },
+          {
+            "player": "Dean Connors",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-11-04T01:20:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-18T10:32:31.428072+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/14/depthcharts",
+        "source_updated_at": "2026-12-18T10:27:33+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 13
+      }
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "player": "Joe Milton III",
+      "team": "PHI",
+      "opponent": "SEA",
+      "line": 29.5,
+      "book": "thescorebet",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21960&location=NY&live=false&page=1",
+      "observed_at": "2026-12-18T10:32:28.624946+00:00",
+      "source_updated_at": "2026-12-18T10:18:46+00:00",
+      "kickoff": "2026-12-19T22:00:00+00:00",
+      "side": "Under",
+      "odds": 100,
+      "mean": 26.366809758529385,
+      "interval80": [
+        14.980282099650834,
+        36.86144911382577
+      ],
+      "p_model": 0.658948587905497,
+      "p_market": 0.4898785425101214,
+      "p_final": 0.5490530583985029,
+      "p_push": 0.0,
+      "ev": 0.09810611679700587,
+      "robust_ev": 0.058106116797005836,
+      "market_only_ev": -0.020242914979757165,
+      "fair_odds": -122,
+      "bet_to": -114,
+      "independent_model_ev": 0.3178971758109941,
+      "expected_margin": -11.5,
+      "game_total": 38.5,
+      "implied_team_points": 13.5,
+      "game_market": {
+        "game_id": "2026_15_SEA_PHI",
+        "event_id": "401873125",
+        "home_team": "PHI",
+        "away_team": "SEA",
+        "kickoff": "2026-12-19T22:00:00+00:00",
+        "home_expected_margin": -11.5,
+        "total_line": 38.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -11.5,
+            "total_line": 38.5,
+            "home_spread_odds": -111,
+            "away_spread_odds": -108,
+            "over_odds": -115,
+            "under_odds": -105,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-18T10:32:31.863384+00:00",
+        "total_observed_at": "2026-12-18T10:32:31.863384+00:00",
+        "observed_at": "2026-12-18T10:32:31.863384+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261219&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.040631565682959024,
+        "close": 0.5498370571180322,
+        "trailing": 0.4095313771990087
+      },
+      "scenario_means": {
+        "underdog_7": 27.032664602630067,
+        "pickem": 28.068438804564465,
+        "favorite_7": 28.103130051711798
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4685714285714286,
+        "neutral_pass12": 0.592128801431127,
+        "trail_pass12": 0.7795774647887324
+      },
+      "warnings": [
+        "Large model\u2013market disagreement"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.4898785425101214,
+          "ev": -0.020242914979757165
+        },
+        "0.35": {
+          "p_win": 0.5490530583985029,
+          "ev": 0.09810611679700587
+        },
+        "0.5": {
+          "p_win": 0.5744135652078093,
+          "ev": 0.14882713041561857
+        },
+        "0.65": {
+          "p_win": 0.5997740720171156,
+          "ev": 0.19954814403423127
+        },
+        "1.0": {
+          "p_win": 0.658948587905497,
+          "ev": 0.3178971758109941
+        }
+      },
+      "model_weight": 0.35,
+      "other_books": 3,
+      "reference_books": [
+        "betrivers",
+        "fanatics",
+        "fanduel"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Joe Milton III",
+        "espn_id": "4360698",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Darius Cooper",
+            "position": "WR3",
+            "depth": 1,
+            "status": "Out",
+            "date": "2026-12-17T21:12:00+00:00"
+          },
+          {
+            "player": "Dontayvion Wicks",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-11-21T21:09:00+00:00"
+          },
+          {
+            "player": "Drew Kendall",
+            "position": "C",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-16T00:24:00+00:00"
+          },
+          {
+            "player": "Lane Johnson",
+            "position": "RT",
+            "depth": 3,
+            "status": "Out",
+            "date": "2026-10-26T22:53:00+00:00"
+          },
+          {
+            "player": "Dallas Goedert",
+            "position": "TE",
+            "depth": 1,
+            "status": "Out",
+            "date": "2026-12-17T20:58:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-18T10:32:31.527103+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/21/depthcharts",
+        "source_updated_at": "2026-12-18T10:28:06+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 6,
+        "season_games": 5
+      }
+    }
+  ]
+}
