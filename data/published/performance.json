@@ -1,14 +1,14 @@
 {
-  "bets": 184,
+  "bets": 186,
   "settled": 176,
   "wins": 82,
   "losses": 94,
   "pushes": 0,
-  "unresolved": 8,
+  "unresolved": 10,
   "units": -18.23489844455519,
   "roi": -0.10360737752588176,
-  "clv_bets": 43,
-  "mean_clv": -0.0294795624074119,
+  "clv_bets": 45,
+  "mean_clv": -0.029125810590200106,
   "results": [
     {
       "game_id": "2026_01_ATL_PIT",
@@ -34187,10 +34187,10 @@
       "result": "unresolved",
       "profit_1u": null,
       "settlement_reason": "official_final_score_unavailable",
-      "clv": null,
-      "closing_probability": null,
-      "closing_books": 0,
-      "closing_observed_at": null
+      "clv": -0.019230769230769162,
+      "closing_probability": 0.5,
+      "closing_books": 1,
+      "closing_observed_at": "2026-12-20T17:17:10.645658+00:00"
     },
     {
       "game_id": "2026_15_DET_MIN",
@@ -34582,10 +34582,10 @@
       "result": "unresolved",
       "profit_1u": null,
       "settlement_reason": "official_final_score_unavailable",
-      "clv": null,
-      "closing_probability": null,
-      "closing_books": 0,
-      "closing_observed_at": null
+      "clv": -0.023809523809523836,
+      "closing_probability": 0.5,
+      "closing_books": 3,
+      "closing_observed_at": "2026-12-20T17:17:10.139288+00:00"
     },
     {
       "game_id": "2026_15_SF_LAC",
@@ -34791,6 +34791,352 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0033873",
+      "player": "Patrick Mahomes II",
+      "team": "KC",
+      "opponent": "NE",
+      "line": 33.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21974&location=NY&live=false&page=1",
+      "observed_at": "2026-12-20T18:18:40.323470+00:00",
+      "source_updated_at": "2026-12-20T18:16:45+00:00",
+      "kickoff": "2026-12-22T01:15:00+00:00",
+      "side": "under",
+      "odds": -105.0,
+      "mean": 31.773360252869246,
+      "interval80": [
+        20.386832593990697,
+        42.267999608165624
+      ],
+      "p_model": 0.6010524302761396,
+      "p_market": 0.5060689431946916,
+      "p_final": 0.5535606867354157,
+      "p_push": 0.0,
+      "ev": 0.08076134076914487,
+      "robust_ev": 0.041713721721525876,
+      "market_only_ev": -0.011960634715125873,
+      "fair_odds": -124,
+      "bet_to": -116,
+      "independent_model_ev": 0.1734833162534154,
+      "expected_margin": 10.5,
+      "game_total": 36.5,
+      "implied_team_points": 23.5,
+      "game_market": {
+        "game_id": "2026_15_NE_KC",
+        "event_id": "401873139",
+        "home_team": "KC",
+        "away_team": "NE",
+        "kickoff": "2026-12-22T01:15:00+00:00",
+        "home_expected_margin": 10.5,
+        "total_line": 36.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 10.5,
+            "total_line": 36.5,
+            "home_spread_odds": -110,
+            "away_spread_odds": -109,
+            "over_odds": -119,
+            "under_odds": -101,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-20T18:18:41.692354+00:00",
+        "total_observed_at": "2026-12-20T18:18:41.692354+00:00",
+        "observed_at": "2026-12-20T18:18:41.692354+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.2765116090811848,
+        "close": 0.6468975988852416,
+        "trailing": 0.07659079203357361
+      },
+      "scenario_means": {
+        "underdog_7": 30.385681821692174,
+        "pickem": 31.528760769421428,
+        "favorite_7": 31.691827091719972
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.5080645161290323,
+        "neutral_pass12": 0.6223241590214067,
+        "trail_pass12": 0.7367088607594936
+      },
+      "warnings": [],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5060689431946916,
+          "ev": -0.011960634715125873
+        },
+        "0.35": {
+          "p_win": 0.5393131636731985,
+          "ev": 0.05294474812386363
+        },
+        "0.5": {
+          "p_win": 0.5535606867354157,
+          "ev": 0.08076134076914487
+        },
+        "0.65": {
+          "p_win": 0.5678082097976328,
+          "ev": 0.1085779334144259
+        },
+        "1.0": {
+          "p_win": 0.6010524302761396,
+          "ev": 0.1734833162534154
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 5,
+      "reference_books": [
+        "bet365",
+        "betmgm",
+        "betrivers",
+        "caesars",
+        "fanatics"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Patrick Mahomes",
+        "espn_id": "3139477",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Tyquan Thornton",
+            "position": "WR1",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-07T18:41:00+00:00"
+          },
+          {
+            "player": "Jalen Royals",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-12-03T01:23:00+00:00"
+          },
+          {
+            "player": "Jaylon Moore",
+            "position": "LT",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-20T01:36:00+00:00"
+          },
+          {
+            "player": "Josh Simmons",
+            "position": "LT",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-10-22T18:25:00+00:00"
+          },
+          {
+            "player": "Jaylon Moore",
+            "position": "RT",
+            "depth": 3,
+            "status": "Questionable",
+            "date": "2026-12-20T01:36:00+00:00"
+          },
+          {
+            "player": "Jared Wiley",
+            "position": "TE",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-11-19T01:06:00+00:00"
+          },
+          {
+            "player": "Brashard Smith",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-10-24T18:05:00+00:00"
+          },
+          {
+            "player": "Ben VanSumeren",
+            "position": "FB",
+            "depth": 1,
+            "status": "Injured Reserve",
+            "date": "2026-11-24T21:28:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-20T18:18:41.221752+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/12/depthcharts",
+        "source_updated_at": "2026-12-20T18:17:57+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 13
+      },
+      "generated_at": "2026-12-20T18:18:41.941707+00:00",
+      "snapshot": "20261220T181841941707Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_15_DEN_LV",
+      "player_id": "00-0039732",
+      "player": "Bo Nix",
+      "team": "DEN",
+      "opponent": "LV",
+      "line": 33.5,
+      "book": "fanduel",
+      "source_url": "https://www.scoresandodds.com/nfl/props/pass-attempts",
+      "observed_at": "2026-12-20T18:18:39.085530+00:00",
+      "source_updated_at": null,
+      "kickoff": "2026-12-20T21:25:00+00:00",
+      "side": "under",
+      "odds": -104.0,
+      "mean": 32.09173835861666,
+      "interval80": [
+        20.70521069973811,
+        42.58637771391304
+      ],
+      "p_model": 0.5872211012143109,
+      "p_market": 0.507091911168747,
+      "p_final": 0.5471565061915289,
+      "p_push": 0.0,
+      "ev": 0.07326853137569134,
+      "robust_ev": 0.034037762144922046,
+      "market_only_ev": -0.0053197127074578465,
+      "fair_odds": -121,
+      "bet_to": -113,
+      "independent_model_ev": 0.1518567754588407,
+      "expected_margin": 6.5,
+      "game_total": 44.5,
+      "implied_team_points": 25.5,
+      "game_market": {
+        "game_id": "2026_15_DEN_LV",
+        "event_id": "401873137",
+        "home_team": "LV",
+        "away_team": "DEN",
+        "kickoff": "2026-12-20T21:25:00+00:00",
+        "home_expected_margin": -6.5,
+        "total_line": 44.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -6.5,
+            "total_line": 44.5,
+            "home_spread_odds": -106,
+            "away_spread_odds": -113,
+            "over_odds": -106,
+            "under_odds": -114,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-20T18:18:41.532220+00:00",
+        "total_observed_at": "2026-12-20T18:18:41.532220+00:00",
+        "observed_at": "2026-12-20T18:18:41.532220+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261220&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.2145469836884324,
+        "close": 0.658759666981937,
+        "trailing": 0.12669334932963053
+      },
+      "scenario_means": {
+        "underdog_7": 31.010121282611717,
+        "pickem": 32.04281769722906,
+        "favorite_7": 32.095501486415706
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.497737556561086,
+        "neutral_pass12": 0.6006768189509306,
+        "trail_pass12": 0.6643410852713177
+      },
+      "warnings": [],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.507091911168747,
+          "ev": -0.0053197127074578465
+        },
+        "0.35": {
+          "p_win": 0.5351371276846943,
+          "ev": 0.04969205815074662
+        },
+        "0.5": {
+          "p_win": 0.5471565061915289,
+          "ev": 0.07326853137569134
+        },
+        "0.65": {
+          "p_win": 0.5591758846983635,
+          "ev": 0.09684500460063616
+        },
+        "1.0": {
+          "p_win": 0.5872211012143109,
+          "ev": 0.1518567754588407
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 2,
+      "reference_books": [
+        "caesars",
+        "fanatics"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Bo Nix",
+        "espn_id": "4426338",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Caleb Lohner",
+            "position": "TE",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-12-10T00:06:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-20T18:18:41.215571+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/7/depthcharts",
+        "source_updated_at": "2026-12-20T18:17:54+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 13
+      },
+      "generated_at": "2026-12-20T18:18:41.941707+00:00",
+      "snapshot": "20261220T181841941707Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -34799,16 +35145,16 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 184,
+      "bets": 186,
       "settled": 176,
       "wins": 82,
       "losses": 94,
       "pushes": 0,
-      "unresolved": 8,
+      "unresolved": 10,
       "units": -18.23489844455519,
       "roi": -0.10360737752588176,
-      "clv_bets": 43,
-      "mean_clv": -0.0294795624074119
+      "clv_bets": 45,
+      "mean_clv": -0.029125810590200106
     }
   }
 }
