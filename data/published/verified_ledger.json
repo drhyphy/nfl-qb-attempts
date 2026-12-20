@@ -40361,11 +40361,28 @@
       "actual_wager": false,
       "stake_units": 1.0,
       "settlement": {
-        "result": "pending",
-        "actual": null,
-        "profit_1u": null
+        "result": "win",
+        "actual": 24,
+        "profit_1u": 0.9009009009009009,
+        "settlement_reason": "final_participating_player_stat",
+        "actual_wager": false,
+        "evidence_observed_at": "2026-12-20T06:09:02.376933+00:00",
+        "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873125"
       },
-      "settlement_history": [],
+      "settlement_history": [
+        {
+          "at": "2026-12-20T06:09:02.448814+00:00",
+          "grade": {
+            "result": "win",
+            "actual": 24,
+            "profit_1u": 0.9009009009009009,
+            "settlement_reason": "final_participating_player_stat",
+            "actual_wager": false,
+            "evidence_observed_at": "2026-12-20T06:09:02.376933+00:00",
+            "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873125"
+          }
+        }
+      ],
       "verified_clv": {
         "value": null,
         "books": 0,
@@ -40634,11 +40651,28 @@
       "actual_wager": false,
       "stake_units": 1.0,
       "settlement": {
-        "result": "pending",
-        "actual": null,
-        "profit_1u": null
+        "result": "loss",
+        "actual": 28,
+        "profit_1u": -1.0,
+        "settlement_reason": "final_participating_player_stat",
+        "actual_wager": false,
+        "evidence_observed_at": "2026-12-20T06:09:02.442809+00:00",
+        "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873126"
       },
-      "settlement_history": [],
+      "settlement_history": [
+        {
+          "at": "2026-12-20T06:09:02.448814+00:00",
+          "grade": {
+            "result": "loss",
+            "actual": 28,
+            "profit_1u": -1.0,
+            "settlement_reason": "final_participating_player_stat",
+            "actual_wager": false,
+            "evidence_observed_at": "2026-12-20T06:09:02.442809+00:00",
+            "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873126"
+          }
+        }
+      ],
       "verified_clv": {
         "value": null,
         "books": 0,
@@ -40921,11 +40955,28 @@
       "actual_wager": false,
       "stake_units": 1.0,
       "settlement": {
-        "result": "pending",
-        "actual": null,
-        "profit_1u": null
+        "result": "win",
+        "actual": 36,
+        "profit_1u": 0.9345794392523364,
+        "settlement_reason": "final_participating_player_stat",
+        "actual_wager": false,
+        "evidence_observed_at": "2026-12-20T06:09:02.442809+00:00",
+        "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873126"
       },
-      "settlement_history": [],
+      "settlement_history": [
+        {
+          "at": "2026-12-20T06:09:02.448814+00:00",
+          "grade": {
+            "result": "win",
+            "actual": 36,
+            "profit_1u": 0.9345794392523364,
+            "settlement_reason": "final_participating_player_stat",
+            "actual_wager": false,
+            "evidence_observed_at": "2026-12-20T06:09:02.442809+00:00",
+            "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873126"
+          }
+        }
+      ],
       "verified_clv": {
         "value": null,
         "books": 0,
@@ -41173,6 +41224,615 @@
       "entry_id": "01e134903553b4276ed16a29",
       "model": "claude",
       "entry_at": "2026-12-15T11:23:07.942208+00:00",
+      "cohort": "verified_paper_entry_v1",
+      "actual_wager": false,
+      "stake_units": 1.0,
+      "settlement": {
+        "result": "win",
+        "actual": 24,
+        "profit_1u": 0.9009009009009009,
+        "settlement_reason": "final_participating_player_stat",
+        "actual_wager": false,
+        "evidence_observed_at": "2026-12-20T06:09:02.376933+00:00",
+        "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873125"
+      },
+      "settlement_history": [
+        {
+          "at": "2026-12-20T06:09:02.448814+00:00",
+          "grade": {
+            "result": "win",
+            "actual": 24,
+            "profit_1u": 0.9009009009009009,
+            "settlement_reason": "final_participating_player_stat",
+            "actual_wager": false,
+            "evidence_observed_at": "2026-12-20T06:09:02.376933+00:00",
+            "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873125"
+          }
+        }
+      ],
+      "verified_clv": {
+        "value": null,
+        "books": 0,
+        "definition": "verified_paired_probability_times_entry_decimal_minus_one_conditional_on_no_push"
+      }
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0038476",
+      "player": "Tommy DeVito",
+      "team": "NE",
+      "opponent": "KC",
+      "line": 28.5,
+      "book": "betmgm",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21974&location=NY&live=false&page=1",
+      "observed_at": "2026-12-20T06:07:31.507622+00:00",
+      "source_updated_at": "2026-12-20T06:02:05+00:00",
+      "kickoff": "2026-12-22T01:15:00+00:00",
+      "side": "Under",
+      "odds": -105,
+      "mean": 21.09557596075777,
+      "interval80": [
+        9.709048301879218,
+        31.590215316054145
+      ],
+      "p_model": 0.8160145435196382,
+      "p_market": 0.49393105680530835,
+      "p_final": 0.6549728001624733,
+      "p_push": 0.0,
+      "ev": 0.27875641936482876,
+      "robust_ev": 0.23970880031720965,
+      "market_only_ev": -0.0356584129039218,
+      "fair_odds": -190,
+      "bet_to": -174,
+      "independent_model_ev": 0.5931712516335793,
+      "expected_margin": -10.5,
+      "game_total": 37.5,
+      "implied_team_points": 13.5,
+      "game_market": {
+        "game_id": "2026_15_NE_KC",
+        "event_id": "401873139",
+        "home_team": "KC",
+        "away_team": "NE",
+        "kickoff": "2026-12-22T01:15:00+00:00",
+        "home_expected_margin": 10.5,
+        "total_line": 37.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 10.5,
+            "total_line": 37.5,
+            "home_spread_odds": -110,
+            "away_spread_odds": -109,
+            "over_odds": -105,
+            "under_odds": -114,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-20T06:07:33.686227+00:00",
+        "total_observed_at": "2026-12-20T06:07:33.686227+00:00",
+        "observed_at": "2026-12-20T06:07:33.686227+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.042913669141952854,
+        "close": 0.5649341952058792,
+        "trailing": 0.392152135652168
+      },
+      "scenario_means": {
+        "underdog_7": 21.571913345298917,
+        "pickem": 22.524588114381213,
+        "favorite_7": 22.49552007460065
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.5044642857142857,
+        "neutral_pass12": 0.5813084112149532,
+        "trail_pass12": 0.7097222222222221
+      },
+      "warnings": [
+        "Large model\u2013market disagreement",
+        "Only one reference book",
+        "QB injury designation: questionable",
+        "role_not_confirmed_at_entry"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.49393105680530835,
+          "ev": -0.0356584129039218
+        },
+        "0.35": {
+          "p_win": 0.6066602771553238,
+          "ev": 0.1844319696842035
+        },
+        "0.5": {
+          "p_win": 0.6549728001624733,
+          "ev": 0.27875641936482876
+        },
+        "0.65": {
+          "p_win": 0.7032853231696228,
+          "ev": 0.373080869045454
+        },
+        "1.0": {
+          "p_win": 0.8160145435196382,
+          "ev": 0.5931712516335793
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 1,
+      "reference_books": [
+        "fanduel"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Tommy DeVito",
+        "espn_id": "4240391",
+        "injuries": [
+          "Questionable"
+        ],
+        "offense_injuries": [
+          {
+            "player": "DeMario Douglas",
+            "position": "WR3",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-19T20:29:00+00:00"
+          },
+          {
+            "player": "A.J. Brown",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-12-15T21:18:00+00:00"
+          },
+          {
+            "player": "Caleb Lomu",
+            "position": "LT",
+            "depth": 2,
+            "status": "Out",
+            "date": "2026-12-20T01:27:00+00:00"
+          },
+          {
+            "player": "Mike Onwenu",
+            "position": "RG",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-09-23T00:27:00+00:00"
+          },
+          {
+            "player": "Caleb Lomu",
+            "position": "RT",
+            "depth": 2,
+            "status": "Out",
+            "date": "2026-12-20T01:27:00+00:00"
+          },
+          {
+            "player": "TreVeyon Henderson",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-19T20:16:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-20T06:07:33.236577+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/depthcharts",
+        "source_updated_at": "2026-12-20T06:06:33+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 13,
+        "season_games": 2
+      },
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-12-20T06:07:32.497085+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-12-20T06:02:05+00:00",
+        "observed_at": "2026-12-20T06:07:31.507622+00:00",
+        "market_id": "a995e82797580157bf2994104bc533af",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Tommy DeVito",
+            "team": "NE",
+            "opponent": "KC",
+            "home_team": "KC",
+            "away_team": "NE",
+            "kickoff": "2026-12-22T01:15:00+00:00",
+            "game_id": "2026_15_NE_KC",
+            "event_id": "21974",
+            "provider_event_id": "21974",
+            "provider_player_id": "25746",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21974&location=NY&live=false&page=1",
+            "observed_at": "2026-12-20T06:07:31.507622+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-0d38aab7f96d4934ae5b410f3ecace50/offers-21974-1.json",
+            "proof_sha256": "3f29b2d44683de669818e629525007a8cccd44e5160f152aae3c7a15aff318c6",
+            "market_id": "a995e82797580157bf2994104bc533af",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "betmgm",
+            "line": 28.5,
+            "side": "over",
+            "odds": -125,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "19_7e8b726144841dd73ecc4dd7dfca41df",
+            "provider_selection_id": "7e8b726144841dd73ecc4dd7dfca41df",
+            "book_line_id": "19_7e8b726144841dd73ecc4dd7dfca41df",
+            "sportsbook_url": "https://sports.NY.betmgm.com/en/sports?wm=7133260&options=6:44115-5126673-8700712",
+            "source_updated_at": "2026-12-20T06:02:05+00:00",
+            "source_updated_at_raw": "2026-12-20 06:02:05",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Tommy DeVito",
+            "team": "NE",
+            "opponent": "KC",
+            "home_team": "KC",
+            "away_team": "NE",
+            "kickoff": "2026-12-22T01:15:00+00:00",
+            "game_id": "2026_15_NE_KC",
+            "event_id": "21974",
+            "provider_event_id": "21974",
+            "provider_player_id": "25746",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21974&location=NY&live=false&page=1",
+            "observed_at": "2026-12-20T06:07:31.507622+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-0d38aab7f96d4934ae5b410f3ecace50/offers-21974-1.json",
+            "proof_sha256": "3f29b2d44683de669818e629525007a8cccd44e5160f152aae3c7a15aff318c6",
+            "market_id": "a995e82797580157bf2994104bc533af",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "betmgm",
+            "line": 28.5,
+            "side": "under",
+            "odds": -105,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "19_e7b38e6891c717eb45f4c2062f93aa76",
+            "provider_selection_id": "e7b38e6891c717eb45f4c2062f93aa76",
+            "book_line_id": "19_e7b38e6891c717eb45f4c2062f93aa76",
+            "sportsbook_url": "https://sports.NY.betmgm.com/en/sports?wm=7133260&options=6:44115-5126673-8700713",
+            "source_updated_at": "2026-12-20T06:02:05+00:00",
+            "source_updated_at_raw": "2026-12-20 06:02:05",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21974&location=NY&live=false&page=1",
+          "observed_at": "2026-12-20T06:07:31.507622+00:00",
+          "source_updated_at": "2026-12-20T06:02:05+00:00",
+          "provider_event_id": "21974",
+          "event_id": "21974"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/depthcharts",
+        "observed_at": "2026-12-20T06:07:33.236577+00:00",
+        "warnings": [
+          "QB injury designation: questionable"
+        ]
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "held",
+      "source": "bettingpros",
+      "bet_url": "https://sports.NY.betmgm.com/en/sports?wm=7133260&options=6:44115-5126673-8700713",
+      "paper_entry_status": "new_entry",
+      "entry_id": "90b049b738651f0571122227",
+      "model": "champion",
+      "model_version": "attempts-v2.0",
+      "entry_at": "2026-12-20T06:07:34.193240+00:00",
+      "cohort": "verified_paper_entry_v1",
+      "actual_wager": false,
+      "stake_units": 1.0,
+      "settlement": {
+        "result": "pending",
+        "actual": null,
+        "profit_1u": null
+      },
+      "settlement_history": [],
+      "verified_clv": {
+        "value": null,
+        "books": 0,
+        "definition": "verified_paired_probability_times_entry_decimal_minus_one_conditional_on_no_push"
+      }
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0038476",
+      "player": "Tommy DeVito",
+      "team": "NE",
+      "opponent": "KC",
+      "line": 29.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21974&location=NY&live=false&page=1",
+      "observed_at": "2026-12-20T06:07:31.507622+00:00",
+      "source_updated_at": "2026-12-20T06:01:25+00:00",
+      "season": 2026,
+      "week": 15,
+      "kickoff": "2026-12-22T01:15:00+00:00",
+      "side": "Under",
+      "odds": -116,
+      "mean": 24.508108468156898,
+      "mu_model": 24.508108468156898,
+      "mu_market": 29.54596009539444,
+      "mu_final": 27.7827120258613,
+      "mean_market": 29.54596009539444,
+      "mean_final": 27.7827120258613,
+      "scale": 1.0,
+      "p_model": 0.7364480261357483,
+      "p_market": 0.5203015860048477,
+      "p_final": 0.6002210534664005,
+      "p_push": 0.0,
+      "model_p_push": 0.0,
+      "market_p_push": 0.0,
+      "ev": 0.11765299610984925,
+      "robust_ev": null,
+      "independent_model_ev": 0.37131701418380725,
+      "market_only_ev": -0.031162563990973335,
+      "fair_odds": -150,
+      "bet_to": -142,
+      "bet_to_target": 0.02,
+      "interval80": [
+        13.547635084239507,
+        34.79358859694107
+      ],
+      "expected_margin": -10.5,
+      "game_total": 37.5,
+      "implied_team_points": 13.5,
+      "game_market": {
+        "game_id": "2026_15_NE_KC",
+        "event_id": "401873139",
+        "home_team": "KC",
+        "away_team": "NE",
+        "kickoff": "2026-12-22T01:15:00+00:00",
+        "home_expected_margin": 10.5,
+        "total_line": 37.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 10.5,
+            "total_line": 37.5,
+            "home_spread_odds": -110,
+            "away_spread_odds": -109,
+            "over_odds": -105,
+            "under_odds": -114,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-20T06:07:33.686227+00:00",
+        "total_observed_at": "2026-12-20T06:07:33.686227+00:00",
+        "observed_at": "2026-12-20T06:07:33.686227+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261221&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "model_weight": 0.35,
+      "n_books": 7,
+      "other_books": 6,
+      "reference_books": [
+        "bet365",
+        "betmgm",
+        "betrivers",
+        "caesars",
+        "draftkings",
+        "fanatics",
+        "fanduel"
+      ],
+      "native_status": "qualified",
+      "native_reasons": [],
+      "shared_safety_reasons": [
+        "Adapter: QB injury designation needs review"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "warnings": [
+        "QB injury designation: questionable",
+        "role_not_confirmed_at_entry"
+      ],
+      "starting_status": {
+        "starter": "Tommy DeVito",
+        "espn_id": "4240391",
+        "injuries": [
+          "Questionable"
+        ],
+        "offense_injuries": [
+          {
+            "player": "DeMario Douglas",
+            "position": "WR3",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-19T20:29:00+00:00"
+          },
+          {
+            "player": "A.J. Brown",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-12-15T21:18:00+00:00"
+          },
+          {
+            "player": "Caleb Lomu",
+            "position": "LT",
+            "depth": 2,
+            "status": "Out",
+            "date": "2026-12-20T01:27:00+00:00"
+          },
+          {
+            "player": "Mike Onwenu",
+            "position": "RG",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-09-23T00:27:00+00:00"
+          },
+          {
+            "player": "Caleb Lomu",
+            "position": "RT",
+            "depth": 2,
+            "status": "Out",
+            "date": "2026-12-20T01:27:00+00:00"
+          },
+          {
+            "player": "TreVeyon Henderson",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-19T20:16:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-20T06:07:33.236577+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/depthcharts",
+        "source_updated_at": "2026-12-20T06:06:33+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 10
+      },
+      "model_version": "claude-qbatt-v1.0-adapter1",
+      "policy_version": "market-center-v1",
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-12-20T06:07:32.497085+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-12-20T06:01:25+00:00",
+        "observed_at": "2026-12-20T06:07:31.507622+00:00",
+        "market_id": "a995e82797580157bf2994104bc533af",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Tommy DeVito",
+            "team": "NE",
+            "opponent": "KC",
+            "home_team": "KC",
+            "away_team": "NE",
+            "kickoff": "2026-12-22T01:15:00+00:00",
+            "game_id": "2026_15_NE_KC",
+            "event_id": "21974",
+            "provider_event_id": "21974",
+            "provider_player_id": "25746",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21974&location=NY&live=false&page=1",
+            "observed_at": "2026-12-20T06:07:31.507622+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-0d38aab7f96d4934ae5b410f3ecace50/offers-21974-1.json",
+            "proof_sha256": "3f29b2d44683de669818e629525007a8cccd44e5160f152aae3c7a15aff318c6",
+            "market_id": "a995e82797580157bf2994104bc533af",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "draftkings",
+            "line": 29.5,
+            "side": "over",
+            "odds": -110,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "12_7e8b726144841dd73ecc4dd7dfca41df",
+            "provider_selection_id": "7e8b726144841dd73ecc4dd7dfca41df",
+            "book_line_id": "12_7e8b726144841dd73ecc4dd7dfca41df",
+            "sportsbook_url": "https://sportsbook.draftkings.com/event/34118257?outcomes=0QA397625022%232404529825_13L88808Q11767639397Q20",
+            "source_updated_at": "2026-12-20T06:01:25+00:00",
+            "source_updated_at_raw": "2026-12-20 06:01:25",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Tommy DeVito",
+            "team": "NE",
+            "opponent": "KC",
+            "home_team": "KC",
+            "away_team": "NE",
+            "kickoff": "2026-12-22T01:15:00+00:00",
+            "game_id": "2026_15_NE_KC",
+            "event_id": "21974",
+            "provider_event_id": "21974",
+            "provider_player_id": "25746",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21974&location=NY&live=false&page=1",
+            "observed_at": "2026-12-20T06:07:31.507622+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-0d38aab7f96d4934ae5b410f3ecace50/offers-21974-1.json",
+            "proof_sha256": "3f29b2d44683de669818e629525007a8cccd44e5160f152aae3c7a15aff318c6",
+            "market_id": "a995e82797580157bf2994104bc533af",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "draftkings",
+            "line": 29.5,
+            "side": "under",
+            "odds": -116,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "12_e7b38e6891c717eb45f4c2062f93aa76",
+            "provider_selection_id": "e7b38e6891c717eb45f4c2062f93aa76",
+            "book_line_id": "12_e7b38e6891c717eb45f4c2062f93aa76",
+            "sportsbook_url": "https://sportsbook.draftkings.com/event/34118257?outcomes=0QA397625022%232404529826_13L88808Q11629932963Q20",
+            "source_updated_at": "2026-12-20T06:01:25+00:00",
+            "source_updated_at_raw": "2026-12-20 06:01:25",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21974&location=NY&live=false&page=1",
+          "observed_at": "2026-12-20T06:07:31.507622+00:00",
+          "source_updated_at": "2026-12-20T06:01:25+00:00",
+          "provider_event_id": "21974",
+          "event_id": "21974"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/depthcharts",
+        "observed_at": "2026-12-20T06:07:33.236577+00:00",
+        "warnings": [
+          "QB injury designation: questionable"
+        ]
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "held",
+      "source": "bettingpros",
+      "bet_url": "https://sportsbook.draftkings.com/event/34118257?outcomes=0QA397625022%232404529826_13L88808Q11629932963Q20",
+      "paper_entry_status": "new_entry",
+      "entry_id": "685f318e58244ba8f6575e30",
+      "model": "claude",
+      "entry_at": "2026-12-20T06:07:34.193240+00:00",
       "cohort": "verified_paper_entry_v1",
       "actual_wager": false,
       "stake_units": 1.0,
@@ -191561,6 +192221,546 @@
       "status": "observed",
       "reason": "research_observation",
       "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "at": "2026-12-20T06:09:02.448814+00:00",
+      "status": "win",
+      "reason": "final_participating_player_stat",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0034857",
+      "at": "2026-12-20T06:09:02.448814+00:00",
+      "status": "loss",
+      "reason": "final_participating_player_stat",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0039918",
+      "at": "2026-12-20T06:09:02.448814+00:00",
+      "status": "win",
+      "reason": "final_participating_player_stat",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "at": "2026-12-20T06:09:02.448814+00:00",
+      "status": "win",
+      "reason": "final_participating_player_stat",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_ATL_WAS",
+      "player_id": "00-0027973",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_BAL_PIT",
+      "player_id": "00-0034771",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_DAL_LA",
+      "player_id": "00-0026498",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_DET_MIN",
+      "player_id": "00-0033106",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_CLE_NYG",
+      "player_id": "00-0040668",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0038476",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_NO_TB",
+      "player_id": "00-0039376",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_ATL_WAS",
+      "player_id": "00-0039910",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_MIA_GB",
+      "player_id": "00-0038128",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_DET_MIN",
+      "player_id": "00-0029604",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_IND_TEN",
+      "player_id": "00-0039164",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_DAL_LA",
+      "player_id": "00-0033077",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0033873",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_DEN_LV",
+      "player_id": "00-0041562",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_JAX_HOU",
+      "player_id": "00-0039163",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_DEN_LV",
+      "player_id": "00-0039732",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_BAL_PIT",
+      "player_id": "00-0033119",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_MIA_GB",
+      "player_id": "00-0036264",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_JAX_HOU",
+      "player_id": "00-0040234",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_CIN_CAR",
+      "player_id": "00-0039150",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_NYJ_ARI",
+      "player_id": "00-0039577",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_IND_TEN",
+      "player_id": "00-0040676",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_CIN_CAR",
+      "player_id": "00-0036442",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_CLE_NYG",
+      "player_id": "00-0039923",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_NYJ_ARI",
+      "player_id": "00-0030565",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_NO_TB",
+      "player_id": "00-0034855",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0038476",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "eligible",
+      "reason": "verified_price_early_entry_allowed",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0038476",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "paper_entry",
+      "reason": "first_verified_published_quote",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_JAX_HOU",
+      "player_id": "00-0039163",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_NYJ_ARI",
+      "player_id": "00-0039577",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_DAL_LA",
+      "player_id": "00-0026498",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_ATL_WAS",
+      "player_id": "00-0039910",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_DEN_LV",
+      "player_id": "00-0041562",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_CLE_NYG",
+      "player_id": "00-0040668",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_MIA_GB",
+      "player_id": "00-0036264",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_IND_TEN",
+      "player_id": "00-0040676",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0038476",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_MIA_GB",
+      "player_id": "00-0038128",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_ATL_WAS",
+      "player_id": "00-0027973",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_JAX_HOU",
+      "player_id": "00-0040234",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_NO_TB",
+      "player_id": "00-0039376",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_DAL_LA",
+      "player_id": "00-0033077",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_NO_TB",
+      "player_id": "00-0034855",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0033873",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_BAL_PIT",
+      "player_id": "00-0034771",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_DET_MIN",
+      "player_id": "00-0033106",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_CLE_NYG",
+      "player_id": "00-0039923",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_BAL_PIT",
+      "player_id": "00-0033119",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_DEN_LV",
+      "player_id": "00-0039732",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_IND_TEN",
+      "player_id": "00-0039164",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_CIN_CAR",
+      "player_id": "00-0036442",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_DET_MIN",
+      "player_id": "00-0029604",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_CIN_CAR",
+      "player_id": "00-0039150",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_NYJ_ARI",
+      "player_id": "00-0030565",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0038476",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "eligible",
+      "reason": "verified_price_early_entry_allowed",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0038476",
+      "at": "2026-12-20T06:07:34.193240+00:00",
+      "status": "paper_entry",
+      "reason": "first_verified_published_quote",
+      "version": "verified_paper_entry_v1"
     }
   ],
   "processed_boards": [
@@ -192307,32 +193507,34 @@
     "champion:2026-12-19T18:17:10.301700+00:00",
     "claude:2026-12-19T18:17:10.301700+00:00",
     "champion:2026-12-20T00:47:41.646409+00:00",
-    "claude:2026-12-20T00:47:41.646409+00:00"
+    "claude:2026-12-20T00:47:41.646409+00:00",
+    "champion:2026-12-20T06:07:34.193240+00:00",
+    "claude:2026-12-20T06:07:34.193240+00:00"
   ],
   "note": "Flat one-unit paper signals at first verified published prices; no wagers executed.",
-  "updated_at": "2026-12-20T00:49:12.750121+00:00",
+  "updated_at": "2026-12-20T06:09:02.448814+00:00",
   "performance": {
     "champion": {
-      "bets": 66,
-      "settled": 61,
-      "wins": 32,
-      "losses": 29,
+      "bets": 67,
+      "settled": 63,
+      "wins": 33,
+      "losses": 30,
       "pushes": 0,
       "voids": 0,
-      "unresolved": 5,
-      "units": 0.27183533099354196,
-      "roi": 0.004456316901533475
+      "unresolved": 4,
+      "units": 0.17273623189444276,
+      "roi": 0.002741844950705441
     },
     "claude": {
-      "bets": 66,
-      "settled": 61,
-      "wins": 37,
+      "bets": 67,
+      "settled": 63,
+      "wins": 39,
       "losses": 24,
       "pushes": 0,
       "voids": 0,
-      "unresolved": 5,
-      "units": 9.080018162643436,
-      "roi": 0.1488527567646465
+      "unresolved": 4,
+      "units": 10.915498502796673,
+      "roi": 0.1732618809967726
     }
   }
 }
