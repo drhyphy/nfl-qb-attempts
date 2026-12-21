@@ -1,10 +1,10 @@
 {
-  "bets": 193,
+  "bets": 194,
   "settled": 184,
   "wins": 84,
   "losses": 100,
   "pushes": 0,
-  "unresolved": 9,
+  "unresolved": 10,
   "units": -22.311821521478265,
   "roi": -0.12125989957325144,
   "clv_bets": 46,
@@ -36525,6 +36525,183 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "player_id": "00-0034869",
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "opponent": "LA",
+      "line": 31.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21978&location=NY&live=false&page=1",
+      "observed_at": "2026-12-21T22:04:11.160311+00:00",
+      "source_updated_at": "2026-12-21T22:01:21+00:00",
+      "kickoff": "2026-12-26T01:15:00+00:00",
+      "side": "under",
+      "odds": -116.0,
+      "mean": 25.652757352007313,
+      "interval80": [
+        14.26622969312876,
+        36.147396707303685
+      ],
+      "p_model": 0.7629656121476968,
+      "p_market": 0.5505824085114189,
+      "p_final": 0.6567740103295578,
+      "p_push": 0.0,
+      "ev": 0.22295850199296974,
+      "robust_ev": 0.18571712268262486,
+      "market_only_ev": 0.02522241584884899,
+      "fair_odds": -191,
+      "bet_to": -175,
+      "independent_model_ev": 0.4206945881370905,
+      "expected_margin": 3.5,
+      "game_total": 40.5,
+      "implied_team_points": 22.0,
+      "game_market": {
+        "game_id": "2026_16_LA_SEA",
+        "event_id": "401873143",
+        "home_team": "SEA",
+        "away_team": "LA",
+        "kickoff": "2026-12-26T01:15:00+00:00",
+        "home_expected_margin": 3.5,
+        "total_line": 40.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 3.5,
+            "total_line": 40.5,
+            "home_spread_odds": -110,
+            "away_spread_odds": -109,
+            "over_odds": -108,
+            "under_odds": -111,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-21T22:04:13.697805+00:00",
+        "total_observed_at": "2026-12-21T22:04:13.697805+00:00",
+        "observed_at": "2026-12-21T22:04:13.697805+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.1711485518207054,
+        "close": 0.677083074128752,
+        "trailing": 0.15176837405054253
+      },
+      "scenario_means": {
+        "underdog_7": 25.233013663529107,
+        "pickem": 25.854421301419787,
+        "favorite_7": 25.451093402594836
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4318181818181818,
+        "neutral_pass12": 0.5626204238921002,
+        "trail_pass12": 0.7086206896551723
+      },
+      "warnings": [
+        "Large model\u2013market disagreement",
+        "Only one reference book"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5505824085114189,
+          "ev": 0.02522241584884899
+        },
+        "0.35": {
+          "p_win": 0.6249165297841162,
+          "ev": 0.16363767614973346
+        },
+        "0.5": {
+          "p_win": 0.6567740103295578,
+          "ev": 0.22295850199296974
+        },
+        "0.65": {
+          "p_win": 0.6886314908749995,
+          "ev": 0.282279327836206
+        },
+        "1.0": {
+          "p_win": 0.7629656121476968,
+          "ev": 0.4206945881370905
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 1,
+      "reference_books": [
+        "caesars"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Sam Darnold",
+        "espn_id": "3912547",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Anthony Bradford",
+            "position": "RG",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-10T01:48:00+00:00"
+          },
+          {
+            "player": "Elijah Arroyo",
+            "position": "TE",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-10-23T21:48:00+00:00"
+          },
+          {
+            "player": "Zach Charbonnet",
+            "position": "RB",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-19T20:35:00+00:00"
+          },
+          {
+            "player": "George Holani",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-11-23T23:11:00+00:00"
+          },
+          {
+            "player": "Jadarian Price",
+            "position": "RB",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-12-09T18:22:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-21T22:04:13.060368+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/26/depthcharts",
+        "source_updated_at": "2026-12-21T22:03:15+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 8
+      },
+      "generated_at": "2026-12-21T22:04:14.208058+00:00",
+      "snapshot": "20261221T220414208058Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -36533,12 +36710,12 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 193,
+      "bets": 194,
       "settled": 184,
       "wins": 84,
       "losses": 100,
       "pushes": 0,
-      "unresolved": 9,
+      "unresolved": 10,
       "units": -22.311821521478265,
       "roi": -0.12125989957325144,
       "clv_bets": 46,
