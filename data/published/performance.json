@@ -1,10 +1,10 @@
 {
-  "bets": 194,
+  "bets": 195,
   "settled": 184,
   "wins": 84,
   "losses": 100,
   "pushes": 0,
-  "unresolved": 10,
+  "unresolved": 11,
   "units": -22.311821521478265,
   "roi": -0.12125989957325144,
   "clv_bets": 46,
@@ -36702,6 +36702,175 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_16_CIN_IND",
+      "player_id": "00-0039164",
+      "player": "Anthony Richardson Sr.",
+      "team": "IND",
+      "opponent": "CIN",
+      "line": 29.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22023&location=NY&live=false&page=1",
+      "observed_at": "2026-12-22T03:19:02.512737+00:00",
+      "source_updated_at": "2026-12-22T03:16:37+00:00",
+      "kickoff": "2026-12-26T21:30:00+00:00",
+      "side": "under",
+      "odds": -108.0,
+      "mean": 26.75856959803767,
+      "interval80": [
+        15.372041939159118,
+        37.253208953334045
+      ],
+      "p_model": 0.6433058971491561,
+      "p_market": 0.5121511604358217,
+      "p_final": 0.5777285287924889,
+      "p_push": 0.0,
+      "ev": 0.11266235174849715,
+      "robust_ev": 0.07414383322997864,
+      "market_only_ev": -0.01363480212360274,
+      "fair_odds": -137,
+      "bet_to": -127,
+      "independent_model_ev": 0.23895950562059687,
+      "expected_margin": -7.0,
+      "game_total": 53.5,
+      "implied_team_points": 23.25,
+      "game_market": {
+        "game_id": "2026_16_CIN_IND",
+        "event_id": "401873145",
+        "home_team": "IND",
+        "away_team": "CIN",
+        "kickoff": "2026-12-26T21:30:00+00:00",
+        "home_expected_margin": -7.0,
+        "total_line": 53.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -7.0,
+            "total_line": 53.5,
+            "home_spread_odds": -107,
+            "away_spread_odds": -112,
+            "over_odds": -114,
+            "under_odds": -105,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-22T03:19:04.053324+00:00",
+        "total_observed_at": "2026-12-22T03:19:04.053324+00:00",
+        "observed_at": "2026-12-22T03:19:04.053324+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261226&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.07062366587131083,
+        "close": 0.5616571736598522,
+        "trailing": 0.3677191604688369
+      },
+      "scenario_means": {
+        "underdog_7": 26.75856959803767,
+        "pickem": 27.72310126378723,
+        "favorite_7": 27.662897392821154
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.48704663212435234,
+        "neutral_pass12": 0.5533661740558292,
+        "trail_pass12": 0.675268817204301
+      },
+      "warnings": [
+        "Only one reference book"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5121511604358217,
+          "ev": -0.01363480212360274
+        },
+        "0.35": {
+          "p_win": 0.5580553182854887,
+          "ev": 0.07477320558686718
+        },
+        "0.5": {
+          "p_win": 0.5777285287924889,
+          "ev": 0.11266235174849715
+        },
+        "0.65": {
+          "p_win": 0.597401739299489,
+          "ev": 0.150551497910127
+        },
+        "1.0": {
+          "p_win": 0.6433058971491561,
+          "ev": 0.23895950562059687
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 1,
+      "reference_books": [
+        "caesars"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Anthony Richardson Sr.",
+        "espn_id": "4429084",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Alec Pierce",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-12-16T17:00:00+00:00"
+          },
+          {
+            "player": "Drew Ogletree",
+            "position": "TE",
+            "depth": 2,
+            "status": "Out",
+            "date": "2026-12-21T17:18:00+00:00"
+          },
+          {
+            "player": "Mo Alie-Cox",
+            "position": "TE",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-11-14T17:24:00+00:00"
+          },
+          {
+            "player": "Will Mallory",
+            "position": "TE",
+            "depth": 7,
+            "status": "Injured Reserve",
+            "date": "2026-12-19T22:35:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-22T03:19:03.497218+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/11/depthcharts",
+        "source_updated_at": "2026-12-22T03:15:41+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 13,
+        "season_games": 3
+      },
+      "generated_at": "2026-12-22T03:19:04.260687+00:00",
+      "snapshot": "20261222T031904260687Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -36710,12 +36879,12 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 194,
+      "bets": 195,
       "settled": 184,
       "wins": 84,
       "losses": 100,
       "pushes": 0,
-      "unresolved": 10,
+      "unresolved": 11,
       "units": -22.311821521478265,
       "roi": -0.12125989957325144,
       "clv_bets": 46,
