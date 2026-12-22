@@ -41549,11 +41549,28 @@
       "actual_wager": false,
       "stake_units": 1.0,
       "settlement": {
-        "result": "pending",
-        "actual": null,
-        "profit_1u": null
+        "result": "loss",
+        "actual": 36,
+        "profit_1u": -1.0,
+        "settlement_reason": "final_participating_player_stat",
+        "actual_wager": false,
+        "evidence_observed_at": "2026-12-22T11:23:58.681606+00:00",
+        "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873139"
       },
-      "settlement_history": [],
+      "settlement_history": [
+        {
+          "at": "2026-12-22T11:23:58.687744+00:00",
+          "grade": {
+            "result": "loss",
+            "actual": 36,
+            "profit_1u": -1.0,
+            "settlement_reason": "final_participating_player_stat",
+            "actual_wager": false,
+            "evidence_observed_at": "2026-12-22T11:23:58.681606+00:00",
+            "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873139"
+          }
+        }
+      ],
       "verified_clv": {
         "value": null,
         "books": 0,
@@ -41837,11 +41854,28 @@
       "actual_wager": false,
       "stake_units": 1.0,
       "settlement": {
-        "result": "pending",
-        "actual": null,
-        "profit_1u": null
+        "result": "loss",
+        "actual": 36,
+        "profit_1u": -1.0,
+        "settlement_reason": "final_participating_player_stat",
+        "actual_wager": false,
+        "evidence_observed_at": "2026-12-22T11:23:58.681606+00:00",
+        "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873139"
       },
-      "settlement_history": [],
+      "settlement_history": [
+        {
+          "at": "2026-12-22T11:23:58.687744+00:00",
+          "grade": {
+            "result": "loss",
+            "actual": 36,
+            "profit_1u": -1.0,
+            "settlement_reason": "final_participating_player_stat",
+            "actual_wager": false,
+            "evidence_observed_at": "2026-12-22T11:23:58.681606+00:00",
+            "evidence_source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873139"
+          }
+        }
+      ],
       "verified_clv": {
         "value": null,
         "books": 0,
@@ -42421,6 +42455,571 @@
       "entry_id": "42cc8fbb6b2c35e8fbf05cf2",
       "model": "claude",
       "entry_at": "2026-12-21T07:12:35.382041+00:00",
+      "cohort": "verified_paper_entry_v1",
+      "actual_wager": false,
+      "stake_units": 1.0,
+      "settlement": {
+        "result": "pending",
+        "actual": null,
+        "profit_1u": null
+      },
+      "settlement_history": [],
+      "verified_clv": {
+        "value": null,
+        "books": 0,
+        "definition": "verified_paired_probability_times_entry_decimal_minus_one_conditional_on_no_push"
+      }
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "player_id": "00-0034869",
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "opponent": "LA",
+      "line": 31.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21978&location=NY&live=false&page=1",
+      "observed_at": "2026-12-22T11:22:45.546499+00:00",
+      "source_updated_at": "2026-12-22T11:19:08+00:00",
+      "kickoff": "2026-12-26T01:15:00+00:00",
+      "side": "Under",
+      "odds": -110,
+      "mean": 25.652757352007313,
+      "interval80": [
+        14.26622969312876,
+        36.147396707303685
+      ],
+      "p_model": 0.7629656121476968,
+      "p_market": 0.5371282253299192,
+      "p_final": 0.650046918738808,
+      "p_push": 0.0,
+      "ev": 0.2409986630468154,
+      "robust_ev": 0.20281684486499707,
+      "market_only_ev": 0.025426611993482118,
+      "fair_odds": -186,
+      "bet_to": -171,
+      "independent_model_ev": 0.4565707141001484,
+      "expected_margin": 3.5,
+      "game_total": 40.5,
+      "implied_team_points": 22.0,
+      "game_market": {
+        "game_id": "2026_16_LA_SEA",
+        "event_id": "401873143",
+        "home_team": "SEA",
+        "away_team": "LA",
+        "kickoff": "2026-12-26T01:15:00+00:00",
+        "home_expected_margin": 3.5,
+        "total_line": 40.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 3.5,
+            "total_line": 40.5,
+            "home_spread_odds": -110,
+            "away_spread_odds": -109,
+            "over_odds": -108,
+            "under_odds": -111,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-22T11:22:46.999485+00:00",
+        "total_observed_at": "2026-12-22T11:22:46.999485+00:00",
+        "observed_at": "2026-12-22T11:22:46.999485+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.1711485518207054,
+        "close": 0.677083074128752,
+        "trailing": 0.15176837405054253
+      },
+      "scenario_means": {
+        "underdog_7": 25.233013663529107,
+        "pickem": 25.854421301419787,
+        "favorite_7": 25.451093402594836
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4318181818181818,
+        "neutral_pass12": 0.5626204238921002,
+        "trail_pass12": 0.7086206896551723
+      },
+      "warnings": [
+        "Large model\u2013market disagreement",
+        "Only one reference book",
+        "role_not_confirmed_at_entry"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5371282253299192,
+          "ev": 0.025426611993482118
+        },
+        "0.35": {
+          "p_win": 0.6161713107161413,
+          "ev": 0.1763270477308152
+        },
+        "0.5": {
+          "p_win": 0.650046918738808,
+          "ev": 0.2409986630468154
+        },
+        "0.65": {
+          "p_win": 0.6839225267614746,
+          "ev": 0.30567027836281513
+        },
+        "1.0": {
+          "p_win": 0.7629656121476968,
+          "ev": 0.4565707141001484
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 1,
+      "reference_books": [
+        "caesars"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Sam Darnold",
+        "espn_id": "3912547",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Anthony Bradford",
+            "position": "RG",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-10T01:48:00+00:00"
+          },
+          {
+            "player": "Elijah Arroyo",
+            "position": "TE",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-10-23T21:48:00+00:00"
+          },
+          {
+            "player": "Zach Charbonnet",
+            "position": "RB",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-19T20:35:00+00:00"
+          },
+          {
+            "player": "George Holani",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-22T00:25:00+00:00"
+          },
+          {
+            "player": "Jadarian Price",
+            "position": "RB",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-12-09T18:22:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-22T11:22:46.816188+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/26/depthcharts",
+        "source_updated_at": "2026-12-22T11:22:11+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 8
+      },
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-12-22T11:22:46.380729+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-12-22T11:19:08+00:00",
+        "observed_at": "2026-12-22T11:22:45.546499+00:00",
+        "market_id": "ff1f82256f8893f4879e5a499e0460aa",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Sam Darnold",
+            "team": "SEA",
+            "opponent": "LA",
+            "home_team": "SEA",
+            "away_team": "LA",
+            "kickoff": "2026-12-26T01:15:00+00:00",
+            "game_id": "2026_16_LA_SEA",
+            "event_id": "21978",
+            "provider_event_id": "21978",
+            "provider_player_id": "17236",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21978&location=NY&live=false&page=1",
+            "observed_at": "2026-12-22T11:22:45.546499+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-655253d7f141450cb28884ed1deec42d/offers-21978-1.json",
+            "proof_sha256": "40de3d127c8faaf15e05ddab8998aa127061d66d6cad8e92d92e5bfacfbfd862",
+            "market_id": "ff1f82256f8893f4879e5a499e0460aa",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "draftkings",
+            "line": 31.5,
+            "side": "over",
+            "odds": -116,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "12_68a6bcfcf24e1ea4ed8fc015737933b7",
+            "provider_selection_id": "68a6bcfcf24e1ea4ed8fc015737933b7",
+            "book_line_id": "12_68a6bcfcf24e1ea4ed8fc015737933b7",
+            "sportsbook_url": "https://sportsbook.draftkings.com/event/34118010?outcomes=0QA399212666%232412590587_13L88808Q1-986815955Q20",
+            "source_updated_at": "2026-12-22T11:19:08+00:00",
+            "source_updated_at_raw": "2026-12-22 11:19:08",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Sam Darnold",
+            "team": "SEA",
+            "opponent": "LA",
+            "home_team": "SEA",
+            "away_team": "LA",
+            "kickoff": "2026-12-26T01:15:00+00:00",
+            "game_id": "2026_16_LA_SEA",
+            "event_id": "21978",
+            "provider_event_id": "21978",
+            "provider_player_id": "17236",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21978&location=NY&live=false&page=1",
+            "observed_at": "2026-12-22T11:22:45.546499+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-655253d7f141450cb28884ed1deec42d/offers-21978-1.json",
+            "proof_sha256": "40de3d127c8faaf15e05ddab8998aa127061d66d6cad8e92d92e5bfacfbfd862",
+            "market_id": "ff1f82256f8893f4879e5a499e0460aa",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "draftkings",
+            "line": 31.5,
+            "side": "under",
+            "odds": -110,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "12_96793b5c2258f5352fa636048e9b1d76",
+            "provider_selection_id": "96793b5c2258f5352fa636048e9b1d76",
+            "book_line_id": "12_96793b5c2258f5352fa636048e9b1d76",
+            "sportsbook_url": "https://sportsbook.draftkings.com/event/34118010?outcomes=0QA399212666%232412590588_13L88808Q1-614028549Q20",
+            "source_updated_at": "2026-12-22T11:19:08+00:00",
+            "source_updated_at_raw": "2026-12-22 11:19:08",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21978&location=NY&live=false&page=1",
+          "observed_at": "2026-12-22T11:22:45.546499+00:00",
+          "source_updated_at": "2026-12-22T11:19:08+00:00",
+          "provider_event_id": "21978",
+          "event_id": "21978"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/26/depthcharts",
+        "observed_at": "2026-12-22T11:22:46.816188+00:00",
+        "warnings": []
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "qualified",
+      "source": "bettingpros",
+      "bet_url": "https://sportsbook.draftkings.com/event/34118010?outcomes=0QA399212666%232412590588_13L88808Q1-614028549Q20",
+      "paper_entry_status": "new_entry",
+      "entry_id": "b2974d2aa6986e74c713e997",
+      "model": "champion",
+      "model_version": "attempts-v2.0",
+      "entry_at": "2026-12-22T11:22:47.086353+00:00",
+      "cohort": "verified_paper_entry_v1",
+      "actual_wager": false,
+      "stake_units": 1.0,
+      "settlement": {
+        "result": "pending",
+        "actual": null,
+        "profit_1u": null
+      },
+      "settlement_history": [],
+      "verified_clv": {
+        "value": null,
+        "books": 0,
+        "definition": "verified_paired_probability_times_entry_decimal_minus_one_conditional_on_no_push"
+      }
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "player_id": "00-0034869",
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "opponent": "LA",
+      "line": 31.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21978&location=NY&live=false&page=1",
+      "observed_at": "2026-12-22T11:22:45.546499+00:00",
+      "source_updated_at": "2026-12-22T11:19:08+00:00",
+      "season": 2026,
+      "week": 16,
+      "kickoff": "2026-12-26T01:15:00+00:00",
+      "side": "Under",
+      "odds": -110,
+      "mean": 26.915591988670563,
+      "mu_model": 26.915591988670563,
+      "mu_market": 31.29451420886548,
+      "mu_final": 29.76189143179726,
+      "mean_market": 31.29451420886548,
+      "mean_final": 29.76189143179726,
+      "scale": 1.0,
+      "p_model": 0.7204095152090172,
+      "p_market": 0.5319986447415369,
+      "p_final": 0.6011364862373868,
+      "p_push": 0.0,
+      "model_p_push": 0.0,
+      "market_p_push": 0.0,
+      "ev": 0.14762420099864748,
+      "robust_ev": null,
+      "independent_model_ev": 0.3753272563081237,
+      "market_only_ev": 0.01563377632475227,
+      "fair_odds": -151,
+      "bet_to": -143,
+      "bet_to_target": 0.02,
+      "interval80": [
+        15.955118604753173,
+        37.201072117454736
+      ],
+      "expected_margin": 3.5,
+      "game_total": 40.5,
+      "implied_team_points": 22.0,
+      "game_market": {
+        "game_id": "2026_16_LA_SEA",
+        "event_id": "401873143",
+        "home_team": "SEA",
+        "away_team": "LA",
+        "kickoff": "2026-12-26T01:15:00+00:00",
+        "home_expected_margin": 3.5,
+        "total_line": 40.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 3.5,
+            "total_line": 40.5,
+            "home_spread_odds": -110,
+            "away_spread_odds": -109,
+            "over_odds": -108,
+            "under_odds": -111,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-22T11:22:46.999485+00:00",
+        "total_observed_at": "2026-12-22T11:22:46.999485+00:00",
+        "observed_at": "2026-12-22T11:22:46.999485+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261225&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "model_weight": 0.35,
+      "n_books": 6,
+      "other_books": 5,
+      "reference_books": [
+        "bet365",
+        "betrivers",
+        "caesars",
+        "draftkings",
+        "fanduel",
+        "thescorebet"
+      ],
+      "native_status": "qualified",
+      "native_reasons": [],
+      "shared_safety_reasons": [],
+      "status": "qualified",
+      "reasons": [],
+      "warnings": [
+        "role_not_confirmed_at_entry"
+      ],
+      "starting_status": {
+        "starter": "Sam Darnold",
+        "espn_id": "3912547",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Anthony Bradford",
+            "position": "RG",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-10T01:48:00+00:00"
+          },
+          {
+            "player": "Elijah Arroyo",
+            "position": "TE",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-10-23T21:48:00+00:00"
+          },
+          {
+            "player": "Zach Charbonnet",
+            "position": "RB",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-19T20:35:00+00:00"
+          },
+          {
+            "player": "George Holani",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-22T00:25:00+00:00"
+          },
+          {
+            "player": "Jadarian Price",
+            "position": "RB",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-12-09T18:22:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-22T11:22:46.816188+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/26/depthcharts",
+        "source_updated_at": "2026-12-22T11:22:11+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 40
+      },
+      "model_version": "claude-qbatt-v1.0-adapter1",
+      "policy_version": "market-center-v1",
+      "quote_verification": {
+        "status": "verified",
+        "checked_at": "2026-12-22T11:22:46.380729+00:00",
+        "reason": "exact_open_paired_quote",
+        "evidence_level": "timestamped_comparison",
+        "source": "bettingpros",
+        "jurisdiction": "US-NY",
+        "source_updated_at": "2026-12-22T11:19:08+00:00",
+        "observed_at": "2026-12-22T11:22:45.546499+00:00",
+        "market_id": "ff1f82256f8893f4879e5a499e0460aa",
+        "observed_candidates": [],
+        "sides": {
+          "over": {
+            "player": "Sam Darnold",
+            "team": "SEA",
+            "opponent": "LA",
+            "home_team": "SEA",
+            "away_team": "LA",
+            "kickoff": "2026-12-26T01:15:00+00:00",
+            "game_id": "2026_16_LA_SEA",
+            "event_id": "21978",
+            "provider_event_id": "21978",
+            "provider_player_id": "17236",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21978&location=NY&live=false&page=1",
+            "observed_at": "2026-12-22T11:22:45.546499+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-655253d7f141450cb28884ed1deec42d/offers-21978-1.json",
+            "proof_sha256": "40de3d127c8faaf15e05ddab8998aa127061d66d6cad8e92d92e5bfacfbfd862",
+            "market_id": "ff1f82256f8893f4879e5a499e0460aa",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "draftkings",
+            "line": 31.5,
+            "side": "over",
+            "odds": -116,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "12_68a6bcfcf24e1ea4ed8fc015737933b7",
+            "provider_selection_id": "68a6bcfcf24e1ea4ed8fc015737933b7",
+            "book_line_id": "12_68a6bcfcf24e1ea4ed8fc015737933b7",
+            "sportsbook_url": "https://sportsbook.draftkings.com/event/34118010?outcomes=0QA399212666%232412590587_13L88808Q1-986815955Q20",
+            "source_updated_at": "2026-12-22T11:19:08+00:00",
+            "source_updated_at_raw": "2026-12-22 11:19:08",
+            "timestamp_timezone": "UTC"
+          },
+          "under": {
+            "player": "Sam Darnold",
+            "team": "SEA",
+            "opponent": "LA",
+            "home_team": "SEA",
+            "away_team": "LA",
+            "kickoff": "2026-12-26T01:15:00+00:00",
+            "game_id": "2026_16_LA_SEA",
+            "event_id": "21978",
+            "provider_event_id": "21978",
+            "provider_player_id": "17236",
+            "source": "bettingpros",
+            "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21978&location=NY&live=false&page=1",
+            "observed_at": "2026-12-22T11:22:45.546499+00:00",
+            "proof_path": "/home/runner/work/nfl-qb-attempts/nfl-qb-attempts/data/raw/bettingpros/bettingpros-655253d7f141450cb28884ed1deec42d/offers-21978-1.json",
+            "proof_sha256": "40de3d127c8faaf15e05ddab8998aa127061d66d6cad8e92d92e5bfacfbfd862",
+            "market_id": "ff1f82256f8893f4879e5a499e0460aa",
+            "id_namespace": "bettingpros_provider",
+            "evidence_level": "timestamped_comparison",
+            "jurisdiction": "US-NY",
+            "book": "draftkings",
+            "line": 31.5,
+            "side": "under",
+            "odds": -110,
+            "available": true,
+            "market_status": "active",
+            "runner_status": "active",
+            "selection_id": "12_96793b5c2258f5352fa636048e9b1d76",
+            "provider_selection_id": "96793b5c2258f5352fa636048e9b1d76",
+            "book_line_id": "12_96793b5c2258f5352fa636048e9b1d76",
+            "sportsbook_url": "https://sportsbook.draftkings.com/event/34118010?outcomes=0QA399212666%232412590588_13L88808Q1-614028549Q20",
+            "source_updated_at": "2026-12-22T11:19:08+00:00",
+            "source_updated_at_raw": "2026-12-22 11:19:08",
+            "timestamp_timezone": "UTC"
+          }
+        },
+        "original_provenance": {
+          "source": "bettingpros",
+          "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21978&location=NY&live=false&page=1",
+          "observed_at": "2026-12-22T11:22:45.546499+00:00",
+          "source_updated_at": "2026-12-22T11:19:08+00:00",
+          "provider_event_id": "21978",
+          "event_id": "21978"
+        }
+      },
+      "role_evidence": {
+        "status": "expected_starter",
+        "reliable": true,
+        "confirmed": false,
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/26/depthcharts",
+        "observed_at": "2026-12-22T11:22:46.816188+00:00",
+        "warnings": []
+      },
+      "model_reasons": [],
+      "model_status": "qualifies",
+      "price_status": "verified",
+      "research_status": "qualified",
+      "source": "bettingpros",
+      "bet_url": "https://sportsbook.draftkings.com/event/34118010?outcomes=0QA399212666%232412590588_13L88808Q1-614028549Q20",
+      "paper_entry_status": "new_entry",
+      "entry_id": "6cfb08597de9599879530b7d",
+      "model": "claude",
+      "entry_at": "2026-12-22T11:22:47.086353+00:00",
       "cohort": "verified_paper_entry_v1",
       "actual_wager": false,
       "stake_units": 1.0,
@@ -195293,6 +195892,447 @@
       "status": "observed",
       "reason": "existing_game_exposure",
       "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0038476",
+      "at": "2026-12-22T11:23:58.687744+00:00",
+      "status": "loss",
+      "reason": "final_participating_player_stat",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_15_NE_KC",
+      "player_id": "00-0038476",
+      "at": "2026-12-22T11:23:58.687744+00:00",
+      "status": "loss",
+      "reason": "final_participating_player_stat",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_LA_SEA",
+      "player_id": "00-0034869",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_WAS_MIN",
+      "player_id": "00-0039910",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_CIN_IND",
+      "player_id": "00-0039164",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_GB_CHI",
+      "player_id": "00-0039918",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0034857",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_CLE_BAL",
+      "player_id": "00-0033119",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_CLE_BAL",
+      "player_id": "00-0040668",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_LA_SEA",
+      "player_id": "00-0026498",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_GB_CHI",
+      "player_id": "00-0036264",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_CIN_IND",
+      "player_id": "00-0036442",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_CAR_PIT",
+      "player_id": "00-0039150",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0039732",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_HOU_PHI",
+      "player_id": "00-0038400",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_WAS_MIN",
+      "player_id": "00-0029604",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_HOU_PHI",
+      "player_id": "00-0039163",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_JAX_DAL",
+      "player_id": "00-0033077",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_JAX_DAL",
+      "player_id": "00-0036971",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_LA_SEA",
+      "player_id": "00-0034869",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "eligible",
+      "reason": "verified_price_early_entry_allowed",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "champion",
+      "game_id": "2026_16_LA_SEA",
+      "player_id": "00-0034869",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "paper_entry",
+      "reason": "first_verified_published_quote",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_LA_SEA",
+      "player_id": "00-0034869",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_HOU_PHI",
+      "player_id": "00-0039163",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_WAS_MIN",
+      "player_id": "00-0039910",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0039732",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_CIN_IND",
+      "player_id": "00-0039164",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_GB_CHI",
+      "player_id": "00-0036264",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_LAC_MIA",
+      "player_id": "00-0038128",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_JAX_DAL",
+      "player_id": "00-0036971",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_CLE_BAL",
+      "player_id": "00-0040668",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_ARI_NO",
+      "player_id": "00-0041561",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_CIN_IND",
+      "player_id": "00-0036442",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_LA_SEA",
+      "player_id": "00-0026498",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_TEN_LV",
+      "player_id": "00-0040676",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_GB_CHI",
+      "player_id": "00-0039918",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_NYG_DET",
+      "player_id": "00-0033106",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_TB_ATL",
+      "player_id": "00-0034855",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_WAS_MIN",
+      "player_id": "00-0029604",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0034857",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_HOU_PHI",
+      "player_id": "00-0038400",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_ARI_NO",
+      "player_id": "00-0039376",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_CAR_PIT",
+      "player_id": "00-0039150",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_JAX_DAL",
+      "player_id": "00-0033077",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_CLE_BAL",
+      "player_id": "00-0033119",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_NYG_DET",
+      "player_id": "00-0039923",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "research_observation",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_LA_SEA",
+      "player_id": "00-0034869",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "eligible",
+      "reason": "verified_price_early_entry_allowed",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_LA_SEA",
+      "player_id": "00-0034869",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "paper_entry",
+      "reason": "first_verified_published_quote",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0039732",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "eligible",
+      "reason": "verified_price_early_entry_allowed",
+      "version": "verified_paper_entry_v1"
+    },
+    {
+      "model": "claude",
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0039732",
+      "at": "2026-12-22T11:22:47.086353+00:00",
+      "status": "observed",
+      "reason": "existing_game_exposure",
+      "version": "verified_paper_entry_v1"
     }
   ],
   "processed_boards": [
@@ -196055,32 +197095,34 @@
     "champion:2026-12-21T22:04:14.208058+00:00",
     "claude:2026-12-21T22:04:14.208058+00:00",
     "champion:2026-12-22T03:19:04.260687+00:00",
-    "claude:2026-12-22T03:19:04.260687+00:00"
+    "claude:2026-12-22T03:19:04.260687+00:00",
+    "champion:2026-12-22T11:22:47.086353+00:00",
+    "claude:2026-12-22T11:22:47.086353+00:00"
   ],
   "note": "Flat one-unit paper signals at first verified published prices; no wagers executed.",
-  "updated_at": "2026-12-22T03:20:24.218160+00:00",
+  "updated_at": "2026-12-22T11:23:58.687744+00:00",
   "performance": {
     "champion": {
-      "bets": 68,
-      "settled": 63,
+      "bets": 69,
+      "settled": 64,
       "wins": 33,
-      "losses": 30,
+      "losses": 31,
       "pushes": 0,
       "voids": 0,
       "unresolved": 5,
-      "units": 0.17273623189444276,
-      "roi": 0.002741844950705441
+      "units": -0.8272637681055572,
+      "roi": -0.012925996376649332
     },
     "claude": {
-      "bets": 68,
-      "settled": 63,
+      "bets": 69,
+      "settled": 64,
       "wins": 39,
-      "losses": 24,
+      "losses": 25,
       "pushes": 0,
       "voids": 0,
       "unresolved": 5,
-      "units": 10.915498502796673,
-      "roi": 0.1732618809967726
+      "units": 9.915498502796673,
+      "roi": 0.15492966410619802
     }
   }
 }
