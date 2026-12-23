@@ -1,10 +1,10 @@
 {
-  "bets": 197,
+  "bets": 198,
   "settled": 185,
   "wins": 85,
   "losses": 100,
   "pushes": 0,
-  "unresolved": 12,
+  "unresolved": 13,
   "units": -21.359440569097313,
   "roi": -0.11545643550863412,
   "clv_bets": 46,
@@ -37232,6 +37232,184 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "player_id": "00-0038476",
+      "player": "Tommy DeVito",
+      "team": "NE",
+      "opponent": "NYJ",
+      "line": 28.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=21981&location=NY&live=false&page=1",
+      "observed_at": "2026-12-23T02:09:24.793635+00:00",
+      "source_updated_at": "2026-12-23T02:02:19+00:00",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "side": "under",
+      "odds": -112.0,
+      "mean": 24.79747548802119,
+      "interval80": [
+        13.410947829142636,
+        35.29211484331756
+      ],
+      "p_model": 0.6813241747127092,
+      "p_market": 0.5,
+      "p_final": 0.5906620873563546,
+      "p_push": 0.0,
+      "ev": 0.1180389510673856,
+      "robust_ev": 0.08018180821024268,
+      "market_only_ev": -0.05357142857142855,
+      "fair_odds": -144,
+      "bet_to": -134,
+      "independent_model_ev": 0.2896493307061997,
+      "expected_margin": -1.5,
+      "game_total": 40.5,
+      "implied_team_points": 19.5,
+      "game_market": {
+        "game_id": "2026_16_NE_NYJ",
+        "event_id": "401873151",
+        "home_team": "NYJ",
+        "away_team": "NE",
+        "kickoff": "2026-12-27T18:00:00+00:00",
+        "home_expected_margin": 1.5,
+        "total_line": 40.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 1.5,
+            "total_line": 40.5,
+            "home_spread_odds": -115,
+            "away_spread_odds": -104,
+            "over_odds": -115,
+            "under_odds": -104,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-23T02:09:28.332217+00:00",
+        "total_observed_at": "2026-12-23T02:09:28.332217+00:00",
+        "observed_at": "2026-12-23T02:09:28.332217+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.1075277120409927,
+        "close": 0.6631532741312935,
+        "trailing": 0.2293190138277137
+      },
+      "scenario_means": {
+        "underdog_7": 24.096247046169353,
+        "pickem": 24.988719608526235,
+        "favorite_7": 24.865601159113893
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.5145631067961165,
+        "neutral_pass12": 0.568904593639576,
+        "trail_pass12": 0.7097222222222221
+      },
+      "warnings": [
+        "Large model\u2013market disagreement"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5,
+          "ev": -0.05357142857142855
+        },
+        "0.35": {
+          "p_win": 0.5634634611494482,
+          "ev": 0.06655583717574132
+        },
+        "0.5": {
+          "p_win": 0.5906620873563546,
+          "ev": 0.1180389510673856
+        },
+        "0.65": {
+          "p_win": 0.617860713563261,
+          "ev": 0.16952206495902977
+        },
+        "1.0": {
+          "p_win": 0.6813241747127092,
+          "ev": 0.2896493307061997
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 3,
+      "reference_books": [
+        "caesars",
+        "fanatics",
+        "fanduel"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Tommy DeVito",
+        "espn_id": "4240391",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "A.J. Brown",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-12-15T21:18:00+00:00"
+          },
+          {
+            "player": "Caleb Lomu",
+            "position": "LT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-22T00:15:00+00:00"
+          },
+          {
+            "player": "Caleb Lomu",
+            "position": "RT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-22T00:15:00+00:00"
+          },
+          {
+            "player": "TreVeyon Henderson",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-22T17:43:00+00:00"
+          },
+          {
+            "player": "Reggie Gilliam",
+            "position": "FB",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-22T19:13:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-23T02:09:27.130668+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/depthcharts",
+        "source_updated_at": "2026-12-23T02:07:34+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 14,
+        "season_games": 3
+      },
+      "generated_at": "2026-12-23T02:09:28.682565+00:00",
+      "snapshot": "20261223T020928682565Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -37240,12 +37418,12 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 197,
+      "bets": 198,
       "settled": 185,
       "wins": 85,
       "losses": 100,
       "pushes": 0,
-      "unresolved": 12,
+      "unresolved": 13,
       "units": -21.359440569097313,
       "roi": -0.11545643550863412,
       "clv_bets": 46,
