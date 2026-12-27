@@ -1,12 +1,12 @@
 {
-  "bets": 202,
-  "settled": 192,
-  "wins": 90,
-  "losses": 102,
+  "bets": 204,
+  "settled": 194,
+  "wins": 91,
+  "losses": 103,
   "pushes": 0,
   "unresolved": 10,
-  "units": -18.62108771203302,
-  "roi": -0.09698483183350531,
+  "units": -18.80141558088548,
+  "roi": -0.0969145133035334,
   "clv_bets": 47,
   "mean_clv": -0.02949835021733458,
   "results": [
@@ -36863,10 +36863,10 @@
       "generated_at": "2026-12-22T03:19:04.260687+00:00",
       "snapshot": "20261222T031904260687Z.json",
       "model_version": "attempts-v2.0",
-      "actual": null,
-      "result": "unresolved",
-      "profit_1u": null,
-      "settlement_reason": "player_stat_missing_or_conflicting",
+      "actual": 33.0,
+      "result": "loss",
+      "profit_1u": -1.0,
+      "settlement_reason": "official_player_stat",
       "clv": -0.05653021442495132,
       "closing_probability": 0.4898785425101214,
       "closing_books": 3,
@@ -37054,10 +37054,10 @@
       "generated_at": "2026-12-22T11:22:47.086353+00:00",
       "snapshot": "20261222T112247086353Z.json",
       "model_version": "attempts-v2.0",
-      "actual": null,
-      "result": "unresolved",
-      "profit_1u": null,
-      "settlement_reason": "official_final_score_unavailable",
+      "actual": 19.0,
+      "result": "win",
+      "profit_1u": 0.819672131147541,
+      "settlement_reason": "official_player_stat",
       "clv": null,
       "closing_probability": null,
       "closing_books": 0,
@@ -38160,6 +38160,353 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "player_id": "00-0035710",
+      "player": "Daniel Jones",
+      "team": "ATL",
+      "opponent": "TB",
+      "line": 31.5,
+      "book": "draftkings",
+      "source_url": "https://www.scoresandodds.com/nfl/props/pass-attempts",
+      "observed_at": "2026-12-27T11:09:39.736325+00:00",
+      "source_updated_at": "2026-12-27T01:37:36+00:00",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "side": "under",
+      "odds": -112.0,
+      "mean": 28.058623963067483,
+      "interval80": [
+        16.67209630418893,
+        38.55326331836386
+      ],
+      "p_model": 0.6710955475649705,
+      "p_market": 0.5191532258064516,
+      "p_final": 0.5723330384219332,
+      "p_push": 0.0,
+      "ev": 0.08334467987008787,
+      "robust_ev": 0.045487537012944945,
+      "market_only_ev": -0.017317108294930827,
+      "fair_odds": -134,
+      "bet_to": -125,
+      "independent_model_ev": 0.2702880007479799,
+      "expected_margin": -3.5,
+      "game_total": 40.5,
+      "implied_team_points": 18.5,
+      "game_market": {
+        "game_id": "2026_16_TB_ATL",
+        "event_id": "401873146",
+        "home_team": "ATL",
+        "away_team": "TB",
+        "kickoff": "2026-12-27T18:00:00+00:00",
+        "home_expected_margin": -3.5,
+        "total_line": 40.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -3.5,
+            "total_line": 40.5,
+            "home_spread_odds": -115,
+            "away_spread_odds": -104,
+            "over_odds": -117,
+            "under_odds": -102,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-27T11:09:42.592001+00:00",
+        "total_observed_at": "2026-12-27T11:09:42.592001+00:00",
+        "observed_at": "2026-12-27T11:09:42.592001+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.09280534174550246,
+        "close": 0.6499588631894698,
+        "trailing": 0.2572357950650278
+      },
+      "scenario_means": {
+        "underdog_7": 27.447671791114512,
+        "pickem": 28.669576135020453,
+        "favorite_7": 28.861851574736512
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4463276836158192,
+        "neutral_pass12": 0.544921875,
+        "trail_pass12": 0.7126684636118598
+      },
+      "warnings": [
+        "Large model\u2013market disagreement"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5191532258064516,
+          "ev": -0.017317108294930827
+        },
+        "0.35": {
+          "p_win": 0.5723330384219332,
+          "ev": 0.08334467987008787
+        },
+        "0.5": {
+          "p_win": 0.595124386685711,
+          "ev": 0.12648544622652436
+        },
+        "0.65": {
+          "p_win": 0.6179157349494888,
+          "ev": 0.16962621258296096
+        },
+        "1.0": {
+          "p_win": 0.6710955475649705,
+          "ev": 0.2702880007479799
+        }
+      },
+      "model_weight": 0.35,
+      "other_books": 3,
+      "reference_books": [
+        "caesars",
+        "fanatics",
+        "fanduel"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Daniel Jones",
+        "espn_id": "3917792",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Drake London",
+            "position": "WR1",
+            "depth": 1,
+            "status": "Out",
+            "date": "2026-12-25T20:38:00+00:00"
+          },
+          {
+            "player": "Michael Jerrell",
+            "position": "LT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-10-24T23:44:00+00:00"
+          },
+          {
+            "player": "Michael Jerrell",
+            "position": "RT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-10-24T23:44:00+00:00"
+          },
+          {
+            "player": "Bijan Robinson",
+            "position": "RB",
+            "depth": 1,
+            "status": "Out",
+            "date": "2026-12-25T20:39:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-27T11:09:42.373296+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/1/depthcharts",
+        "source_updated_at": "2026-12-27T11:06:11+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 1,
+        "qb_games": 32,
+        "season_games": 11
+      },
+      "generated_at": "2026-12-27T11:09:42.649908+00:00",
+      "snapshot": "20261227T110942649908Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "player_id": "00-0040676",
+      "player": "Cam Ward",
+      "team": "TEN",
+      "opponent": "LV",
+      "line": 34.5,
+      "book": "fanduel",
+      "source_url": "https://www.scoresandodds.com/nfl/props/pass-attempts",
+      "observed_at": "2026-12-27T11:09:39.275153+00:00",
+      "source_updated_at": null,
+      "kickoff": "2026-12-27T21:05:00+00:00",
+      "side": "under",
+      "odds": -114.0,
+      "mean": 32.98758529085049,
+      "interval80": [
+        21.601057631971937,
+        43.48222464614686
+      ],
+      "p_model": 0.5917729084047182,
+      "p_market": 0.5203045685279188,
+      "p_final": 0.5560387384663185,
+      "p_push": 0.0,
+      "ev": 0.043792017822738116,
+      "robust_ev": 0.0062481581736152925,
+      "market_only_ev": -0.023287915219520783,
+      "fair_odds": -125,
+      "bet_to": -117,
+      "independent_model_ev": 0.11087195086499724,
+      "expected_margin": -3.0,
+      "game_total": 51.5,
+      "implied_team_points": 24.25,
+      "game_market": {
+        "game_id": "2026_16_TEN_LV",
+        "event_id": "401873152",
+        "home_team": "LV",
+        "away_team": "TEN",
+        "kickoff": "2026-12-27T21:05:00+00:00",
+        "home_expected_margin": 3.0,
+        "total_line": 51.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 3.0,
+            "total_line": 51.5,
+            "home_spread_odds": -107,
+            "away_spread_odds": -112,
+            "over_odds": -118,
+            "under_odds": -102,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-27T11:09:42.592001+00:00",
+        "total_observed_at": "2026-12-27T11:09:42.592001+00:00",
+        "observed_at": "2026-12-27T11:09:42.592001+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.10012460007669947,
+        "close": 0.6126163674376534,
+        "trailing": 0.28725903248564716
+      },
+      "scenario_means": {
+        "underdog_7": 32.41733832014443,
+        "pickem": 33.415270518880035,
+        "favorite_7": 33.38357381342576
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.5235602094240838,
+        "neutral_pass12": 0.5702127659574469,
+        "trail_pass12": 0.6923444976076555
+      },
+      "warnings": [
+        "Only one reference book"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5203045685279188,
+          "ev": -0.023287915219520783
+        },
+        "0.35": {
+          "p_win": 0.5453184874847986,
+          "ev": 0.023668037910060502
+        },
+        "0.5": {
+          "p_win": 0.5560387384663186,
+          "ev": 0.04379201782273834
+        },
+        "0.65": {
+          "p_win": 0.5667589894478384,
+          "ev": 0.06391599773541595
+        },
+        "1.0": {
+          "p_win": 0.5917729084047182,
+          "ev": 0.11087195086499724
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 1,
+      "reference_books": [
+        "betmgm"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Cam Ward",
+        "espn_id": "4688380",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Carnell Tate",
+            "position": "WR1",
+            "depth": 1,
+            "status": "Out",
+            "date": "2026-12-25T20:04:00+00:00"
+          },
+          {
+            "player": "Wan'Dale Robinson",
+            "position": "WR1",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-23T17:41:00+00:00"
+          },
+          {
+            "player": "Chimere Dike",
+            "position": "WR2",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-05T21:15:00+00:00"
+          },
+          {
+            "player": "Jackson Slater",
+            "position": "RG",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-24T00:49:00+00:00"
+          },
+          {
+            "player": "Tyjae Spears",
+            "position": "RB",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-11-21T18:44:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-27T11:09:42.468038+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/10/depthcharts",
+        "source_updated_at": "2026-12-27T11:07:45+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 31,
+        "season_games": 14
+      },
+      "generated_at": "2026-12-27T11:09:42.649908+00:00",
+      "snapshot": "20261227T110942649908Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -38168,14 +38515,14 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 202,
-      "settled": 192,
-      "wins": 90,
-      "losses": 102,
+      "bets": 204,
+      "settled": 194,
+      "wins": 91,
+      "losses": 103,
       "pushes": 0,
       "unresolved": 10,
-      "units": -18.62108771203302,
-      "roi": -0.09698483183350531,
+      "units": -18.80141558088548,
+      "roi": -0.0969145133035334,
       "clv_bets": 47,
       "mean_clv": -0.02949835021733458
     }
