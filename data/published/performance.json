@@ -1,10 +1,10 @@
 {
-  "bets": 204,
+  "bets": 205,
   "settled": 194,
   "wins": 91,
   "losses": 103,
   "pushes": 0,
-  "unresolved": 10,
+  "unresolved": 11,
   "units": -18.80141558088548,
   "roi": -0.0969145133035334,
   "clv_bets": 47,
@@ -38507,6 +38507,203 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "player_id": "00-0036971",
+      "player": "Trevor Lawrence",
+      "team": "JAX",
+      "opponent": "DAL",
+      "line": 29.5,
+      "book": "fanduel",
+      "source_url": "https://www.scoresandodds.com/nfl/props/pass-attempts",
+      "observed_at": "2026-12-27T18:52:36.745914+00:00",
+      "source_updated_at": null,
+      "kickoff": "2026-12-28T01:20:00+00:00",
+      "side": "over",
+      "odds": -118.0,
+      "mean": 32.00704408032066,
+      "interval80": [
+        20.620516421442108,
+        42.50168343561704
+      ],
+      "p_model": 0.5947516312146661,
+      "p_market": 0.5346534653465347,
+      "p_final": 0.5647025482806004,
+      "p_push": 0.0,
+      "ev": 0.043264029874329535,
+      "robust_ev": 0.006314877331956625,
+      "market_only_ev": -0.012250377580130867,
+      "fair_odds": -130,
+      "bet_to": -121,
+      "independent_model_ev": 0.09877843732878988,
+      "expected_margin": 3.0,
+      "game_total": 56.5,
+      "implied_team_points": 29.75,
+      "game_market": {
+        "game_id": "2026_16_JAX_DAL",
+        "event_id": "401873154",
+        "home_team": "DAL",
+        "away_team": "JAX",
+        "kickoff": "2026-12-28T01:20:00+00:00",
+        "home_expected_margin": -3.0,
+        "total_line": 56.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -3.0,
+            "total_line": 56.5,
+            "home_spread_odds": -102,
+            "away_spread_odds": -118,
+            "over_odds": -114,
+            "under_odds": -105,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-27T18:52:38.486337+00:00",
+        "total_observed_at": "2026-12-27T18:52:38.486337+00:00",
+        "observed_at": "2026-12-27T18:52:38.486337+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20261227&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.17723906723329422,
+        "close": 0.6272481988122746,
+        "trailing": 0.1955127339544312
+      },
+      "scenario_means": {
+        "underdog_7": 30.954615871160016,
+        "pickem": 32.00154037576133,
+        "favorite_7": 32.01438235306644
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4931972789115646,
+        "neutral_pass12": 0.5557432432432432,
+        "trail_pass12": 0.7362318840579709
+      },
+      "warnings": [
+        "Only one reference book"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5346534653465347,
+          "ev": -0.012250377580130867
+        },
+        "0.35": {
+          "p_win": 0.5556878234003807,
+          "ev": 0.02660970763799142
+        },
+        "0.5": {
+          "p_win": 0.5647025482806004,
+          "ev": 0.043264029874329535
+        },
+        "0.65": {
+          "p_win": 0.5737172731608201,
+          "ev": 0.05991835211066765
+        },
+        "1.0": {
+          "p_win": 0.5947516312146661,
+          "ev": 0.09877843732878988
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 1,
+      "reference_books": [
+        "fanatics"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Trevor Lawrence",
+        "espn_id": "4360310",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Travis Hunter",
+            "position": "WR2",
+            "depth": 2,
+            "status": "Questionable",
+            "date": "2026-12-26T00:25:00+00:00"
+          },
+          {
+            "player": "Cole Van Lanen",
+            "position": "LT",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-22T21:17:00+00:00"
+          },
+          {
+            "player": "Anton Harrison",
+            "position": "LT",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-10-24T01:25:00+00:00"
+          },
+          {
+            "player": "Walker Little",
+            "position": "LT",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-12-05T02:42:00+00:00"
+          },
+          {
+            "player": "Daniel Faalele",
+            "position": "LG",
+            "depth": 2,
+            "status": "Questionable",
+            "date": "2026-12-20T20:46:00+00:00"
+          },
+          {
+            "player": "Daniel Faalele",
+            "position": "RT",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-20T20:46:00+00:00"
+          },
+          {
+            "player": "Cole Van Lanen",
+            "position": "RT",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-22T21:17:00+00:00"
+          },
+          {
+            "player": "LeQuint Allen Jr.",
+            "position": "RB",
+            "depth": 3,
+            "status": "Out",
+            "date": "2026-12-26T01:29:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-27T18:52:38.189628+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/30/depthcharts",
+        "source_updated_at": "2026-12-27T18:48:47+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 14
+      },
+      "generated_at": "2026-12-27T18:52:38.846884+00:00",
+      "snapshot": "20261227T185238846884Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -38515,12 +38712,12 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 204,
+      "bets": 205,
       "settled": 194,
       "wins": 91,
       "losses": 103,
       "pushes": 0,
-      "unresolved": 10,
+      "unresolved": 11,
       "units": -18.80141558088548,
       "roi": -0.0969145133035334,
       "clv_bets": 47,
