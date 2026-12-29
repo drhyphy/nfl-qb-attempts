@@ -1,10 +1,10 @@
 {
-  "bets": 211,
+  "bets": 212,
   "settled": 204,
   "wins": 98,
   "losses": 106,
   "pushes": 0,
-  "unresolved": 7,
+  "unresolved": 8,
   "units": -15.384057593320616,
   "roi": -0.07541204702608145,
   "clv_bets": 47,
@@ -39818,6 +39818,183 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_17_HOU_GB",
+      "player_id": "00-0036264",
+      "player": "Jordan Love",
+      "team": "GB",
+      "opponent": "HOU",
+      "line": 35.5,
+      "book": "fanduel",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22037&location=NY&live=false&page=1",
+      "observed_at": "2026-12-29T11:56:19.757048+00:00",
+      "source_updated_at": "2026-12-29T11:55:24+00:00",
+      "kickoff": "2027-01-05T01:15:00+00:00",
+      "side": "under",
+      "odds": -114.0,
+      "mean": 31.299341781226943,
+      "interval80": [
+        19.912814122348394,
+        41.79398113652333
+      ],
+      "p_model": 0.7007414047682571,
+      "p_market": 0.5,
+      "p_final": 0.6003707023841285,
+      "p_push": 0.0,
+      "ev": 0.12701166938774988,
+      "robust_ev": 0.08946780973862711,
+      "market_only_ev": -0.06140350877192985,
+      "fair_odds": -150,
+      "bet_to": -139,
+      "independent_model_ev": 0.3154268475474299,
+      "expected_margin": 3.5,
+      "game_total": 42.5,
+      "implied_team_points": 23.0,
+      "game_market": {
+        "game_id": "2026_17_HOU_GB",
+        "event_id": "401873171",
+        "home_team": "GB",
+        "away_team": "HOU",
+        "kickoff": "2027-01-05T01:15:00+00:00",
+        "home_expected_margin": 3.5,
+        "total_line": 42.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 3.5,
+            "total_line": 42.5,
+            "home_spread_odds": -111,
+            "away_spread_odds": -108,
+            "over_odds": -116,
+            "under_odds": -103,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-29T11:56:21.161876+00:00",
+        "total_observed_at": "2026-12-29T11:56:21.161876+00:00",
+        "observed_at": "2026-12-29T11:56:21.161876+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270104&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.17334977816157382,
+        "close": 0.6720260218443779,
+        "trailing": 0.15462419999404825
+      },
+      "scenario_means": {
+        "underdog_7": 30.09699731831616,
+        "pickem": 31.23653976153539,
+        "favorite_7": 31.362143800918492
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.5356037151702786,
+        "neutral_pass12": 0.6098003629764065,
+        "trail_pass12": 0.7343434343434342
+      },
+      "warnings": [
+        "Large model\u2013market disagreement",
+        "Only one reference book"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5,
+          "ev": -0.06140350877192985
+        },
+        "0.35": {
+          "p_win": 0.57025949166889,
+          "ev": 0.07048711593984613
+        },
+        "0.5": {
+          "p_win": 0.6003707023841285,
+          "ev": 0.12701166938774988
+        },
+        "0.65": {
+          "p_win": 0.6304819130993671,
+          "ev": 0.18353622283565396
+        },
+        "1.0": {
+          "p_win": 0.7007414047682571,
+          "ev": 0.3154268475474299
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 1,
+      "reference_books": [
+        "bet365"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Jordan Love",
+        "espn_id": "4036378",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Jayden Reed",
+            "position": "WR1",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-09-30T15:55:00+00:00"
+          },
+          {
+            "player": "Kevin Zeitler",
+            "position": "RG",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-25T21:08:00+00:00"
+          },
+          {
+            "player": "Tucker Kraft",
+            "position": "TE",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-17T16:58:00+00:00"
+          },
+          {
+            "player": "Luke Musgrave",
+            "position": "TE",
+            "depth": 5,
+            "status": "Out",
+            "date": "2026-11-22T14:06:00+00:00"
+          },
+          {
+            "player": "Josh Whyle",
+            "position": "TE",
+            "depth": 6,
+            "status": "Injured Reserve",
+            "date": "2026-12-14T21:52:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-29T11:56:20.487230+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/9/depthcharts",
+        "source_updated_at": "2026-12-29T11:54:09+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 15
+      },
+      "generated_at": "2026-12-29T11:56:21.166933+00:00",
+      "snapshot": "20261229T115621166933Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -39826,12 +40003,12 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 211,
+      "bets": 212,
       "settled": 204,
       "wins": 98,
       "losses": 106,
       "pushes": 0,
-      "unresolved": 7,
+      "unresolved": 8,
       "units": -15.384057593320616,
       "roi": -0.07541204702608145,
       "clv_bets": 47,
