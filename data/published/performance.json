@@ -1,10 +1,10 @@
 {
-  "bets": 214,
+  "bets": 215,
   "settled": 204,
   "wins": 98,
   "losses": 106,
   "pushes": 0,
-  "unresolved": 10,
+  "unresolved": 11,
   "units": -15.384057593320616,
   "roi": -0.07541204702608145,
   "clv_bets": 47,
@@ -40361,6 +40361,162 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_17_IND_CLE",
+      "player_id": "00-0040668",
+      "player": "Shedeur Sanders",
+      "team": "CLE",
+      "opponent": "IND",
+      "line": 31.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22033&location=NY&live=false&page=1",
+      "observed_at": "2026-12-30T02:40:57.279527+00:00",
+      "source_updated_at": "2026-12-30T02:36:51+00:00",
+      "kickoff": "2027-01-03T18:00:00+00:00",
+      "side": "under",
+      "odds": -116.0,
+      "mean": 26.792877081019704,
+      "interval80": [
+        15.406349422141153,
+        37.28751643631608
+      ],
+      "p_model": 0.7203275664050538,
+      "p_market": 0.5,
+      "p_final": 0.6101637832025268,
+      "p_push": 0.0,
+      "ev": 0.13616704458401552,
+      "robust_ev": 0.09892566527367064,
+      "market_only_ev": -0.06896551724137934,
+      "fair_odds": -157,
+      "bet_to": -145,
+      "independent_model_ev": 0.3412996064094105,
+      "expected_margin": 4.5,
+      "game_total": 40.5,
+      "implied_team_points": 22.5,
+      "game_market": {
+        "game_id": "2026_17_IND_CLE",
+        "event_id": "401873162",
+        "home_team": "CLE",
+        "away_team": "IND",
+        "kickoff": "2027-01-03T18:00:00+00:00",
+        "home_expected_margin": 4.5,
+        "total_line": 40.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": 4.5,
+            "total_line": 40.5,
+            "home_spread_odds": -111,
+            "away_spread_odds": -108,
+            "over_odds": -115,
+            "under_odds": -104,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-30T02:40:58.707818+00:00",
+        "total_observed_at": "2026-12-30T02:40:58.707818+00:00",
+        "observed_at": "2026-12-30T02:40:58.707818+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.18484856146409095,
+        "close": 0.676471665423447,
+        "trailing": 0.138679773112462
+      },
+      "scenario_means": {
+        "underdog_7": 25.78502934616168,
+        "pickem": 26.795260386272005,
+        "favorite_7": 26.791553022546204
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.4732142857142857,
+        "neutral_pass12": 0.6195286195286195,
+        "trail_pass12": 0.7388235294117647
+      },
+      "warnings": [
+        "Large model\u2013market disagreement",
+        "Only one reference book"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.5,
+          "ev": -0.06896551724137934
+        },
+        "0.35": {
+          "p_win": 0.5771146482417688,
+          "ev": 0.07462727603639713
+        },
+        "0.5": {
+          "p_win": 0.6101637832025268,
+          "ev": 0.13616704458401552
+        },
+        "0.65": {
+          "p_win": 0.643212918163285,
+          "ev": 0.19770681313163407
+        },
+        "1.0": {
+          "p_win": 0.7203275664050538,
+          "ev": 0.3412996064094105
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 1,
+      "reference_books": [
+        "bet365"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Shedeur Sanders",
+        "espn_id": "4432762",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Teven Jenkins",
+            "position": "RG",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-10-24T18:50:00+00:00"
+          },
+          {
+            "player": "Michael Burton",
+            "position": "FB",
+            "depth": 1,
+            "status": "Injured Reserve",
+            "date": "2026-11-14T18:01:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-30T02:40:58.497833+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/5/depthcharts",
+        "source_updated_at": "2026-12-30T02:36:06+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 12,
+        "season_games": 5
+      },
+      "generated_at": "2026-12-30T02:40:58.722930+00:00",
+      "snapshot": "20261230T024058722930Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -40369,12 +40525,12 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 214,
+      "bets": 215,
       "settled": 204,
       "wins": 98,
       "losses": 106,
       "pushes": 0,
-      "unresolved": 10,
+      "unresolved": 11,
       "units": -15.384057593320616,
       "roi": -0.07541204702608145,
       "clv_bets": 47,
