@@ -1,10 +1,10 @@
 {
-  "bets": 216,
+  "bets": 217,
   "settled": 204,
   "wins": 98,
   "losses": 106,
   "pushes": 0,
-  "unresolved": 12,
+  "unresolved": 13,
   "units": -15.384057593320616,
   "roi": -0.07541204702608145,
   "clv_bets": 47,
@@ -40722,6 +40722,191 @@
       "closing_probability": null,
       "closing_books": 0,
       "closing_observed_at": null
+    },
+    {
+      "game_id": "2026_17_PIT_TEN",
+      "player_id": "00-0040676",
+      "player": "Cam Ward",
+      "team": "TEN",
+      "opponent": "PIT",
+      "line": 34.5,
+      "book": "draftkings",
+      "source_url": "https://api.bettingpros.com/v3/offers?sport=NFL&market_id=333&event_id=22029&location=NY&live=false&page=1",
+      "observed_at": "2026-12-31T20:57:27.782662+00:00",
+      "source_updated_at": "2026-12-31T20:51:18+00:00",
+      "kickoff": "2027-01-03T18:00:00+00:00",
+      "side": "under",
+      "odds": -103.0,
+      "mean": 30.916083289932647,
+      "interval80": [
+        19.529555631054095,
+        41.41072264522903
+      ],
+      "p_model": 0.676683945520306,
+      "p_market": 0.4920127795527156,
+      "p_final": 0.5843483625365108,
+      "p_push": 0.0,
+      "ev": 0.1516768698535116,
+      "robust_ev": 0.11225939412535624,
+      "market_only_ev": -0.030304910201929436,
+      "fair_odds": -141,
+      "bet_to": -131,
+      "independent_model_ev": 0.33365864990895255,
+      "expected_margin": -2.5,
+      "game_total": 38.5,
+      "implied_team_points": 18.0,
+      "game_market": {
+        "game_id": "2026_17_PIT_TEN",
+        "event_id": "401873166",
+        "home_team": "TEN",
+        "away_team": "PIT",
+        "kickoff": "2027-01-03T18:00:00+00:00",
+        "home_expected_margin": -2.5,
+        "total_line": 38.5,
+        "books": [
+          "draftkings"
+        ],
+        "book_quotes": [
+          {
+            "book": "draftkings",
+            "home_expected_margin": -2.5,
+            "total_line": 38.5,
+            "home_spread_odds": -102,
+            "away_spread_odds": -118,
+            "over_odds": -106,
+            "under_odds": -113,
+            "source_updated_at": null
+          }
+        ],
+        "spread_observed_at": "2026-12-31T20:57:30.871706+00:00",
+        "total_observed_at": "2026-12-31T20:57:30.871706+00:00",
+        "observed_at": "2026-12-31T20:57:30.871706+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=20270103&limit=100",
+        "source": "espn",
+        "source_type": "public_pregame_sportsbook",
+        "source_updated_at": null
+      },
+      "script_shares": {
+        "leading": 0.10053547097895132,
+        "close": 0.6649213026879062,
+        "trailing": 0.23454322633314253
+      },
+      "scenario_means": {
+        "underdog_7": 30.252236513313438,
+        "pickem": 31.284887054721096,
+        "favorite_7": 31.303599192292626
+      },
+      "state_pass_rates": {
+        "lead_pass12": 0.5235602094240838,
+        "neutral_pass12": 0.5663716814159292,
+        "trail_pass12": 0.6995535714285713
+      },
+      "warnings": [
+        "Large model\u2013market disagreement"
+      ],
+      "policy_sensitivity": {
+        "0.0": {
+          "p_win": 0.4920127795527156,
+          "ev": -0.030304910201929436
+        },
+        "0.35": {
+          "p_win": 0.5566476876413722,
+          "ev": 0.0970823358368792
+        },
+        "0.5": {
+          "p_win": 0.5843483625365108,
+          "ev": 0.1516768698535116
+        },
+        "0.65": {
+          "p_win": 0.6120490374316493,
+          "ev": 0.20627140387014375
+        },
+        "1.0": {
+          "p_win": 0.676683945520306,
+          "ev": 0.33365864990895255
+        }
+      },
+      "model_weight": 0.5,
+      "other_books": 3,
+      "reference_books": [
+        "betrivers",
+        "caesars",
+        "fanatics"
+      ],
+      "status": "qualified",
+      "reasons": [],
+      "starting_status": {
+        "starter": "Cam Ward",
+        "espn_id": "4688380",
+        "injuries": [],
+        "offense_injuries": [
+          {
+            "player": "Carnell Tate",
+            "position": "WR1",
+            "depth": 1,
+            "status": "Questionable",
+            "date": "2026-12-31T17:20:00+00:00"
+          },
+          {
+            "player": "Chimere Dike",
+            "position": "WR1",
+            "depth": 3,
+            "status": "Injured Reserve",
+            "date": "2026-12-05T21:15:00+00:00"
+          },
+          {
+            "player": "Wan'Dale Robinson",
+            "position": "WR3",
+            "depth": 2,
+            "status": "Injured Reserve",
+            "date": "2026-12-23T17:41:00+00:00"
+          },
+          {
+            "player": "Jackson Slater",
+            "position": "RG",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-12-24T00:49:00+00:00"
+          },
+          {
+            "player": "David Martin-Robinson",
+            "position": "TE",
+            "depth": 5,
+            "status": "Injured Reserve",
+            "date": "2026-12-30T20:00:00+00:00"
+          },
+          {
+            "player": "Tyjae Spears",
+            "position": "RB",
+            "depth": 4,
+            "status": "Injured Reserve",
+            "date": "2026-11-21T18:44:00+00:00"
+          }
+        ],
+        "observed_at": "2026-12-31T20:57:30.308163+00:00",
+        "source_url": "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/10/depthcharts",
+        "source_updated_at": "2026-12-31T20:53:12+00:00",
+        "available": true,
+        "season": 2026,
+        "issues": []
+      },
+      "feature_flags": {
+        "coach_change": 0,
+        "qb_team_change": 0,
+        "qb_games": 32,
+        "season_games": 15
+      },
+      "generated_at": "2026-12-31T20:57:30.966629+00:00",
+      "snapshot": "20261231T205730966629Z.json",
+      "model_version": "attempts-v2.0",
+      "actual": null,
+      "result": "unresolved",
+      "profit_1u": null,
+      "settlement_reason": "official_final_score_unavailable",
+      "clv": null,
+      "closing_probability": null,
+      "closing_books": 0,
+      "closing_observed_at": null
     }
   ],
   "diagnostics": [],
@@ -40730,12 +40915,12 @@
   "clv_definition": "median_paired_fair_probability_times_bet_decimal_minus_one_conditional_on_no_push",
   "by_model_version": {
     "attempts-v2.0": {
-      "bets": 216,
+      "bets": 217,
       "settled": 204,
       "wins": 98,
       "losses": 106,
       "pushes": 0,
-      "unresolved": 12,
+      "unresolved": 13,
       "units": -15.384057593320616,
       "roi": -0.07541204702608145,
       "clv_bets": 47,
